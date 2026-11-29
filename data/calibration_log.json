@@ -609,5 +609,34 @@
   "best": "A_global",
   "gain": -0.002,
   "state": "kept raw: best candidate gained only -0.0020 on held-out nights (need 0.002)"
+ },
+ {
+  "run_at": "2026-11-29 21:27 UTC",
+  "lines": 2286,
+  "nights": 5,
+  "held_out_nights": [
+   "2026-11-28",
+   "2026-11-27"
+  ],
+  "fit_nights": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25"
+  ],
+  "held_out_lines": 984,
+  "raw_held_out_brier": 0.2457,
+  "candidates": {
+   "A_global": {
+    "held_out_brier": 0.2477,
+    "per_stat": false
+   },
+   "B_per_stat": {
+    "held_out_brier": 0.2483,
+    "per_stat": true
+   }
+  },
+  "best": "A_global",
+  "gain": -0.002,
+  "state": "kept raw: best candidate gained only -0.0020 on held-out nights (need 0.002)"
  }
 ]
