@@ -3,23 +3,30 @@
   "away": "WAS",
   "chance": 0.6051,
   "date": "2026-11-30",
-  "edge_vs_market": 0.0151,
+  "edge_vs_market": 0.0201,
   "first": {
    "at": "2026-11-29 07:56 UTC",
    "market_p_home": 0.6041,
    "p_home": 0.6218,
    "spread": null
   },
-  "frozen_at": "2026-11-30 02:39 UTC",
+  "frozen_at": "2026-11-30 04:08 UTC",
   "game_id": 401910061,
   "home": "CHA",
   "locked": false,
   "margin": 3.4,
-  "market_p_home": 0.59,
+  "market_p_home": 0.585,
   "neutral": false,
   "p_home": 0.6051,
   "pick": "CHA",
-  "spread": null,
+  "spread": {
+   "home_line": -3.5,
+   "market_p_home_cover": 0.49,
+   "pick": "WAS",
+   "pick_line": 3.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.4968
+  },
   "tip_utc": "2026-12-01 00:00:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -196,23 +203,23 @@
  },
  "401910062": {
   "away": "DEN",
-  "chance": 0.6468,
+  "chance": 0.6539,
   "date": "2026-11-30",
-  "edge_vs_market": 0.1443,
+  "edge_vs_market": 0.1219,
   "first": {
    "at": "2026-11-29 07:56 UTC",
    "market_p_home": 0.5228,
    "p_home": 0.6555,
    "spread": null
   },
-  "frozen_at": "2026-11-30 02:39 UTC",
+  "frozen_at": "2026-11-30 04:08 UTC",
   "game_id": 401910062,
   "home": "DET",
   "locked": false,
-  "margin": 4.8,
-  "market_p_home": 0.5025,
+  "margin": 5.05,
+  "market_p_home": 0.532,
   "neutral": false,
-  "p_home": 0.6468,
+  "p_home": 0.6539,
   "pick": "DET",
   "spread": null,
   "tip_utc": "2026-12-01 00:00:00+00:00",
@@ -222,14 +229,7 @@
     "travel": 0.15
    },
    "out": {
-    "DEN": [
-     {
-      "minutes": 19.5,
-      "pid": 4592427,
-      "player": "Spencer Jones",
-      "status": "Out"
-     }
-    ],
+    "DEN": [],
     "DET": [
      {
       "minutes": 35.9,
@@ -264,7 +264,13 @@
     ]
    },
    "questionable": {
-    "DEN": [],
+    "DEN": [
+     {
+      "pid": 4592427,
+      "player": "Spencer Jones",
+      "status": "Day-To-Day"
+     }
+    ],
     "DET": []
    },
    "rest_days": {
@@ -272,7 +278,7 @@
     "DET": 1
    },
    "strength": {
-    "DEN": 6.49,
+    "DEN": 6.25,
     "DET": 9.78
    },
    "team_term": {
@@ -282,50 +288,50 @@
    "top_players": {
     "DEN": [
      {
-      "impact": 2.06,
-      "minutes": 31.3,
+      "impact": 1.97,
+      "minutes": 30.0,
       "player": "Nikola Jokic",
       "rating": 3.16
      },
      {
-      "impact": 1.14,
-      "minutes": 25.5,
+      "impact": 1.1,
+      "minutes": 24.4,
       "player": "Cameron Johnson",
       "rating": 2.15
      },
      {
-      "impact": 0.61,
-      "minutes": 17.7,
+      "impact": 0.59,
+      "minutes": 17.0,
       "player": "DeMar DeRozan",
       "rating": 1.66
      },
      {
-      "impact": 0.51,
-      "minutes": 13.1,
+      "impact": 0.49,
+      "minutes": 12.5,
       "player": "Julian Strawther",
       "rating": 1.89
      },
      {
-      "impact": 0.36,
-      "minutes": 24.3,
+      "impact": 0.34,
+      "minutes": 23.2,
       "player": "Aaron Gordon",
       "rating": 0.71
      },
      {
-      "impact": 0.31,
-      "minutes": 27.6,
+      "impact": 0.29,
+      "minutes": 26.5,
       "player": "Christian Braun",
       "rating": 0.53
      },
      {
-      "impact": 0.29,
-      "minutes": 31.2,
+      "impact": 0.27,
+      "minutes": 29.9,
       "player": "Jamal Murray",
       "rating": 0.44
      },
      {
       "impact": 0.05,
-      "minutes": 9.9,
+      "minutes": 9.5,
       "player": "Marvin Bagley III",
       "rating": 0.26
      }
@@ -387,25 +393,25 @@
   "away": "OKC",
   "chance": 0.783,
   "date": "2026-11-30",
-  "edge_vs_market": -0.0589,
+  "edge_vs_market": -0.048,
   "first": {
    "at": "2026-11-29 07:56 UTC",
    "market_p_home": 0.2736,
    "p_home": 0.1857,
    "spread": null
   },
-  "frozen_at": "2026-11-30 02:39 UTC",
+  "frozen_at": "2026-11-30 04:08 UTC",
   "game_id": 401910063,
   "home": "BKN",
   "locked": false,
   "margin": -9.97,
-  "market_p_home": 0.2759,
+  "market_p_home": 0.265,
   "neutral": false,
   "p_home": 0.217,
   "pick": "OKC",
   "spread": {
    "home_line": 7.5,
-   "market_p_home_cover": 0.495,
+   "market_p_home_cover": 0.48,
    "pick": "OKC",
    "pick_line": -7.5,
    "source": "Kalshi",
@@ -595,23 +601,30 @@
   "away": "LAL",
   "chance": 0.6987,
   "date": "2026-11-30",
-  "edge_vs_market": 0.0337,
+  "edge_vs_market": 0.0137,
   "first": {
    "at": "2026-11-29 07:56 UTC",
    "market_p_home": 0.6566,
    "p_home": 0.6938,
    "spread": null
   },
-  "frozen_at": "2026-11-30 02:39 UTC",
+  "frozen_at": "2026-11-30 04:08 UTC",
   "game_id": 401910064,
   "home": "HOU",
   "locked": false,
   "margin": 6.64,
-  "market_p_home": 0.665,
+  "market_p_home": 0.685,
   "neutral": false,
   "p_home": 0.6987,
   "pick": "HOU",
-  "spread": null,
+  "spread": {
+   "home_line": -7.5,
+   "market_p_home_cover": 0.51,
+   "pick": "LAL",
+   "pick_line": 7.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.473
+  },
   "tip_utc": "2026-12-01 00:30:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -754,19 +767,19 @@
   "away": "BOS",
   "chance": 0.5581,
   "date": "2026-11-30",
-  "edge_vs_market": 0.0198,
+  "edge_vs_market": 0.0169,
   "first": {
    "at": "2026-11-29 07:56 UTC",
    "market_p_home": 0.395,
    "p_home": 0.3504,
    "spread": null
   },
-  "frozen_at": "2026-11-30 02:39 UTC",
+  "frozen_at": "2026-11-30 04:08 UTC",
   "game_id": 401910065,
   "home": "DAL",
   "locked": false,
   "margin": -1.86,
-  "market_p_home": 0.4221,
+  "market_p_home": 0.425,
   "neutral": false,
   "p_home": 0.4419,
   "pick": "BOS",
@@ -951,7 +964,7 @@
    "p_home": 0.1564,
    "spread": null
   },
-  "frozen_at": "2026-11-30 02:39 UTC",
+  "frozen_at": "2026-11-30 04:08 UTC",
   "game_id": 401910066,
   "home": "MIL",
   "locked": false,
@@ -1110,19 +1123,19 @@
   "away": "NOP",
   "chance": 0.5617,
   "date": "2026-11-30",
-  "edge_vs_market": -0.0267,
+  "edge_vs_market": -0.0067,
   "first": {
    "at": "2026-11-29 07:56 UTC",
    "market_p_home": 0.4724,
    "p_home": 0.4276,
    "spread": null
   },
-  "frozen_at": "2026-11-30 02:39 UTC",
+  "frozen_at": "2026-11-30 04:08 UTC",
   "game_id": 401910067,
   "home": "SAC",
   "locked": false,
   "margin": -1.98,
-  "market_p_home": 0.465,
+  "market_p_home": 0.445,
   "neutral": false,
   "p_home": 0.4383,
   "pick": "NOP",
