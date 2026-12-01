@@ -1290,5 +1290,54 @@
    }
   },
   "state": "adopted: average miss 2.3% lower on held-out nights"
+ },
+ {
+  "run_at": "2026-12-01 06:44 UTC",
+  "lines": 2881,
+  "nights": 6,
+  "held_out_nights": [
+   "2026-11-29",
+   "2026-11-28"
+  ],
+  "fit_nights": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-27"
+  ],
+  "held_out_lines": 874,
+  "by_stat": {
+   "pts": {
+    "w": 0.8,
+    "held_out_raw_miss": 5.239,
+    "held_out_blended_miss": 5.134,
+    "change": 0.0201
+   },
+   "reb": {
+    "w": 0.8,
+    "held_out_raw_miss": 1.751,
+    "held_out_blended_miss": 1.733,
+    "change": 0.01
+   },
+   "ast": {
+    "w": 0.8,
+    "held_out_raw_miss": 1.616,
+    "held_out_blended_miss": 1.591,
+    "change": 0.0158
+   },
+   "fg3m": {
+    "w": 0.7,
+    "held_out_raw_miss": 1.055,
+    "held_out_blended_miss": 1.032,
+    "change": 0.0213
+   },
+   "pra": {
+    "w": 0.8,
+    "held_out_raw_miss": 6.633,
+    "held_out_blended_miss": 6.317,
+    "change": 0.0476
+   }
+  },
+  "state": "adopted: average miss 2.3% lower on held-out nights"
  }
 ]
