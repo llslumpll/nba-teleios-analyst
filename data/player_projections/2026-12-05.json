@@ -2,25 +2,64 @@
  "401909452": {
   "away": "BOS",
   "date": "2026-12-05",
-  "frozen_at": "2026-12-04 21:39 UTC",
+  "frozen_at": "2026-12-04 23:10 UTC",
   "game_id": 401909452,
   "home": "DET",
   "locked": false,
   "players": [
    {
+    "market": {
+     "ast": {
+      "line": 5.5,
+      "market_p_over": 0.39,
+      "teleios_p_over": 0.451,
+      "teleios_p_over_raw": 0.3307
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.53,
+      "teleios_p_over": 0.523,
+      "teleios_p_over_raw": 0.4114
+     },
+     "pra": {
+      "line": 24.5,
+      "market_p_over": 0.46,
+      "teleios_p_over": 0.4933,
+      "teleios_p_over_raw": 0.4294
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.5,
+      "teleios_p_over": 0.4979,
+      "teleios_p_over_raw": 0.4762
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.57,
+      "teleios_p_over": 0.5629,
+      "teleios_p_over_raw": 0.5051
+     }
+    },
     "minutes": 30.6,
     "opp": "BOS",
     "pid": 5107199,
     "player": "Daniss Jenkins",
     "proj": {
-     "ast": 4.37,
+     "ast": 4.65,
      "blk": 0.11,
+     "fg3m": 1.68,
+     "pra": 23.01,
+     "pts": 14.11,
+     "reb": 3.83,
+     "stl": 1.02,
+     "tov": 2.02
+    },
+    "proj_raw": {
+     "ast": 4.37,
      "fg3m": 1.76,
      "pra": 20.5,
      "pts": 12.54,
-     "reb": 3.59,
-     "stl": 1.02,
-     "tov": 2.02
+     "reb": 3.59
     },
     "questionable": false,
     "range50": {
@@ -34,15 +73,15 @@
      ],
      "fg3m": [
       0.0,
-      3.0
+      2.0
      ],
      "pra": [
-      15.2,
-      25.8
+      17.4,
+      28.7
      ],
      "pts": [
-      8.4,
-      16.7
+      9.7,
+      18.5
      ],
      "reb": [
       2.0,
@@ -59,7 +98,7 @@
     },
     "range80": {
      "ast": [
-      1.0,
+      2.0,
       8.0
      ],
      "blk": [
@@ -71,12 +110,12 @@
       4.0
      ],
      "pra": [
-      10.4,
-      30.6
+      12.3,
+      33.7
      ],
      "pts": [
-      4.6,
-      20.4
+      5.7,
+      22.5
      ],
      "reb": [
       1.0,
@@ -104,25 +143,64 @@
     "team": "DET"
    },
    {
+    "market": {
+     "ast": {
+      "line": 5.5,
+      "market_p_over": 0.625,
+      "teleios_p_over": 0.6031,
+      "teleios_p_over_raw": 0.5476
+     },
+     "fg3m": {
+      "line": 2.5,
+      "market_p_over": 0.555,
+      "teleios_p_over": 0.5319,
+      "teleios_p_over_raw": 0.4241
+     },
+     "pra": {
+      "line": 39.5,
+      "market_p_over": 0.545,
+      "teleios_p_over": 0.5323,
+      "teleios_p_over_raw": 0.4857
+     },
+     "pts": {
+      "line": 24.5,
+      "market_p_over": 0.56,
+      "teleios_p_over": 0.5237,
+      "teleios_p_over_raw": 0.5138
+     },
+     "reb": {
+      "line": 7.5,
+      "market_p_over": 0.545,
+      "teleios_p_over": 0.543,
+      "teleios_p_over_raw": 0.4758
+     }
+    },
     "minutes": 28.9,
     "opp": "DET",
     "pid": 4065648,
     "player": "Jayson Tatum",
     "proj": {
-     "ast": 5.22,
+     "ast": 6.15,
      "blk": 0.47,
+     "fg3m": 2.64,
+     "pra": 39.11,
+     "pts": 24.8,
+     "reb": 7.62,
+     "stl": 0.94,
+     "tov": 2.78
+    },
+    "proj_raw": {
+     "ast": 5.22,
      "fg3m": 2.21,
      "pra": 32.59,
      "pts": 20.78,
-     "reb": 6.59,
-     "stl": 0.94,
-     "tov": 2.78
+     "reb": 6.59
     },
     "questionable": false,
     "range50": {
      "ast": [
-      3.0,
-      7.0
+      4.0,
+      8.0
      ],
      "blk": [
       0.0,
@@ -130,19 +208,19 @@
      ],
      "fg3m": [
       1.0,
-      3.0
+      4.0
      ],
      "pra": [
-      25.9,
-      39.3
+      31.7,
+      46.5
      ],
      "pts": [
-      15.4,
-      26.1
+      19.0,
+      30.6
      ],
      "reb": [
-      4.0,
-      8.0
+      5.0,
+      10.0
      ],
      "stl": [
       0.0,
@@ -155,8 +233,8 @@
     },
     "range80": {
      "ast": [
-      2.0,
-      9.0
+      3.0,
+      10.0
      ],
      "blk": [
       0.0,
@@ -164,19 +242,19 @@
      ],
      "fg3m": [
       0.0,
-      5.0
+      6.0
      ],
      "pra": [
-      19.8,
-      45.4
+      25.1,
+      53.1
      ],
      "pts": [
-      10.6,
-      30.9
+      13.7,
+      35.9
      ],
      "reb": [
-      3.0,
-      11.0
+      4.0,
+      12.0
      ],
      "stl": [
       0.0,
@@ -200,25 +278,57 @@
     "team": "BOS"
    },
    {
+    "market": {
+     "ast": {
+      "line": 5.5,
+      "market_p_over": 0.48,
+      "teleios_p_over": 0.5107,
+      "teleios_p_over_raw": 0.4119
+     },
+     "pra": {
+      "line": 24.5,
+      "market_p_over": 0.495,
+      "teleios_p_over": 0.5199,
+      "teleios_p_over_raw": 0.4677
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.625,
+      "teleios_p_over": 0.5804,
+      "teleios_p_over_raw": 0.5962
+     },
+     "reb": {
+      "line": 7.5,
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.5204,
+      "teleios_p_over_raw": 0.4429
+     }
+    },
     "minutes": 28.2,
     "opp": "BOS",
     "pid": 4684742,
     "player": "Ausar Thompson",
     "proj": {
-     "ast": 4.57,
+     "ast": 5.2,
      "blk": 1.07,
      "fg3m": 0.05,
-     "pra": 21.46,
-     "pts": 9.66,
-     "reb": 7.23,
+     "pra": 23.81,
+     "pts": 10.9,
+     "reb": 7.35,
      "stl": 1.41,
      "tov": 1.96
+    },
+    "proj_raw": {
+     "ast": 4.57,
+     "pra": 21.46,
+     "pts": 9.66,
+     "reb": 7.23
     },
     "questionable": false,
     "range50": {
      "ast": [
       3.0,
-      6.0
+      7.0
      ],
      "blk": [
       0.0,
@@ -229,12 +339,12 @@
       0.0
      ],
      "pra": [
-      16.0,
-      26.9
+      18.1,
+      29.5
      ],
      "pts": [
-      6.0,
-      13.3
+      7.0,
+      14.8
      ],
      "reb": [
       5.0,
@@ -252,7 +362,7 @@
     "range80": {
      "ast": [
       2.0,
-      8.0
+      9.0
      ],
      "blk": [
       0.0,
@@ -263,12 +373,12 @@
       0.0
      ],
      "pra": [
-      11.1,
-      31.8
+      12.9,
+      34.7
      ],
      "pts": [
-      2.7,
-      16.6
+      3.5,
+      18.3
      ],
      "reb": [
       3.0,
@@ -392,19 +502,58 @@
     "team": "DET"
    },
    {
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.575,
+      "teleios_p_over": 0.5669,
+      "teleios_p_over_raw": 0.4934
+     },
+     "fg3m": {
+      "line": 2.5,
+      "market_p_over": 0.48,
+      "teleios_p_over": 0.5181,
+      "teleios_p_over_raw": 0.4046
+     },
+     "pra": {
+      "line": 14.5,
+      "market_p_over": 0.575,
+      "teleios_p_over": 0.5939,
+      "teleios_p_over_raw": 0.5765
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.64,
+      "teleios_p_over": 0.6107,
+      "teleios_p_over_raw": 0.6396
+     },
+     "reb": {
+      "line": 1.5,
+      "market_p_over": 0.575,
+      "teleios_p_over": 0.5602,
+      "teleios_p_over_raw": 0.5011
+     }
+    },
     "minutes": 25.4,
     "opp": "BOS",
     "pid": 3157465,
     "player": "Duncan Robinson",
     "proj": {
-     "ast": 1.83,
+     "ast": 1.79,
      "blk": 0.2,
+     "fg3m": 2.53,
+     "pra": 15.84,
+     "pts": 11.62,
+     "reb": 1.8,
+     "stl": 0.79,
+     "tov": 0.9
+    },
+    "proj_raw": {
+     "ast": 1.83,
      "fg3m": 2.88,
      "pra": 16.17,
      "pts": 12.43,
-     "reb": 1.9,
-     "stl": 0.79,
-     "tov": 0.9
+     "reb": 1.9
     },
     "questionable": false,
     "range50": {
@@ -421,12 +570,12 @@
       4.0
      ],
      "pra": [
-      11.4,
-      20.9
+      11.2,
+      20.5
      ],
      "pts": [
-      8.3,
-      16.6
+      7.6,
+      15.6
      ],
      "reb": [
       1.0,
@@ -455,12 +604,12 @@
       6.0
      ],
      "pra": [
-      7.2,
-      25.2
+      6.9,
+      24.7
      ],
      "pts": [
-      4.6,
-      20.3
+      4.0,
+      19.2
      ],
      "reb": [
       0.0,
@@ -488,24 +637,63 @@
     "team": "DET"
    },
    {
+    "market": {
+     "ast": {
+      "line": 3.5,
+      "market_p_over": 0.45,
+      "teleios_p_over": 0.4871,
+      "teleios_p_over_raw": 0.3789
+     },
+     "fg3m": {
+      "line": 2.5,
+      "market_p_over": 0.52,
+      "teleios_p_over": 0.5156,
+      "teleios_p_over_raw": 0.401
+     },
+     "pra": {
+      "line": 24.5,
+      "market_p_over": 0.555,
+      "teleios_p_over": 0.5523,
+      "teleios_p_over_raw": 0.5151
+     },
+     "pts": {
+      "line": 19.5,
+      "market_p_over": 0.37,
+      "teleios_p_over": 0.3952,
+      "teleios_p_over_raw": 0.3312
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.4,
+      "teleios_p_over": 0.4413,
+      "teleios_p_over_raw": 0.3335
+     }
+    },
     "minutes": 24.8,
     "opp": "DET",
     "pid": 4251,
     "player": "Paul George",
     "proj": {
-     "ast": 2.89,
+     "ast": 3.15,
      "blk": 0.31,
+     "fg3m": 2.51,
+     "pra": 24.83,
+     "pts": 16.42,
+     "reb": 4.67,
+     "stl": 1.2,
+     "tov": 1.99
+    },
+    "proj_raw": {
+     "ast": 2.89,
      "fg3m": 2.25,
      "pra": 21.38,
      "pts": 14.28,
-     "reb": 4.2,
-     "stl": 1.2,
-     "tov": 1.99
+     "reb": 4.2
     },
     "questionable": false,
     "range50": {
      "ast": [
-      1.0,
+      2.0,
       4.0
      ],
      "blk": [
@@ -514,18 +702,18 @@
      ],
      "fg3m": [
       1.0,
-      3.0
+      4.0
      ],
      "pra": [
-      15.9,
-      26.8
+      19.0,
+      30.7
      ],
      "pts": [
-      9.8,
-      18.7
+      11.7,
+      21.2
      ],
      "reb": [
-      2.0,
+      3.0,
       6.0
      ],
      "stl": [
@@ -548,19 +736,19 @@
      ],
      "fg3m": [
       0.0,
-      5.0
+      6.0
      ],
      "pra": [
-      11.0,
-      31.7
+      13.7,
+      36.0
      ],
      "pts": [
-      5.9,
-      22.7
+      7.4,
+      25.5
      ],
      "reb": [
-      1.0,
-      7.0
+      2.0,
+      8.0
      ],
      "stl": [
       0.0,
@@ -584,19 +772,58 @@
     "team": "BOS"
    },
    {
+    "market": {
+     "ast": {
+      "line": 3.5,
+      "market_p_over": 0.59,
+      "teleios_p_over": 0.5855,
+      "teleios_p_over_raw": 0.5212
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.605,
+      "teleios_p_over": 0.5528,
+      "teleios_p_over_raw": 0.4543
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.5127,
+      "teleios_p_over_raw": 0.4572
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.64,
+      "teleios_p_over": 0.5916,
+      "teleios_p_over_raw": 0.6124
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.39,
+      "teleios_p_over": 0.437,
+      "teleios_p_over_raw": 0.3279
+     }
+    },
     "minutes": 24.7,
     "opp": "DET",
     "pid": 3078576,
     "player": "Derrick White",
     "proj": {
-     "ast": 3.63,
+     "ast": 3.93,
      "blk": 0.58,
+     "fg3m": 1.87,
+     "pra": 18.69,
+     "pts": 11.16,
+     "reb": 2.88,
+     "stl": 0.84,
+     "tov": 1.39
+    },
+    "proj_raw": {
+     "ast": 3.63,
      "fg3m": 1.59,
      "pra": 16.6,
      "pts": 10.1,
-     "reb": 2.87,
-     "stl": 0.84,
-     "tov": 1.39
+     "reb": 2.87
     },
     "questionable": false,
     "range50": {
@@ -610,15 +837,15 @@
      ],
      "fg3m": [
       0.0,
-      2.0
+      3.0
      ],
      "pra": [
-      11.8,
-      21.4
+      13.6,
+      23.8
      ],
      "pts": [
-      6.4,
-      13.8
+      7.2,
+      15.1
      ],
      "reb": [
       1.0,
@@ -644,15 +871,15 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      5.0
      ],
      "pra": [
-      7.5,
-      25.7
+      9.0,
+      28.4
      ],
      "pts": [
-      3.0,
-      17.2
+      3.7,
+      18.6
      ],
      "reb": [
       1.0,
@@ -680,19 +907,58 @@
     "team": "BOS"
    },
    {
+    "market": {
+     "ast": {
+      "line": 3.5,
+      "market_p_over": 0.53,
+      "teleios_p_over": 0.5484,
+      "teleios_p_over_raw": 0.4661
+     },
+     "fg3m": {
+      "line": 2.5,
+      "market_p_over": 0.415,
+      "teleios_p_over": 0.4414,
+      "teleios_p_over_raw": 0.3026
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.465,
+      "teleios_p_over": 0.5056,
+      "teleios_p_over_raw": 0.447
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.655,
+      "teleios_p_over": 0.6071,
+      "teleios_p_over_raw": 0.6344
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.325,
+      "teleios_p_over": 0.3854,
+      "teleios_p_over_raw": 0.2633
+     }
+    },
     "minutes": 24.2,
     "opp": "DET",
     "pid": 4066354,
     "player": "Payton Pritchard",
     "proj": {
-     "ast": 3.42,
+     "ast": 3.62,
      "blk": 0.12,
+     "fg3m": 1.97,
+     "pra": 18.5,
+     "pts": 11.53,
+     "reb": 2.54,
+     "stl": 0.65,
+     "tov": 1.18
+    },
+    "proj_raw": {
+     "ast": 3.42,
      "fg3m": 1.92,
      "pra": 17.21,
      "pts": 11.07,
-     "reb": 2.71,
-     "stl": 0.65,
-     "tov": 1.18
+     "reb": 2.71
     },
     "questionable": false,
     "range50": {
@@ -709,12 +975,12 @@
       3.0
      ],
      "pra": [
-      12.3,
-      22.1
+      13.4,
+      23.6
      ],
      "pts": [
-      7.2,
-      15.0
+      7.5,
+      15.5
      ],
      "reb": [
       1.0,
@@ -732,7 +998,7 @@
     "range80": {
      "ast": [
       1.0,
-      6.0
+      7.0
      ],
      "blk": [
       0.0,
@@ -743,15 +1009,15 @@
       5.0
      ],
      "pra": [
-      7.9,
-      26.5
+      8.9,
+      28.1
      ],
      "pts": [
-      3.6,
-      18.5
+      4.0,
+      19.1
      ],
      "reb": [
-      1.0,
+      0.0,
       5.0
      ],
      "stl": [
@@ -776,19 +1042,58 @@
     "team": "BOS"
    },
    {
+    "market": {
+     "ast": {
+      "line": 3.5,
+      "market_p_over": 0.32,
+      "teleios_p_over": 0.3772,
+      "teleios_p_over_raw": 0.2405
+     },
+     "fg3m": {
+      "line": 3.5,
+      "market_p_over": 0.41,
+      "teleios_p_over": 0.4532,
+      "teleios_p_over_raw": 0.3173
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.6,
+      "teleios_p_over": 0.587,
+      "teleios_p_over_raw": 0.5663
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.555,
+      "teleios_p_over": 0.5349,
+      "teleios_p_over_raw": 0.5301
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4629,
+      "teleios_p_over_raw": 0.3624
+     }
+    },
     "minutes": 23.5,
     "opp": "BOS",
     "pid": 4395702,
     "player": "Isaiah Joe",
     "proj": {
-     "ast": 2.19,
+     "ast": 2.41,
      "blk": 0.25,
+     "fg3m": 2.85,
+     "pra": 20.83,
+     "pts": 15.01,
+     "reb": 3.06,
+     "stl": 0.82,
+     "tov": 0.77
+    },
+    "proj_raw": {
+     "ast": 2.19,
      "fg3m": 2.84,
      "pra": 18.34,
      "pts": 13.4,
-     "reb": 2.75,
-     "stl": 0.82,
-     "tov": 0.77
+     "reb": 2.75
     },
     "questionable": false,
     "range50": {
@@ -805,15 +1110,15 @@
       4.0
      ],
      "pra": [
-      13.3,
-      23.4
+      15.5,
+      26.2
      ],
      "pts": [
-      9.1,
-      17.7
+      10.5,
+      19.6
      ],
      "reb": [
-      1.0,
+      2.0,
       4.0
      ],
      "stl": [
@@ -839,16 +1144,16 @@
       6.0
      ],
      "pra": [
-      8.8,
-      27.9
+      10.6,
+      31.0
      ],
      "pts": [
-      5.2,
-      21.6
+      6.4,
+      23.7
      ],
      "reb": [
       1.0,
-      5.0
+      6.0
      ],
      "stl": [
       0.0,
@@ -872,6 +1177,26 @@
     "team": "DET"
    },
    {
+    "market": {
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.355,
+      "teleios_p_over": 0.3857,
+      "teleios_p_over_raw": 0.2368
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.555,
+      "teleios_p_over": 0.557,
+      "teleios_p_over_raw": 0.5624
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.415,
+      "teleios_p_over": 0.4667,
+      "teleios_p_over_raw": 0.3675
+     }
+    },
     "minutes": 23.4,
     "opp": "BOS",
     "pid": 3908845,
@@ -879,12 +1204,17 @@
     "proj": {
      "ast": 0.73,
      "blk": 0.68,
-     "fg3m": 1.32,
+     "fg3m": 0.97,
      "pra": 16.57,
-     "pts": 10.92,
-     "reb": 4.92,
+     "pts": 10.38,
+     "reb": 4.9,
      "stl": 0.69,
      "tov": 1.31
+    },
+    "proj_raw": {
+     "fg3m": 1.32,
+     "pts": 10.92,
+     "reb": 4.92
     },
     "questionable": false,
     "range50": {
@@ -898,15 +1228,15 @@
      ],
      "fg3m": [
       0.0,
-      2.0
+      1.0
      ],
      "pra": [
       11.8,
       21.4
      ],
      "pts": [
-      7.0,
-      14.8
+      6.6,
+      14.2
      ],
      "reb": [
       3.0,
@@ -932,15 +1262,15 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      3.0
      ],
      "pra": [
       7.5,
       25.7
      ],
      "pts": [
-      3.5,
-      18.3
+      3.2,
+      17.6
      ],
      "reb": [
       2.0,
@@ -968,19 +1298,51 @@
     "team": "DET"
    },
    {
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.57,
+      "teleios_p_over": 0.5652,
+      "teleios_p_over_raw": 0.4908
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.4827,
+      "teleios_p_over_raw": 0.4142
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.53,
+      "teleios_p_over": 0.5414,
+      "teleios_p_over_raw": 0.5397
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.58,
+      "teleios_p_over": 0.589,
+      "teleios_p_over_raw": 0.5439
+     }
+    },
     "minutes": 22.9,
     "opp": "BOS",
     "pid": 4278562,
     "player": "Paul Reed",
     "proj": {
-     "ast": 1.85,
+     "ast": 1.78,
      "blk": 0.85,
      "fg3m": 0.37,
-     "pra": 18.9,
-     "pts": 10.65,
-     "reb": 6.4,
+     "pra": 17.9,
+     "pts": 10.05,
+     "reb": 6.13,
      "stl": 0.95,
      "tov": 1.48
+    },
+    "proj_raw": {
+     "ast": 1.85,
+     "pra": 18.9,
+     "pts": 10.65,
+     "reb": 6.4
     },
     "questionable": false,
     "range50": {
@@ -997,12 +1359,12 @@
       0.0
      ],
      "pra": [
-      13.8,
-      24.0
+      12.9,
+      22.9
      ],
      "pts": [
-      6.8,
-      14.5
+      6.3,
+      13.8
      ],
      "reb": [
       4.0,
@@ -1031,12 +1393,12 @@
       1.0
      ],
      "pra": [
-      9.2,
-      28.6
+      8.4,
+      27.4
      ],
      "pts": [
-      3.4,
-      17.9
+      3.0,
+      17.1
      ],
      "reb": [
       3.0,
@@ -1064,25 +1426,57 @@
     "team": "DET"
    },
    {
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.58,
+      "teleios_p_over": 0.5579,
+      "teleios_p_over_raw": 0.48
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.4,
+      "teleios_p_over": 0.4673,
+      "teleios_p_over_raw": 0.3926
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.46,
+      "teleios_p_over": 0.4853,
+      "teleios_p_over_raw": 0.4579
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.61,
+      "teleios_p_over": 0.6146,
+      "teleios_p_over_raw": 0.5822
+     }
+    },
     "minutes": 20.8,
     "opp": "DET",
     "pid": 4397424,
     "player": "Neemias Queta",
     "proj": {
-     "ast": 1.54,
+     "ast": 1.74,
      "blk": 0.99,
      "fg3m": 0.13,
-     "pra": 17.38,
-     "pts": 8.89,
-     "reb": 6.96,
+     "pra": 17.51,
+     "pts": 8.95,
+     "reb": 6.42,
      "stl": 0.58,
      "tov": 1.32
+    },
+    "proj_raw": {
+     "ast": 1.54,
+     "pra": 17.38,
+     "pts": 8.89,
+     "reb": 6.96
     },
     "questionable": false,
     "range50": {
      "ast": [
-      0.0,
-      2.0
+      1.0,
+      3.0
      ],
      "blk": [
       0.0,
@@ -1093,16 +1487,16 @@
       0.0
      ],
      "pra": [
-      12.5,
-      22.3
+      12.6,
+      22.4
      ],
      "pts": [
       5.4,
-      12.4
+      12.5
      ],
      "reb": [
-      5.0,
-      9.0
+      4.0,
+      8.0
      ],
      "stl": [
       0.0,
@@ -1127,16 +1521,16 @@
       0.0
      ],
      "pra": [
-      8.1,
-      26.7
+      8.2,
+      26.9
      ],
      "pts": [
-      2.2,
-      15.5
+      2.3,
+      15.6
      ],
      "reb": [
       3.0,
-      11.0
+      10.0
      ],
      "stl": [
       0.0,
@@ -1256,6 +1650,20 @@
     "team": "DET"
    },
    {
+    "market": {
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.55,
+      "teleios_p_over": 0.5326,
+      "teleios_p_over_raw": 0.4252
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.335,
+      "teleios_p_over": 0.3963,
+      "teleios_p_over_raw": 0.2765
+     }
+    },
     "minutes": 18.1,
     "opp": "DET",
     "pid": 4065804,
@@ -1263,12 +1671,16 @@
     "proj": {
      "ast": 0.97,
      "blk": 0.15,
-     "fg3m": 1.75,
+     "fg3m": 1.74,
      "pra": 10.31,
      "pts": 6.53,
-     "reb": 2.8,
+     "reb": 2.61,
      "stl": 0.48,
      "tov": 0.28
+    },
+    "proj_raw": {
+     "fg3m": 1.75,
+     "reb": 2.8
     },
     "questionable": false,
     "range50": {
@@ -1327,7 +1739,7 @@
       12.2
      ],
      "reb": [
-      1.0,
+      0.0,
       5.0
      ],
      "stl": [
@@ -2884,7 +3296,7 @@
  "401909453": {
   "away": "MEM",
   "date": "2026-12-05",
-  "frozen_at": "2026-12-04 21:39 UTC",
+  "frozen_at": "2026-12-04 23:10 UTC",
   "game_id": 401909453,
   "home": "POR",
   "locked": false,
