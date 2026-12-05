@@ -17,7 +17,7 @@
     "teleios_p_home_cover": 0.6383
    }
   },
-  "frozen_at": "2026-12-05 18:59 UTC",
+  "frozen_at": "2026-12-05 21:30 UTC",
   "game_id": 401909452,
   "home": "DET",
   "locked": false,
@@ -28,7 +28,7 @@
   "pick": "DET",
   "spread": {
    "home_line": 5.5,
-   "market_p_home_cover": 0.495,
+   "market_p_home_cover": 0.5,
    "pick": "DET",
    "pick_line": 5.5,
    "source": "Kalshi",
@@ -185,9 +185,9 @@
  },
  "401909453": {
   "away": "MEM",
-  "chance": 0.5981,
+  "chance": 0.6159,
   "date": "2026-12-05",
-  "edge_vs_market": -0.0288,
+  "edge_vs_market": 0.0149,
   "first": {
    "at": "2026-12-04 10:37 UTC",
    "market_p_home": 0.6281,
@@ -201,22 +201,22 @@
     "teleios_p_home_cover": 0.4654
    }
   },
-  "frozen_at": "2026-12-05 18:59 UTC",
+  "frozen_at": "2026-12-05 21:30 UTC",
   "game_id": 401909453,
   "home": "POR",
   "locked": false,
-  "margin": 3.17,
-  "market_p_home": 0.6269,
+  "margin": 3.76,
+  "market_p_home": 0.601,
   "neutral": false,
-  "p_home": 0.5981,
+  "p_home": 0.6159,
   "pick": "POR",
   "spread": {
-   "home_line": -4.5,
-   "market_p_home_cover": 0.51,
-   "pick": "MEM",
-   "pick_line": 4.5,
+   "home_line": -3.5,
+   "market_p_home_cover": 0.52,
+   "pick": "POR",
+   "pick_line": -3.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.4584
+   "teleios_p_home_cover": 0.508
   },
   "tip_utc": "2026-12-06 03:00:00+00:00",
   "why": {
@@ -260,6 +260,12 @@
       "status": "Out"
      },
      {
+      "minutes": 29.7,
+      "pid": 3995,
+      "player": "Jrue Holiday",
+      "status": "Out"
+     },
+     {
       "minutes": 10.3,
       "pid": 4578893,
       "player": "Vit Krejci",
@@ -276,24 +282,12 @@
       "pid": 4914336,
       "player": "Shaedon Sharpe",
       "status": "Out"
-     },
-     {
-      "minutes": 17.1,
-      "pid": 4066211,
-      "player": "Robert Williams III",
-      "status": "Out"
      }
     ]
    },
    "questionable": {
     "MEM": [],
-    "POR": [
-     {
-      "pid": 3995,
-      "player": "Jrue Holiday",
-      "status": "Day-To-Day"
-     }
-    ]
+    "POR": []
    },
    "rest_days": {
     "MEM": 3,
@@ -301,7 +295,7 @@
    },
    "strength": {
     "MEM": 3.99,
-    "POR": 4.53
+    "POR": 5.12
    },
    "team_term": {
     "MEM": -1.01,
@@ -360,50 +354,50 @@
     ],
     "POR": [
      {
-      "impact": 1.2,
-      "minutes": 29.1,
+      "impact": 1.22,
+      "minutes": 29.4,
       "player": "Donovan Clingan",
       "rating": 1.99
      },
      {
-      "impact": 0.69,
-      "minutes": 31.3,
+      "impact": 0.84,
+      "minutes": 16.9,
+      "player": "Robert Williams III",
+      "rating": 2.38
+     },
+     {
+      "impact": 0.7,
+      "minutes": 31.6,
       "player": "Deni Avdija",
       "rating": 1.06
      },
      {
       "impact": 0.61,
-      "minutes": 27.3,
+      "minutes": 27.5,
       "player": "Sidy Cissoko",
       "rating": 1.07
      },
      {
-      "impact": 0.27,
-      "minutes": 19.0,
-      "player": "Jrue Holiday",
-      "rating": 0.69
-     },
-     {
       "impact": 0.22,
-      "minutes": 27.0,
+      "minutes": 27.3,
       "player": "Scoot Henderson",
       "rating": 0.38
      },
      {
       "impact": 0.12,
-      "minutes": 10.7,
+      "minutes": 10.8,
       "player": "Chris Youngblood",
       "rating": 0.53
      },
      {
       "impact": 0.1,
-      "minutes": 10.2,
+      "minutes": 10.3,
       "player": "Jayson Kent",
       "rating": 0.45
      },
      {
       "impact": 0.05,
-      "minutes": 32.2,
+      "minutes": 32.5,
       "player": "Toumani Camara",
       "rating": 0.07
      }
