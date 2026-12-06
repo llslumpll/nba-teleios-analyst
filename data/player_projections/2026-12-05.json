@@ -4,40 +4,67 @@
   "date": "2026-12-05",
   "frozen_at": "2026-12-05 22:41 UTC",
   "game_id": 401909452,
+  "graded": true,
   "home": "DET",
   "locked": true,
   "players": [
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 1.0,
+     "fg3m": 4.0,
+     "pra": 27.0,
+     "pts": 22.0,
+     "reb": 2.0,
+     "stl": 2.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 37.0,
+    "in80": {
+     "ast": true,
+     "blk": false,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 5.5,
       "market_p_over": 0.43,
       "teleios_p_over": 0.4738,
-      "teleios_p_over_raw": 0.3631
+      "teleios_p_over_raw": 0.3631,
+      "went_over": false
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5254,
-      "teleios_p_over_raw": 0.4091
+      "teleios_p_over_raw": 0.4091,
+      "went_over": true
      },
      "pra": {
       "line": 24.5,
       "market_p_over": 0.425,
       "teleios_p_over": 0.4693,
-      "teleios_p_over_raw": 0.4045
+      "teleios_p_over_raw": 0.4045,
+      "went_over": true
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.4827,
-      "teleios_p_over_raw": 0.4619
+      "teleios_p_over_raw": 0.4619,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5302,
-      "teleios_p_over_raw": 0.4692
+      "teleios_p_over_raw": 0.4692,
+      "went_over": false
      }
     },
     "minutes": 30.7,
@@ -143,36 +170,62 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 6.0,
+     "blk": 3.0,
+     "fg3m": 4.0,
+     "pra": 39.0,
+     "pts": 27.0,
+     "reb": 6.0,
+     "stl": 0.0,
+     "tov": 3.0
+    },
+    "actual_minutes": 37.0,
+    "in80": {
+     "ast": true,
+     "blk": false,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 7.5,
       "market_p_over": 0.375,
       "teleios_p_over": 0.4285,
-      "teleios_p_over_raw": 0.3053
+      "teleios_p_over_raw": 0.3053,
+      "went_over": false
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.535,
       "teleios_p_over": 0.5247,
-      "teleios_p_over_raw": 0.4082
+      "teleios_p_over_raw": 0.4082,
+      "went_over": true
      },
      "pra": {
       "line": 39.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5195,
-      "teleios_p_over_raw": 0.4747
+      "teleios_p_over_raw": 0.4747,
+      "went_over": false
      },
      "pts": {
       "line": 24.5,
       "market_p_over": 0.545,
       "teleios_p_over": 0.5118,
-      "teleios_p_over_raw": 0.5032
+      "teleios_p_over_raw": 0.5032,
+      "went_over": true
      },
      "reb": {
       "line": 7.5,
       "market_p_over": 0.545,
       "teleios_p_over": 0.5416,
-      "teleios_p_over_raw": 0.4855
+      "teleios_p_over_raw": 0.4855,
+      "went_over": false
      }
     },
     "minutes": 29.7,
@@ -278,30 +331,55 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 10.0,
+     "blk": 2.0,
+     "fg3m": 0.0,
+     "pra": 41.0,
+     "pts": 18.0,
+     "reb": 13.0,
+     "stl": 1.0,
+     "tov": 2.0
+    },
+    "actual_minutes": 35.0,
+    "in80": {
+     "ast": false,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": false,
+     "reb": false,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 5.5,
       "market_p_over": 0.455,
       "teleios_p_over": 0.497,
-      "teleios_p_over_raw": 0.3941
+      "teleios_p_over_raw": 0.3941,
+      "went_over": true
      },
      "pra": {
       "line": 24.5,
       "market_p_over": 0.415,
       "teleios_p_over": 0.4672,
-      "teleios_p_over_raw": 0.4016
+      "teleios_p_over_raw": 0.4016,
+      "went_over": true
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5265,
-      "teleios_p_over_raw": 0.5241
+      "teleios_p_over_raw": 0.5241,
+      "went_over": true
      },
      "reb": {
       "line": 7.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.5045,
-      "teleios_p_over_raw": 0.433
+      "teleios_p_over_raw": 0.433,
+      "went_over": true
      }
     },
     "minutes": 28.4,
@@ -406,36 +484,62 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 16.0,
+     "pts": 9.0,
+     "reb": 4.0,
+     "stl": 1.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 31.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.345,
       "teleios_p_over": 0.4146,
-      "teleios_p_over_raw": 0.2884
+      "teleios_p_over_raw": 0.2884,
+      "went_over": false
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.385,
       "teleios_p_over": 0.4159,
-      "teleios_p_over_raw": 0.27
+      "teleios_p_over_raw": 0.27,
+      "went_over": false
      },
      "pra": {
       "line": 14.5,
       "market_p_over": 0.485,
       "teleios_p_over": 0.5385,
-      "teleios_p_over_raw": 0.5018
+      "teleios_p_over_raw": 0.5018,
+      "went_over": true
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.405,
       "teleios_p_over": 0.4525,
-      "teleios_p_over_raw": 0.4194
+      "teleios_p_over_raw": 0.4194,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.355,
       "teleios_p_over": 0.4126,
-      "teleios_p_over_raw": 0.3107
+      "teleios_p_over_raw": 0.3107,
+      "went_over": true
      }
     },
     "minutes": 25.9,
@@ -541,36 +645,62 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 29.0,
+     "pts": 16.0,
+     "reb": 10.0,
+     "stl": 0.0,
+     "tov": 3.0
+    },
+    "actual_minutes": 34.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": false,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.485,
       "teleios_p_over": 0.5119,
-      "teleios_p_over_raw": 0.4146
+      "teleios_p_over_raw": 0.4146,
+      "went_over": false
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.545,
       "teleios_p_over": 0.5362,
-      "teleios_p_over_raw": 0.4241
+      "teleios_p_over_raw": 0.4241,
+      "went_over": false
      },
      "pra": {
       "line": 24.5,
       "market_p_over": 0.585,
       "teleios_p_over": 0.5687,
-      "teleios_p_over_raw": 0.5452
+      "teleios_p_over_raw": 0.5452,
+      "went_over": true
      },
      "pts": {
       "line": 19.5,
       "market_p_over": 0.41,
       "teleios_p_over": 0.4191,
-      "teleios_p_over_raw": 0.3733
+      "teleios_p_over_raw": 0.3733,
+      "went_over": false
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.395,
       "teleios_p_over": 0.4282,
-      "teleios_p_over_raw": 0.3306
+      "teleios_p_over_raw": 0.3306,
+      "went_over": true
      }
     },
     "minutes": 25.5,
@@ -676,36 +806,62 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 5.0,
+     "pra": 22.0,
+     "pts": 21.0,
+     "reb": 1.0,
+     "stl": 3.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 32.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.305,
       "teleios_p_over": 0.3617,
-      "teleios_p_over_raw": 0.2279
+      "teleios_p_over_raw": 0.2279,
+      "went_over": false
      },
      "fg3m": {
       "line": 3.5,
       "market_p_over": 0.445,
       "teleios_p_over": 0.4852,
-      "teleios_p_over_raw": 0.3552
+      "teleios_p_over_raw": 0.3552,
+      "went_over": true
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.565,
       "teleios_p_over": 0.5706,
-      "teleios_p_over_raw": 0.5479
+      "teleios_p_over_raw": 0.5479,
+      "went_over": true
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5213,
-      "teleios_p_over_raw": 0.5167
+      "teleios_p_over_raw": 0.5167,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.425,
       "teleios_p_over": 0.4453,
-      "teleios_p_over_raw": 0.3528
+      "teleios_p_over_raw": 0.3528,
+      "went_over": false
      }
     },
     "minutes": 25.4,
@@ -811,36 +967,62 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 14.0,
+     "pts": 10.0,
+     "reb": 1.0,
+     "stl": 2.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 30.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.565,
       "teleios_p_over": 0.5583,
-      "teleios_p_over_raw": 0.48
+      "teleios_p_over_raw": 0.48,
+      "went_over": true
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.545,
       "teleios_p_over": 0.5535,
-      "teleios_p_over_raw": 0.4484
+      "teleios_p_over_raw": 0.4484,
+      "went_over": false
      },
      "pra": {
       "line": 14.5,
       "market_p_over": 0.605,
       "teleios_p_over": 0.6032,
-      "teleios_p_over_raw": 0.5946
+      "teleios_p_over_raw": 0.5946,
+      "went_over": false
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.365,
       "teleios_p_over": 0.4043,
-      "teleios_p_over_raw": 0.3533
+      "teleios_p_over_raw": 0.3533,
+      "went_over": false
      },
      "reb": {
       "line": 1.5,
       "market_p_over": 0.635,
       "teleios_p_over": 0.5812,
-      "teleios_p_over_raw": 0.5426
+      "teleios_p_over_raw": 0.5426,
+      "went_over": false
      }
     },
     "minutes": 25.1,
@@ -946,36 +1128,62 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 8.0,
+     "blk": 1.0,
+     "fg3m": 2.0,
+     "pra": 26.0,
+     "pts": 12.0,
+     "reb": 6.0,
+     "stl": 2.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 34.0,
+    "in80": {
+     "ast": false,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.585,
       "teleios_p_over": 0.5831,
-      "teleios_p_over_raw": 0.5159
+      "teleios_p_over_raw": 0.5159,
+      "went_over": true
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.595,
       "teleios_p_over": 0.5545,
-      "teleios_p_over_raw": 0.4499
+      "teleios_p_over_raw": 0.4499,
+      "went_over": true
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.495,
       "teleios_p_over": 0.5143,
-      "teleios_p_over_raw": 0.4674
+      "teleios_p_over_raw": 0.4674,
+      "went_over": true
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.335,
       "teleios_p_over": 0.3631,
-      "teleios_p_over_raw": 0.2989
+      "teleios_p_over_raw": 0.2989,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.395,
       "teleios_p_over": 0.4291,
-      "teleios_p_over_raw": 0.3317
+      "teleios_p_over_raw": 0.3317,
+      "went_over": true
      }
     },
     "minutes": 24.6,
@@ -1081,36 +1289,62 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 5.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 29.0,
+     "pts": 23.0,
+     "reb": 1.0,
+     "stl": 1.0,
+     "tov": 2.0
+    },
+    "actual_minutes": 33.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": false,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5461,
-      "teleios_p_over_raw": 0.4625
+      "teleios_p_over_raw": 0.4625,
+      "went_over": true
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.405,
       "teleios_p_over": 0.4357,
-      "teleios_p_over_raw": 0.2933
+      "teleios_p_over_raw": 0.2933,
+      "went_over": false
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.506,
-      "teleios_p_over_raw": 0.4556
+      "teleios_p_over_raw": 0.4556,
+      "went_over": true
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.355,
       "teleios_p_over": 0.3862,
-      "teleios_p_over_raw": 0.3291
+      "teleios_p_over_raw": 0.3291,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.355,
       "teleios_p_over": 0.3972,
-      "teleios_p_over_raw": 0.2916
+      "teleios_p_over_raw": 0.2916,
+      "went_over": false
      }
     },
     "minutes": 23.9,
@@ -1216,30 +1450,55 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 2.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 5.0,
+     "pts": 2.0,
+     "reb": 1.0,
+     "stl": 1.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 12.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": false,
+     "reb": false,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5371,
-      "teleios_p_over_raw": 0.4498
+      "teleios_p_over_raw": 0.4498,
+      "went_over": true
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.385,
       "teleios_p_over": 0.4622,
-      "teleios_p_over_raw": 0.3948
+      "teleios_p_over_raw": 0.3948,
+      "went_over": false
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.495,
       "teleios_p_over": 0.5173,
-      "teleios_p_over_raw": 0.5111
+      "teleios_p_over_raw": 0.5111,
+      "went_over": false
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.585,
       "teleios_p_over": 0.5858,
-      "teleios_p_over_raw": 0.5493
+      "teleios_p_over_raw": 0.5493,
+      "went_over": false
      }
     },
     "minutes": 22.8,
@@ -1344,36 +1603,62 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 1.0,
+     "fg3m": 2.0,
+     "pra": 17.0,
+     "pts": 14.0,
+     "reb": 3.0,
+     "stl": 0.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 28.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.27,
       "teleios_p_over": 0.2792,
-      "teleios_p_over_raw": 0.1467
+      "teleios_p_over_raw": 0.1467,
+      "went_over": false
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.385,
       "teleios_p_over": 0.4047,
-      "teleios_p_over_raw": 0.2573
+      "teleios_p_over_raw": 0.2573,
+      "went_over": true
      },
      "pra": {
       "line": 14.5,
       "market_p_over": 0.625,
       "teleios_p_over": 0.6151,
-      "teleios_p_over_raw": 0.6116
+      "teleios_p_over_raw": 0.6116,
+      "went_over": true
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.555,
       "teleios_p_over": 0.5501,
-      "teleios_p_over_raw": 0.5576
+      "teleios_p_over_raw": 0.5576,
+      "went_over": true
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.465,
       "teleios_p_over": 0.4849,
-      "teleios_p_over_raw": 0.406
+      "teleios_p_over_raw": 0.406,
+      "went_over": false
      }
     },
     "minutes": 22.7,
@@ -1479,30 +1764,55 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 2.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 18.0,
+     "pts": 10.0,
+     "reb": 6.0,
+     "stl": 1.0,
+     "tov": 3.0
+    },
+    "actual_minutes": 19.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": false,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.535,
       "teleios_p_over": 0.5311,
-      "teleios_p_over_raw": 0.4413
+      "teleios_p_over_raw": 0.4413,
+      "went_over": true
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.425,
       "teleios_p_over": 0.4767,
-      "teleios_p_over_raw": 0.4148
+      "teleios_p_over_raw": 0.4148,
+      "went_over": false
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.4892,
-      "teleios_p_over_raw": 0.4712
+      "teleios_p_over_raw": 0.4712,
+      "went_over": true
      },
      "reb": {
       "line": 7.5,
       "market_p_over": 0.445,
       "teleios_p_over": 0.4821,
-      "teleios_p_over_raw": 0.4021
+      "teleios_p_over_raw": 0.4021,
+      "went_over": false
      }
     },
     "minutes": 20.8,
@@ -1607,30 +1917,55 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 4.0,
+     "pts": 2.0,
+     "reb": 2.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 15.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.565,
       "teleios_p_over": 0.545,
-      "teleios_p_over_raw": 0.4365
+      "teleios_p_over_raw": 0.4365,
+      "went_over": false
      },
      "pra": {
       "line": 9.5,
       "market_p_over": 0.555,
       "teleios_p_over": 0.5735,
-      "teleios_p_over_raw": 0.552
+      "teleios_p_over_raw": 0.552,
+      "went_over": false
      },
      "pts": {
       "line": 4.5,
       "market_p_over": 0.635,
       "teleios_p_over": 0.6027,
-      "teleios_p_over_raw": 0.6313
+      "teleios_p_over_raw": 0.6313,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.335,
       "teleios_p_over": 0.3832,
-      "teleios_p_over_raw": 0.2746
+      "teleios_p_over_raw": 0.2746,
+      "went_over": false
      }
     },
     "minutes": 17.7,
@@ -1735,6 +2070,27 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 1.0,
+     "pts": 0.0,
+     "reb": 1.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 3.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": false,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 17.0,
     "opp": "BOS",
     "pid": 2596112,
@@ -1831,6 +2187,27 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 1.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 10.0,
+     "pts": 6.0,
+     "reb": 3.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 14.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 15.5,
     "opp": "BOS",
     "pid": 4683771,
@@ -1927,18 +2304,41 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 9.0,
+     "pts": 4.0,
+     "reb": 5.0,
+     "stl": 0.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 22.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "pts": {
       "line": 4.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.4891,
-      "teleios_p_over_raw": 0.4711
+      "teleios_p_over_raw": 0.4711,
+      "went_over": false
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.535,
       "teleios_p_over": 0.5358,
-      "teleios_p_over_raw": 0.4772
+      "teleios_p_over_raw": 0.4772,
+      "went_over": false
      }
     },
     "minutes": 14.6,
@@ -2041,24 +2441,48 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 12.0,
+     "pts": 4.0,
+     "reb": 5.0,
+     "stl": 0.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 16.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "fg3m": {
       "line": 0.5,
       "market_p_over": 0.655,
       "teleios_p_over": 0.5552,
-      "teleios_p_over_raw": 0.4509
+      "teleios_p_over_raw": 0.4509,
+      "went_over": false
      },
      "pts": {
       "line": 4.5,
       "market_p_over": 0.515,
       "teleios_p_over": 0.5215,
-      "teleios_p_over_raw": 0.517
+      "teleios_p_over_raw": 0.517,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.385,
       "teleios_p_over": 0.4261,
-      "teleios_p_over_raw": 0.3279
+      "teleios_p_over_raw": 0.3279,
+      "went_over": true
      }
     },
     "minutes": 14.6,
@@ -2162,6 +2586,27 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 0.0,
+     "pts": 0.0,
+     "reb": 0.0,
+     "stl": 1.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 7.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": true,
+     "reb": false,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 13.8,
     "opp": "DET",
     "pid": 5175647,
@@ -2258,6 +2703,27 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 2.0,
+     "blk": 1.0,
+     "fg3m": 0.0,
+     "pra": 3.0,
+     "pts": 0.0,
+     "reb": 1.0,
+     "stl": 2.0,
+     "tov": 2.0
+    },
+    "actual_minutes": 13.0,
+    "in80": {
+     "ast": true,
+     "blk": false,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 13.3,
     "opp": "BOS",
     "pid": 4397449,
@@ -2437,6 +2903,7 @@
       3.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": {
      "ast": 0.5,
      "blk": 0.0,
@@ -2450,6 +2917,27 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 2.0,
+     "fg3m": 3.0,
+     "pra": 22.0,
+     "pts": 17.0,
+     "reb": 5.0,
+     "stl": 1.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 19.0,
+    "in80": {
+     "ast": true,
+     "blk": false,
+     "fg3m": false,
+     "pra": false,
+     "pts": false,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 11.2,
     "opp": "DET",
     "pid": 4683689,
@@ -2546,6 +3034,27 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 0.0,
+     "pts": 0.0,
+     "reb": 0.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 2.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 11.1,
     "opp": "BOS",
     "pid": 4700852,
@@ -2642,6 +3151,27 @@
     "team": "DET"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 2.0,
+     "pts": 2.0,
+     "reb": 0.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 4.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 9.9,
     "opp": "DET",
     "pid": 4277951,
@@ -2821,6 +3351,7 @@
       2.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": null,
     "team": "BOS"
    },
@@ -2908,6 +3439,7 @@
       1.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": {
      "ast": 1.56,
      "blk": 0.11,
@@ -3004,6 +3536,7 @@
       1.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": {
      "ast": 0.0,
      "blk": 0.0,
@@ -3100,6 +3633,7 @@
       2.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": {
      "ast": 0.4,
      "blk": 0.1,
@@ -3113,6 +3647,27 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 0.0,
+     "pts": 0.0,
+     "reb": 0.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 1.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 7.6,
     "opp": "DET",
     "pid": 4397251,
@@ -3209,6 +3764,27 @@
     "team": "BOS"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 2.0,
+     "pts": 1.0,
+     "reb": 1.0,
+     "stl": 0.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 4.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 6.6,
     "opp": "BOS",
     "pid": 4397882,
@@ -3388,6 +3964,7 @@
       1.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": {
      "ast": 0.6,
      "blk": 0.0,
@@ -3484,6 +4061,7 @@
       1.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": {
      "ast": 0.2,
      "blk": 0.4,
@@ -3504,40 +4082,67 @@
   "date": "2026-12-05",
   "frozen_at": "2026-12-06 02:16 UTC",
   "game_id": 401909453,
+  "graded": true,
   "home": "POR",
   "locked": true,
   "players": [
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 14.0,
+     "pts": 5.0,
+     "reb": 6.0,
+     "stl": 0.0,
+     "tov": 2.0
+    },
+    "actual_minutes": 37.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.495,
       "teleios_p_over": 0.5148,
-      "teleios_p_over_raw": 0.4185
+      "teleios_p_over_raw": 0.4185,
+      "went_over": true
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.5036,
-      "teleios_p_over_raw": 0.3795
+      "teleios_p_over_raw": 0.3795,
+      "went_over": false
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.515,
       "teleios_p_over": 0.548,
-      "teleios_p_over_raw": 0.5154
+      "teleios_p_over_raw": 0.5154,
+      "went_over": false
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.405,
       "teleios_p_over": 0.4429,
-      "teleios_p_over_raw": 0.4062
+      "teleios_p_over_raw": 0.4062,
+      "went_over": false
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.395,
       "teleios_p_over": 0.4419,
-      "teleios_p_over_raw": 0.3483
+      "teleios_p_over_raw": 0.3483,
+      "went_over": true
      }
     },
     "minutes": 33.0,
@@ -3643,36 +4248,62 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 5.0,
+     "blk": 0.0,
+     "fg3m": 4.0,
+     "pra": 37.0,
+     "pts": 23.0,
+     "reb": 9.0,
+     "stl": 1.0,
+     "tov": 2.0
+    },
+    "actual_minutes": 39.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 5.5,
       "market_p_over": 0.615,
       "teleios_p_over": 0.6112,
-      "teleios_p_over_raw": 0.5571
+      "teleios_p_over_raw": 0.5571,
+      "went_over": false
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.575,
       "teleios_p_over": 0.5498,
-      "teleios_p_over_raw": 0.4432
+      "teleios_p_over_raw": 0.4432,
+      "went_over": true
      },
      "pra": {
       "line": 39.5,
       "market_p_over": 0.51,
       "teleios_p_over": 0.5234,
-      "teleios_p_over_raw": 0.4802
+      "teleios_p_over_raw": 0.4802,
+      "went_over": false
      },
      "pts": {
       "line": 24.5,
       "market_p_over": 0.535,
       "teleios_p_over": 0.5196,
-      "teleios_p_over_raw": 0.5143
+      "teleios_p_over_raw": 0.5143,
+      "went_over": false
      },
      "reb": {
       "line": 7.5,
       "market_p_over": 0.455,
       "teleios_p_over": 0.4866,
-      "teleios_p_over_raw": 0.4083
+      "teleios_p_over_raw": 0.4083,
+      "went_over": true
      }
     },
     "minutes": 31.2,
@@ -3778,36 +4409,62 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 2.0,
+     "blk": 1.0,
+     "fg3m": 2.0,
+     "pra": 20.0,
+     "pts": 12.0,
+     "reb": 6.0,
+     "stl": 1.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 28.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": false,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.645,
       "teleios_p_over": 0.6224,
-      "teleios_p_over_raw": 0.5738
+      "teleios_p_over_raw": 0.5738,
+      "went_over": true
      },
      "fg3m": {
       "line": 0.5,
       "market_p_over": 0.605,
       "teleios_p_over": 0.5346,
-      "teleios_p_over_raw": 0.4219
+      "teleios_p_over_raw": 0.4219,
+      "went_over": true
      },
      "pra": {
       "line": 29.5,
       "market_p_over": 0.395,
       "teleios_p_over": 0.4655,
-      "teleios_p_over_raw": 0.3994
+      "teleios_p_over_raw": 0.3994,
+      "went_over": false
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.365,
       "teleios_p_over": 0.4117,
-      "teleios_p_over_raw": 0.3633
+      "teleios_p_over_raw": 0.3633,
+      "went_over": false
      },
      "reb": {
       "line": 11.5,
       "market_p_over": 0.555,
       "teleios_p_over": 0.5741,
-      "teleios_p_over_raw": 0.5323
+      "teleios_p_over_raw": 0.5323,
+      "went_over": false
      }
     },
     "minutes": 30.2,
@@ -3913,36 +4570,62 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 3.0,
+     "pra": 21.0,
+     "pts": 15.0,
+     "reb": 3.0,
+     "stl": 0.0,
+     "tov": 3.0
+    },
+    "actual_minutes": 34.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.385,
       "teleios_p_over": 0.433,
-      "teleios_p_over_raw": 0.3109
+      "teleios_p_over_raw": 0.3109,
+      "went_over": false
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.585,
       "teleios_p_over": 0.5482,
-      "teleios_p_over_raw": 0.441
+      "teleios_p_over_raw": 0.441,
+      "went_over": true
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.625,
       "teleios_p_over": 0.6059,
-      "teleios_p_over_raw": 0.5985
+      "teleios_p_over_raw": 0.5985,
+      "went_over": true
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.555,
       "teleios_p_over": 0.5372,
-      "teleios_p_over_raw": 0.5394
+      "teleios_p_over_raw": 0.5394,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.415,
       "teleios_p_over": 0.4497,
-      "teleios_p_over_raw": 0.3585
+      "teleios_p_over_raw": 0.3585,
+      "went_over": false
      }
     },
     "minutes": 28.4,
@@ -4048,36 +4731,62 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 9.0,
+     "pts": 2.0,
+     "reb": 4.0,
+     "stl": 0.0,
+     "tov": 2.0
+    },
+    "actual_minutes": 21.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.585,
       "teleios_p_over": 0.5749,
-      "teleios_p_over_raw": 0.504
+      "teleios_p_over_raw": 0.504,
+      "went_over": true
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.425,
       "teleios_p_over": 0.4353,
-      "teleios_p_over_raw": 0.2928
+      "teleios_p_over_raw": 0.2928,
+      "went_over": false
      },
      "pra": {
       "line": 14.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.5236,
-      "teleios_p_over_raw": 0.4806
+      "teleios_p_over_raw": 0.4806,
+      "went_over": false
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.375,
       "teleios_p_over": 0.4223,
-      "teleios_p_over_raw": 0.3777
+      "teleios_p_over_raw": 0.3777,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5391,
-      "teleios_p_over_raw": 0.4819
+      "teleios_p_over_raw": 0.4819,
+      "went_over": true
      }
     },
     "minutes": 28.0,
@@ -4183,36 +4892,62 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 2.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 19.0,
+     "pts": 9.0,
+     "reb": 8.0,
+     "stl": 1.0,
+     "tov": 4.0
+    },
+    "actual_minutes": 28.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.465,
       "teleios_p_over": 0.4969,
-      "teleios_p_over_raw": 0.3939
+      "teleios_p_over_raw": 0.3939,
+      "went_over": false
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.605,
       "teleios_p_over": 0.5727,
-      "teleios_p_over_raw": 0.476
+      "teleios_p_over_raw": 0.476,
+      "went_over": false
      },
      "pra": {
       "line": 29.5,
       "market_p_over": 0.415,
       "teleios_p_over": 0.4623,
-      "teleios_p_over_raw": 0.3949
+      "teleios_p_over_raw": 0.3949,
+      "went_over": false
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.645,
       "teleios_p_over": 0.5938,
-      "teleios_p_over_raw": 0.619
+      "teleios_p_over_raw": 0.619,
+      "went_over": false
      },
      "reb": {
       "line": 7.5,
       "market_p_over": 0.445,
       "teleios_p_over": 0.4875,
-      "teleios_p_over_raw": 0.4095
+      "teleios_p_over_raw": 0.4095,
+      "went_over": true
      }
     },
     "minutes": 27.7,
@@ -4318,36 +5053,62 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 1.0,
+     "blk": 0.0,
+     "fg3m": 4.0,
+     "pra": 30.0,
+     "pts": 26.0,
+     "reb": 3.0,
+     "stl": 1.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 33.0,
+    "in80": {
+     "ast": false,
+     "blk": true,
+     "fg3m": false,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 5.5,
       "market_p_over": 0.635,
       "teleios_p_over": 0.6274,
-      "teleios_p_over_raw": 0.581
+      "teleios_p_over_raw": 0.581,
+      "went_over": false
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.415,
       "teleios_p_over": 0.4268,
-      "teleios_p_over_raw": 0.2827
+      "teleios_p_over_raw": 0.2827,
+      "went_over": true
      },
      "pra": {
       "line": 29.5,
       "market_p_over": 0.485,
       "teleios_p_over": 0.5102,
-      "teleios_p_over_raw": 0.4616
+      "teleios_p_over_raw": 0.4616,
+      "went_over": true
      },
      "pts": {
       "line": 19.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.4793,
-      "teleios_p_over_raw": 0.4571
+      "teleios_p_over_raw": 0.4571,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.435,
       "teleios_p_over": 0.4569,
-      "teleios_p_over_raw": 0.3681
+      "teleios_p_over_raw": 0.3681,
+      "went_over": false
      }
     },
     "minutes": 26.8,
@@ -4453,36 +5214,62 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 3.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 21.0,
+     "pts": 15.0,
+     "reb": 3.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 27.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 3.5,
       "market_p_over": 0.645,
       "teleios_p_over": 0.6298,
-      "teleios_p_over_raw": 0.5846
+      "teleios_p_over_raw": 0.5846,
+      "went_over": false
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.415,
       "teleios_p_over": 0.4524,
-      "teleios_p_over_raw": 0.3137
+      "teleios_p_over_raw": 0.3137,
+      "went_over": false
      },
      "pra": {
       "line": 29.5,
       "market_p_over": 0.425,
       "teleios_p_over": 0.4758,
-      "teleios_p_over_raw": 0.4135
+      "teleios_p_over_raw": 0.4135,
+      "went_over": false
      },
      "pts": {
       "line": 19.5,
       "market_p_over": 0.525,
       "teleios_p_over": 0.5218,
-      "teleios_p_over_raw": 0.5175
+      "teleios_p_over_raw": 0.5175,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.385,
       "teleios_p_over": 0.4306,
-      "teleios_p_over_raw": 0.3336
+      "teleios_p_over_raw": 0.3336,
+      "went_over": false
      }
     },
     "minutes": 26.0,
@@ -4588,36 +5375,62 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 7.0,
+     "blk": 0.0,
+     "fg3m": 5.0,
+     "pra": 36.0,
+     "pts": 24.0,
+     "reb": 5.0,
+     "stl": 0.0,
+     "tov": 2.0
+    },
+    "actual_minutes": 32.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": false,
+     "pra": false,
+     "pts": false,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 5.5,
       "market_p_over": 0.425,
       "teleios_p_over": 0.4959,
-      "teleios_p_over_raw": 0.3926
+      "teleios_p_over_raw": 0.3926,
+      "went_over": true
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.535,
       "teleios_p_over": 0.537,
-      "teleios_p_over_raw": 0.4252
+      "teleios_p_over_raw": 0.4252,
+      "went_over": true
      },
      "pra": {
       "line": 19.5,
       "market_p_over": 0.555,
       "teleios_p_over": 0.5778,
-      "teleios_p_over_raw": 0.5581
+      "teleios_p_over_raw": 0.5581,
+      "went_over": true
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.355,
       "teleios_p_over": 0.4003,
-      "teleios_p_over_raw": 0.3479
+      "teleios_p_over_raw": 0.3479,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.385,
       "teleios_p_over": 0.4291,
-      "teleios_p_over_raw": 0.3317
+      "teleios_p_over_raw": 0.3317,
+      "went_over": true
      }
     },
     "minutes": 24.9,
@@ -4723,36 +5536,62 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 4.0,
+     "blk": 1.0,
+     "fg3m": 1.0,
+     "pra": 20.0,
+     "pts": 9.0,
+     "reb": 7.0,
+     "stl": 1.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 27.0,
+    "in80": {
+     "ast": false,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "ast": {
       "line": 1.5,
       "market_p_over": 0.505,
       "teleios_p_over": 0.5127,
-      "teleios_p_over_raw": 0.4156
+      "teleios_p_over_raw": 0.4156,
+      "went_over": true
      },
      "fg3m": {
       "line": 0.5,
       "market_p_over": 0.585,
       "teleios_p_over": 0.485,
-      "teleios_p_over_raw": 0.3549
+      "teleios_p_over_raw": 0.3549,
+      "went_over": true
      },
      "pra": {
       "line": 14.5,
       "market_p_over": 0.39,
       "teleios_p_over": 0.4346,
-      "teleios_p_over_raw": 0.3576
+      "teleios_p_over_raw": 0.3576,
+      "went_over": true
      },
      "pts": {
       "line": 4.5,
       "market_p_over": 0.685,
       "teleios_p_over": 0.6171,
-      "teleios_p_over_raw": 0.6511
+      "teleios_p_over_raw": 0.6511,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.585,
       "teleios_p_over": 0.5613,
-      "teleios_p_over_raw": 0.5138
+      "teleios_p_over_raw": 0.5138,
+      "went_over": true
      }
     },
     "minutes": 23.8,
@@ -4858,24 +5697,48 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 1.0,
+     "blk": 0.0,
+     "fg3m": 2.0,
+     "pra": 16.0,
+     "pts": 9.0,
+     "reb": 6.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 26.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.495,
       "teleios_p_over": 0.5029,
-      "teleios_p_over_raw": 0.3786
+      "teleios_p_over_raw": 0.3786,
+      "went_over": true
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.485,
       "teleios_p_over": 0.51,
-      "teleios_p_over_raw": 0.5007
+      "teleios_p_over_raw": 0.5007,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.395,
       "teleios_p_over": 0.4321,
-      "teleios_p_over_raw": 0.3356
+      "teleios_p_over_raw": 0.3356,
+      "went_over": true
      }
     },
     "minutes": 23.6,
@@ -4979,24 +5842,48 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 13.0,
+     "pts": 8.0,
+     "reb": 5.0,
+     "stl": 2.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 18.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "fg3m": {
       "line": 0.5,
       "market_p_over": 0.645,
       "teleios_p_over": 0.5674,
-      "teleios_p_over_raw": 0.4683
+      "teleios_p_over_raw": 0.4683,
+      "went_over": true
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.365,
       "teleios_p_over": 0.4248,
-      "teleios_p_over_raw": 0.3811
+      "teleios_p_over_raw": 0.3811,
+      "went_over": false
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.575,
       "teleios_p_over": 0.5685,
-      "teleios_p_over_raw": 0.5243
+      "teleios_p_over_raw": 0.5243,
+      "went_over": true
      }
     },
     "minutes": 20.6,
@@ -5100,24 +5987,48 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 2.0,
+     "blk": 3.0,
+     "fg3m": 0.0,
+     "pra": 22.0,
+     "pts": 13.0,
+     "reb": 7.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 21.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "fg3m": {
       "line": 0.5,
       "market_p_over": 0.555,
       "teleios_p_over": 0.4752,
-      "teleios_p_over_raw": 0.3423
+      "teleios_p_over_raw": 0.3423,
+      "went_over": false
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.435,
       "teleios_p_over": 0.4663,
-      "teleios_p_over_raw": 0.4389
+      "teleios_p_over_raw": 0.4389,
+      "went_over": true
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.565,
       "teleios_p_over": 0.5552,
-      "teleios_p_over_raw": 0.5051
+      "teleios_p_over_raw": 0.5051,
+      "went_over": true
      }
     },
     "minutes": 17.7,
@@ -5221,18 +6132,41 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 1.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 17.0,
+     "pts": 9.0,
+     "reb": 7.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 22.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "pts": {
       "line": 9.5,
       "market_p_over": 0.415,
       "teleios_p_over": 0.4376,
-      "teleios_p_over_raw": 0.3988
+      "teleios_p_over_raw": 0.3988,
+      "went_over": false
      },
      "reb": {
       "line": 7.5,
       "market_p_over": 0.425,
       "teleios_p_over": 0.4554,
-      "teleios_p_over_raw": 0.3661
+      "teleios_p_over_raw": 0.3661,
+      "went_over": false
      }
     },
     "minutes": 17.4,
@@ -5335,18 +6269,41 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 1.0,
+     "blk": 1.0,
+     "fg3m": 0.0,
+     "pra": 11.0,
+     "pts": 0.0,
+     "reb": 10.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 17.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": false,
+     "reb": false,
+     "stl": true,
+     "tov": true
+    },
     "market": {
      "pts": {
       "line": 4.5,
       "market_p_over": 0.535,
       "teleios_p_over": 0.5575,
-      "teleios_p_over_raw": 0.5682
+      "teleios_p_over_raw": 0.5682,
+      "went_over": false
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.475,
       "teleios_p_over": 0.5226,
-      "teleios_p_over_raw": 0.4585
+      "teleios_p_over_raw": 0.4585,
+      "went_over": true
      }
     },
     "minutes": 16.8,
@@ -5449,6 +6406,27 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 1.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 10.0,
+     "pts": 6.0,
+     "reb": 3.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 8.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 16.7,
     "opp": "POR",
     "pid": 4781746,
@@ -5545,6 +6523,27 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 2.0,
+     "pts": 0.0,
+     "reb": 2.0,
+     "stl": 0.0,
+     "tov": 1.0
+    },
+    "actual_minutes": 6.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": false,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 13.7,
     "opp": "POR",
     "pid": 4595400,
@@ -5641,6 +6640,27 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 1.0,
+     "fg3m": 0.0,
+     "pra": 4.0,
+     "pts": 0.0,
+     "reb": 4.0,
+     "stl": 1.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 23.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 13.3,
     "opp": "POR",
     "pid": 4683934,
@@ -5737,6 +6757,27 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 1.0,
+     "pra": 5.0,
+     "pts": 5.0,
+     "reb": 0.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 8.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 12.7,
     "opp": "MEM",
     "pid": 4706557,
@@ -5833,6 +6874,27 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 1.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 3.0,
+     "pts": 0.0,
+     "reb": 2.0,
+     "stl": 1.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 10.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 11.2,
     "opp": "MEM",
     "pid": 4066399,
@@ -5929,6 +6991,27 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 0.0,
+     "pts": 0.0,
+     "reb": 0.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 7.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": false,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 10.5,
     "opp": "MEM",
     "pid": 4703889,
@@ -6025,6 +7108,27 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 1.0,
+     "pts": 0.0,
+     "reb": 1.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 2.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 9.7,
     "opp": "POR",
     "pid": 4593016,
@@ -6121,6 +7225,27 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 1.0,
+     "pts": 0.0,
+     "reb": 1.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 2.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 9.1,
     "opp": "POR",
     "pid": 4596528,
@@ -6217,6 +7342,27 @@
     "team": "MEM"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 1.0,
+     "pts": 0.0,
+     "reb": 1.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 2.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 7.9,
     "opp": "MEM",
     "pid": 4592435,
@@ -6313,6 +7459,27 @@
     "team": "POR"
    },
    {
+    "actual": {
+     "ast": 0.0,
+     "blk": 0.0,
+     "fg3m": 0.0,
+     "pra": 0.0,
+     "pts": 0.0,
+     "reb": 0.0,
+     "stl": 0.0,
+     "tov": 0.0
+    },
+    "actual_minutes": 2.0,
+    "in80": {
+     "ast": true,
+     "blk": true,
+     "fg3m": true,
+     "pra": true,
+     "pts": true,
+     "reb": true,
+     "stl": true,
+     "tov": true
+    },
     "minutes": 4.4,
     "opp": "MEM",
     "pid": 4593043,
@@ -6492,6 +7659,7 @@
       0.0
      ]
     },
+    "result": "void (did not play)",
     "season_avg": {
      "ast": 0.0,
      "blk": 0.29,
