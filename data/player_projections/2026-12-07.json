@@ -2,7 +2,7 @@
  "401937103": {
   "away": "MIA",
   "date": "2026-12-07",
-  "frozen_at": "2026-12-07 02:27 UTC",
+  "frozen_at": "2026-12-07 04:11 UTC",
   "game_id": 401937103,
   "home": "IND",
   "locked": false,
@@ -200,19 +200,51 @@
     "team": "MIA"
    },
    {
+    "market": {
+     "ast": {
+      "line": 7.5,
+      "market_p_over": 0.395,
+      "teleios_p_over": 0.4745,
+      "teleios_p_over_raw": 0.3647
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.585,
+      "teleios_p_over": 0.5573,
+      "teleios_p_over_raw": 0.4521
+     },
+     "pra": {
+      "line": 24.5,
+      "market_p_over": 0.505,
+      "teleios_p_over": 0.5291,
+      "teleios_p_over_raw": 0.4884
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.49,
+      "teleios_p_over": 0.4929,
+      "teleios_p_over_raw": 0.4799
+     }
+    },
     "minutes": 28.4,
     "opp": "MIA",
     "pid": 4395712,
     "player": "Andrew Nembhard",
     "proj": {
-     "ast": 7.05,
+     "ast": 6.72,
      "blk": 0.17,
-     "fg3m": 1.77,
-     "pra": 22.8,
-     "pts": 13.51,
+     "fg3m": 1.86,
+     "pra": 24.25,
+     "pts": 14.17,
      "reb": 2.24,
      "stl": 0.84,
      "tov": 2.14
+    },
+    "proj_raw": {
+     "ast": 7.05,
+     "fg3m": 1.77,
+     "pra": 22.8,
+     "pts": 13.51
     },
     "questionable": false,
     "range50": {
@@ -229,12 +261,12 @@
       3.0
      ],
      "pra": [
-      17.2,
-      28.4
+      18.5,
+      30.0
      ],
      "pts": [
-      9.2,
-      17.8
+      9.8,
+      18.6
      ],
      "reb": [
       1.0,
@@ -260,15 +292,15 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      5.0
      ],
      "pra": [
-      12.1,
-      33.5
+      13.2,
+      35.3
      ],
      "pts": [
-      5.3,
-      21.7
+      5.8,
+      22.6
      ],
      "reb": [
       0.0,
@@ -392,19 +424,44 @@
     "team": "MIA"
    },
    {
+    "market": {
+     "ast": {
+      "line": 3.5,
+      "market_p_over": 0.44,
+      "teleios_p_over": 0.4895,
+      "teleios_p_over_raw": 0.3845
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.54,
+      "teleios_p_over": 0.5214,
+      "teleios_p_over_raw": 0.4022
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.56,
+      "teleios_p_over": 0.5483,
+      "teleios_p_over_raw": 0.4942
+     }
+    },
     "minutes": 27.8,
     "opp": "MIA",
     "pid": 3149673,
     "player": "Pascal Siakam",
     "proj": {
-     "ast": 3.25,
+     "ast": 3.18,
      "blk": 0.17,
-     "fg3m": 1.54,
+     "fg3m": 1.64,
      "pra": 28.88,
      "pts": 20.47,
-     "reb": 5.16,
+     "reb": 5.77,
      "stl": 0.86,
      "tov": 1.63
+    },
+    "proj_raw": {
+     "ast": 3.25,
+     "fg3m": 1.54,
+     "reb": 5.16
     },
     "questionable": false,
     "range50": {
@@ -429,7 +486,7 @@
       25.8
      ],
      "reb": [
-      3.0,
+      4.0,
       7.0
      ],
      "stl": [
@@ -464,7 +521,7 @@
      ],
      "reb": [
       2.0,
-      9.0
+      10.0
      ],
      "stl": [
       0.0,
@@ -488,19 +545,58 @@
     "team": "IND"
    },
    {
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.5892,
+      "teleios_p_over_raw": 0.5247
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.61,
+      "teleios_p_over": 0.5665,
+      "teleios_p_over_raw": 0.4652
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.5,
+      "teleios_p_over": 0.5199,
+      "teleios_p_over_raw": 0.4754
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.37,
+      "teleios_p_over": 0.3965,
+      "teleios_p_over_raw": 0.3466
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.33,
+      "teleios_p_over": 0.3678,
+      "teleios_p_over_raw": 0.2568
+     }
+    },
     "minutes": 27.2,
     "opp": "MIA",
     "pid": 4396909,
     "player": "Aaron Nesmith",
     "proj": {
-     "ast": 2.17,
+     "ast": 1.91,
      "blk": 0.34,
+     "fg3m": 1.92,
+     "pra": 19.03,
+     "pts": 12.11,
+     "reb": 4.14,
+     "stl": 0.79,
+     "tov": 1.34
+    },
+    "proj_raw": {
+     "ast": 2.17,
      "fg3m": 1.7,
      "pra": 17.13,
      "pts": 11.34,
-     "reb": 3.62,
-     "stl": 0.79,
-     "tov": 1.34
+     "reb": 3.62
     },
     "questionable": false,
     "range50": {
@@ -517,16 +613,16 @@
       3.0
      ],
      "pra": [
-      12.3,
-      22.0
+      13.9,
+      24.2
      ],
      "pts": [
-      7.4,
-      15.3
+      8.0,
+      16.2
      ],
      "reb": [
       2.0,
-      5.0
+      6.0
      ],
      "stl": [
       0.0,
@@ -540,7 +636,7 @@
     "range80": {
      "ast": [
       0.0,
-      5.0
+      4.0
      ],
      "blk": [
       0.0,
@@ -548,15 +644,15 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      5.0
      ],
      "pra": [
-      7.9,
-      26.4
+      9.3,
+      28.8
      ],
      "pts": [
-      3.8,
-      18.9
+      4.3,
+      19.9
      ],
      "reb": [
       1.0,
@@ -584,19 +680,51 @@
     "team": "IND"
    },
    {
+    "market": {
+     "ast": {
+      "line": 7.5,
+      "market_p_over": 0.44,
+      "teleios_p_over": 0.5036,
+      "teleios_p_over_raw": 0.4036
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.61,
+      "teleios_p_over": 0.5857,
+      "teleios_p_over_raw": 0.493
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.725,
+      "teleios_p_over": 0.6648,
+      "teleios_p_over_raw": 0.7166
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.395,
+      "teleios_p_over": 0.444,
+      "teleios_p_over_raw": 0.3509
+     }
+    },
     "minutes": 24.4,
     "opp": "MIA",
     "pid": 4396993,
     "player": "Tyrese Haliburton",
     "proj": {
-     "ast": 7.11,
+     "ast": 7.03,
      "blk": 0.44,
-     "fg3m": 2.12,
+     "fg3m": 2.05,
      "pra": 25.15,
-     "pts": 14.71,
-     "reb": 3.33,
+     "pts": 13.11,
+     "reb": 3.0,
      "stl": 0.91,
      "tov": 1.39
+    },
+    "proj_raw": {
+     "ast": 7.11,
+     "fg3m": 2.12,
+     "pts": 14.71,
+     "reb": 3.33
     },
     "questionable": false,
     "range50": {
@@ -617,12 +745,12 @@
       31.1
      ],
      "pts": [
-      10.2,
-      19.2
+      8.9,
+      17.4
      ],
      "reb": [
       2.0,
-      5.0
+      4.0
      ],
      "stl": [
       0.0,
@@ -651,8 +779,8 @@
       36.4
      ],
      "pts": [
-      6.2,
-      23.3
+      5.0,
+      21.2
      ],
      "reb": [
       1.0,
@@ -680,25 +808,57 @@
     "team": "IND"
    },
    {
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.345,
+      "teleios_p_over": 0.3762,
+      "teleios_p_over_raw": 0.245
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.4295,
+      "teleios_p_over_raw": 0.2852
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.395,
+      "teleios_p_over": 0.4499,
+      "teleios_p_over_raw": 0.3787
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.56,
+      "teleios_p_over": 0.5497,
+      "teleios_p_over_raw": 0.4962
+     }
+    },
     "minutes": 23.6,
     "opp": "MIA",
     "pid": 3133603,
     "player": "Kelly Oubre Jr.",
     "proj": {
-     "ast": 1.09,
+     "ast": 0.95,
      "blk": 0.59,
-     "fg3m": 1.23,
-     "pra": 16.51,
+     "fg3m": 1.16,
+     "pra": 17.26,
      "pts": 11.87,
-     "reb": 3.55,
+     "reb": 3.78,
      "stl": 0.84,
      "tov": 0.87
+    },
+    "proj_raw": {
+     "ast": 1.09,
+     "fg3m": 1.23,
+     "pra": 16.51,
+     "reb": 3.55
     },
     "questionable": false,
     "range50": {
      "ast": [
       0.0,
-      2.0
+      1.0
      ],
      "blk": [
       0.0,
@@ -709,8 +869,8 @@
       2.0
      ],
      "pra": [
-      11.7,
-      21.3
+      12.4,
+      22.2
      ],
      "pts": [
       7.8,
@@ -732,7 +892,7 @@
     "range80": {
      "ast": [
       0.0,
-      3.0
+      2.0
      ],
      "blk": [
       0.0,
@@ -743,8 +903,8 @@
       3.0
      ],
      "pra": [
-      7.4,
-      25.6
+      8.0,
+      26.6
      ],
      "pts": [
       4.2,
@@ -872,6 +1032,26 @@
     "team": "MIA"
    },
    {
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.58,
+      "teleios_p_over": 0.5694,
+      "teleios_p_over_raw": 0.4961
+     },
+     "pra": {
+      "line": 29.5,
+      "market_p_over": 0.3,
+      "teleios_p_over": 0.3476,
+      "teleios_p_over_raw": 0.2495
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.33,
+      "teleios_p_over": 0.3555,
+      "teleios_p_over_raw": 0.2929
+     }
+    },
     "minutes": 22.8,
     "opp": "MIA",
     "pid": 4017837,
@@ -880,11 +1060,16 @@
      "ast": 1.8,
      "blk": 0.47,
      "fg3m": 0.02,
-     "pra": 20.65,
-     "pts": 10.2,
+     "pra": 23.75,
+     "pts": 11.31,
      "reb": 8.65,
      "stl": 0.47,
      "tov": 1.38
+    },
+    "proj_raw": {
+     "ast": 1.8,
+     "pra": 20.65,
+     "pts": 10.2
     },
     "questionable": false,
     "range50": {
@@ -901,12 +1086,12 @@
       0.0
      ],
      "pra": [
-      15.3,
-      26.0
+      18.0,
+      29.5
      ],
      "pts": [
-      6.5,
-      14.0
+      7.4,
+      15.3
      ],
      "reb": [
       6.0,
@@ -935,12 +1120,12 @@
       0.0
      ],
      "pra": [
-      10.5,
-      30.8
+      12.9,
+      34.7
      ],
      "pts": [
-      3.1,
-      17.3
+      3.8,
+      18.8
      ],
      "reb": [
       4.0,
@@ -2980,7 +3165,7 @@
  "401937104": {
   "away": "CHA",
   "date": "2026-12-07",
-  "frozen_at": "2026-12-07 02:27 UTC",
+  "frozen_at": "2026-12-07 04:11 UTC",
   "game_id": 401937104,
   "home": "TOR",
   "locked": false,
@@ -5766,7 +5951,7 @@
  "401937105": {
   "away": "BKN",
   "date": "2026-12-07",
-  "frozen_at": "2026-12-07 02:27 UTC",
+  "frozen_at": "2026-12-07 04:11 UTC",
   "game_id": 401937105,
   "home": "CHI",
   "locked": false,
@@ -8744,7 +8929,7 @@
  "401937106": {
   "away": "GSW",
   "date": "2026-12-07",
-  "frozen_at": "2026-12-07 02:27 UTC",
+  "frozen_at": "2026-12-07 04:11 UTC",
   "game_id": 401937106,
   "home": "NOP",
   "locked": false,

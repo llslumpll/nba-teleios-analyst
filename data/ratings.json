@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-07 02:27 UTC",
+ "as_of": "2026-12-07 04:11 UTC",
  "games_in_fit": 2449,
  "situation_effects": {
   "home_court": 1.176,
@@ -465,84 +465,90 @@
   },
   "CLE": {
    "name": "Cleveland Cavaliers",
-   "strength_now": 4.07,
+   "strength_now": 3.99,
    "strength_healthy": 4.33,
    "team_term": 1.9,
    "out": [
     "Evan Mobley",
     "Norchad Omier",
-    "Meleek Thomas",
     "Nae'Qwan Tomlin"
    ],
-   "questionable": [],
+   "questionable": [
+    "Meleek Thomas"
+   ],
    "rotation": [
     {
      "player": "Sam Merrill",
-     "minutes": 22.9,
+     "minutes": 21.6,
      "rating": 2.15
     },
     {
      "player": "Jarrett Allen",
-     "minutes": 28.8,
+     "minutes": 27.2,
      "rating": 1.71
     },
     {
      "player": "Donovan Mitchell",
-     "minutes": 33.1,
+     "minutes": 31.3,
      "rating": 0.87
     },
     {
      "player": "Thomas Bryant",
-     "minutes": 13.8,
+     "minutes": 13.1,
      "rating": 1.42
     },
     {
      "player": "Craig Porter Jr.",
-     "minutes": 10.3,
+     "minutes": 9.7,
      "rating": 1.28
     },
     {
+     "player": "Meleek Thomas",
+     "minutes": 13.2,
+     "rating": 0.14
+    },
+    {
      "player": "Zack Austin",
-     "minutes": 2.9,
+     "minutes": 2.7,
      "rating": -0.11
     },
     {
      "player": "Khalifa Diop",
-     "minutes": 2.9,
+     "minutes": 2.7,
      "rating": -0.28
     },
     {
      "player": "Riley Minix",
-     "minutes": 6.1,
+     "minutes": 5.7,
      "rating": -0.29
     },
     {
      "player": "Mario Hezonja",
-     "minutes": 16.0,
+     "minutes": 15.1,
      "rating": -0.12
     },
     {
      "player": "Jaylon Tyson",
-     "minutes": 22.9,
+     "minutes": 21.7,
      "rating": -0.29
     },
     {
      "player": "Tyrese Proctor",
-     "minutes": 20.7,
+     "minutes": 19.6,
      "rating": -0.52
     },
     {
      "player": "James Harden",
-     "minutes": 33.2,
+     "minutes": 31.4,
      "rating": -0.49
     },
     {
      "player": "Peyton Watson",
-     "minutes": 26.3,
+     "minutes": 24.9,
      "rating": -0.66
     }
    ],
-   "rank_now": 12
+   "rank_now": 13
   },
   "DAL": {
    "name": "Dallas Mavericks",
@@ -722,7 +728,7 @@
      "rating": -1.64
     }
    ],
-   "rank_now": 13
+   "rank_now": 12
   },
   "DET": {
    "name": "Detroit Pistons",
@@ -1550,80 +1556,86 @@
   },
   "MIN": {
    "name": "Minnesota Timberwolves",
-   "strength_now": 7.51,
+   "strength_now": 7.99,
    "strength_healthy": 8.77,
    "team_term": 3.52,
    "out": [
     "LaMelo Ball",
     "Jaylen Clark",
     "Donte DiVincenzo",
-    "Anthony Edwards",
+    "Anthony Edwards"
+   ],
+   "questionable": [
     "Jaden McDaniels"
    ],
-   "questionable": [],
    "rotation": [
     {
      "player": "Rudy Gobert",
-     "minutes": 33.7,
+     "minutes": 30.5,
      "rating": 2.84
     },
     {
      "player": "Jonathan Kuminga",
-     "minutes": 37.6,
+     "minutes": 34.0,
      "rating": 1.37
     },
     {
+     "player": "Jaden McDaniels",
+     "minutes": 22.6,
+     "rating": 1.83
+    },
+    {
      "player": "Trey Lyles",
-     "minutes": 24.0,
+     "minutes": 21.8,
      "rating": 1.59
     },
     {
      "player": "Joan Beringer",
-     "minutes": 23.4,
+     "minutes": 21.2,
      "rating": 1.32
     },
     {
      "player": "Bones Hyland",
-     "minutes": 22.7,
+     "minutes": 20.6,
      "rating": 0.78
     },
     {
      "player": "Zyon Pullin",
-     "minutes": 11.3,
+     "minutes": 10.2,
      "rating": 0.14
     },
     {
      "player": "Isaiah Evans",
-     "minutes": 1.9,
+     "minutes": 1.8,
      "rating": 0.16
     },
     {
      "player": "Ayo Dosunmu",
-     "minutes": 38.6,
+     "minutes": 35.0,
      "rating": -0.03
     },
     {
      "player": "Johni Broome",
-     "minutes": 2.0,
+     "minutes": 1.8,
      "rating": -0.63
     },
     {
      "player": "Rocco Zikarsky",
-     "minutes": 3.9,
+     "minutes": 3.5,
      "rating": -0.64
     },
     {
      "player": "Terrence Shannon Jr.",
-     "minutes": 29.8,
+     "minutes": 27.0,
      "rating": -0.59
     },
     {
      "player": "Cody Williams",
-     "minutes": 11.1,
+     "minutes": 10.1,
      "rating": -1.97
     }
    ],
-   "rank_now": 6
+   "rank_now": 4
   },
   "NOP": {
    "name": "New Orleans Pelicans",
@@ -1732,94 +1744,99 @@
   },
   "NYK": {
    "name": "New York Knicks",
-   "strength_now": 8.51,
+   "strength_now": 7.96,
    "strength_healthy": 7.57,
    "team_term": 3.11,
    "out": [
-    "OG Anunoby",
     "Jordan Clarkson"
    ],
    "questionable": [
-    "Jaden Akins"
+    "Jaden Akins",
+    "OG Anunoby"
    ],
    "rotation": [
     {
      "player": "Karl-Anthony Towns",
-     "minutes": 31.5,
+     "minutes": 28.9,
      "rating": 2.52
     },
     {
      "player": "Josh Hart",
-     "minutes": 30.9,
+     "minutes": 28.4,
      "rating": 2.57
     },
     {
      "player": "Jalen Brunson",
-     "minutes": 33.6,
+     "minutes": 30.8,
      "rating": 2.13
     },
     {
      "player": "Landry Shamet",
-     "minutes": 28.1,
+     "minutes": 25.7,
      "rating": 1.0
     },
     {
      "player": "Tyler Kolek",
-     "minutes": 10.6,
+     "minutes": 9.7,
      "rating": 1.51
     },
     {
      "player": "Mohamed Diawara",
-     "minutes": 10.3,
+     "minutes": 9.5,
      "rating": 1.1
     },
     {
      "player": "Mikal Bridges",
-     "minutes": 29.7,
+     "minutes": 27.2,
      "rating": 0.12
     },
     {
      "player": "Jose Alvarado",
-     "minutes": 12.3,
+     "minutes": 11.3,
      "rating": 0.29
     },
     {
      "player": "Andre Drummond",
-     "minutes": 6.6,
+     "minutes": 6.1,
      "rating": 0.43
     },
     {
      "player": "Pacome Dadiet",
-     "minutes": 10.3,
+     "minutes": 9.5,
      "rating": 0.0
     },
     {
      "player": "Jaden Akins",
-     "minutes": 1.2,
+     "minutes": 1.1,
      "rating": -0.19
     },
     {
      "player": "Tyler Nickel",
-     "minutes": 4.5,
+     "minutes": 4.1,
      "rating": -0.07
     },
     {
      "player": "Dalton Knecht",
-     "minutes": 2.9,
+     "minutes": 2.6,
      "rating": -0.24
     },
     {
+     "player": "OG Anunoby",
+     "minutes": 19.8,
+     "rating": -0.26
+    },
+    {
      "player": "Miles McBride",
-     "minutes": 15.9,
+     "minutes": 14.6,
      "rating": -0.55
     },
     {
      "player": "James Wiseman",
-     "minutes": 11.6,
+     "minutes": 10.6,
      "rating": -2.28
     }
    ],
-   "rank_now": 4
+   "rank_now": 6
   },
   "OKC": {
    "name": "Oklahoma City Thunder",
@@ -2599,81 +2616,87 @@
   },
   "WAS": {
    "name": "Washington Wizards",
-   "strength_now": -4.61,
+   "strength_now": -4.51,
    "strength_healthy": -4.5,
    "team_term": -4.37,
    "out": [
-    "Deandre Ayton",
     "Justin Champagnie",
     "Felix Okpara",
     "Tristan Vukcevic",
     "Jamir Watkins"
    ],
-   "questionable": [],
+   "questionable": [
+    "Deandre Ayton"
+   ],
    "rotation": [
     {
      "player": "Anthony Davis",
-     "minutes": 32.5,
+     "minutes": 31.6,
      "rating": 3.47
     },
     {
      "player": "Kyshawn George",
-     "minutes": 31.1,
+     "minutes": 30.3,
      "rating": 0.5
     },
     {
+     "player": "Deandre Ayton",
+     "minutes": 6.3,
+     "rating": 0.7
+    },
+    {
      "player": "Alex Sarr",
-     "minutes": 24.2,
+     "minutes": 23.6,
      "rating": 0.08
     },
     {
      "player": "Reece Beekman",
-     "minutes": 0.5,
+     "minutes": 0.4,
      "rating": -0.47
     },
     {
      "player": "Tre Johnson",
-     "minutes": 16.2,
+     "minutes": 15.8,
      "rating": -0.17
     },
     {
      "player": "AJ Dybantsa",
-     "minutes": 32.4,
+     "minutes": 31.5,
      "rating": -0.16
     },
     {
      "player": "Tre Mann",
-     "minutes": 4.3,
+     "minutes": 4.2,
      "rating": -1.53
     },
     {
      "player": "Bilal Coulibaly",
-     "minutes": 21.8,
+     "minutes": 21.2,
      "rating": -0.4
     },
     {
      "player": "Trae Young",
-     "minutes": 29.9,
+     "minutes": 29.1,
      "rating": -0.52
     },
     {
      "player": "Khris Middleton",
-     "minutes": 13.3,
+     "minutes": 12.9,
      "rating": -1.19
     },
     {
      "player": "Anthony Gill",
-     "minutes": 11.8,
+     "minutes": 11.5,
      "rating": -2.37
     },
     {
      "player": "Bub Carrington",
-     "minutes": 11.5,
+     "minutes": 11.2,
      "rating": -2.48
     },
     {
      "player": "Will Riley",
-     "minutes": 10.6,
+     "minutes": 10.4,
      "rating": -2.86
     }
    ],
@@ -2962,20 +2985,20 @@
    "recent_minutes_weight": 1234.0
   },
   {
-   "pid": 4432810,
-   "player": "Isaiah Stewart",
-   "team": "MEM",
-   "rating": 2.27,
-   "box_prior": 0.1,
-   "recent_minutes_weight": 1017.0
-  },
-  {
    "pid": 4395626,
    "player": "Tre Jones",
    "team": "CHI",
    "rating": 2.27,
    "box_prior": 1.32,
    "recent_minutes_weight": 1189.0
+  },
+  {
+   "pid": 4432810,
+   "player": "Isaiah Stewart",
+   "team": "MEM",
+   "rating": 2.27,
+   "box_prior": 0.1,
+   "recent_minutes_weight": 1017.0
   },
   {
    "pid": 5041935,
@@ -3210,6 +3233,14 @@
    "recent_minutes_weight": 548.0
   },
   {
+   "pid": 3945274,
+   "player": "Luka Doncic",
+   "team": "LAL",
+   "rating": 1.86,
+   "box_prior": 1.77,
+   "recent_minutes_weight": 1777.0
+  },
+  {
    "pid": 4432165,
    "player": "Jalen Suggs",
    "team": "ORL",
@@ -3224,14 +3255,6 @@
    "rating": 1.86,
    "box_prior": 1.03,
    "recent_minutes_weight": 1114.0
-  },
-  {
-   "pid": 3945274,
-   "player": "Luka Doncic",
-   "team": "LAL",
-   "rating": 1.86,
-   "box_prior": 1.77,
-   "recent_minutes_weight": 1777.0
   },
   {
    "pid": 5106262,
@@ -3426,20 +3449,20 @@
    "recent_minutes_weight": 2005.0
   },
   {
-   "pid": 2990992,
-   "player": "Marcus Smart",
-   "team": "HOU",
-   "rating": 1.49,
-   "box_prior": -0.73,
-   "recent_minutes_weight": 1251.0
-  },
-  {
    "pid": 4592691,
    "player": "Jake LaRavia",
    "team": "LAL",
    "rating": 1.49,
    "box_prior": -0.16,
    "recent_minutes_weight": 1466.0
+  },
+  {
+   "pid": 2990992,
+   "player": "Marcus Smart",
+   "team": "HOU",
+   "rating": 1.49,
+   "box_prior": -0.73,
+   "recent_minutes_weight": 1251.0
   },
   {
    "pid": 3138196,
@@ -3514,20 +3537,20 @@
    "recent_minutes_weight": 1889.0
   },
   {
-   "pid": 3064440,
-   "player": "Zach LaVine",
-   "team": "SAC",
-   "rating": 1.36,
-   "box_prior": -0.33,
-   "recent_minutes_weight": 1169.0
-  },
-  {
    "pid": 4433249,
    "player": "Moussa Diabate",
    "team": "CHA",
    "rating": 1.36,
    "box_prior": 0.09,
    "recent_minutes_weight": 1371.0
+  },
+  {
+   "pid": 3064440,
+   "player": "Zach LaVine",
+   "team": "SAC",
+   "rating": 1.36,
+   "box_prior": -0.33,
+   "recent_minutes_weight": 1169.0
   },
   {
    "pid": 3134908,
@@ -3674,20 +3697,20 @@
    "recent_minutes_weight": 774.0
   },
   {
-   "pid": 4432194,
-   "player": "Day'Ron Sharpe",
-   "team": "BKN",
-   "rating": 1.15,
-   "box_prior": 0.56,
-   "recent_minutes_weight": 1025.0
-  },
-  {
    "pid": 4222252,
    "player": "Isaiah Hartenstein",
    "team": "OKC",
    "rating": 1.15,
    "box_prior": 0.52,
    "recent_minutes_weight": 1416.0
+  },
+  {
+   "pid": 4432194,
+   "player": "Day'Ron Sharpe",
+   "team": "BKN",
+   "rating": 1.15,
+   "box_prior": 0.56,
+   "recent_minutes_weight": 1025.0
   },
   {
    "pid": 3995,
@@ -3738,20 +3761,20 @@
    "recent_minutes_weight": 2017.0
   },
   {
-   "pid": 4601023,
-   "player": "Oso Ighodaro",
-   "team": "PHX",
-   "rating": 1.01,
-   "box_prior": -0.09,
-   "recent_minutes_weight": 1348.0
-  },
-  {
    "pid": 4888725,
    "player": "Ryan Dunn",
    "team": "PHX",
    "rating": 1.01,
    "box_prior": 0.2,
    "recent_minutes_weight": 975.0
+  },
+  {
+   "pid": 4601023,
+   "player": "Oso Ighodaro",
+   "team": "PHX",
+   "rating": 1.01,
+   "box_prior": -0.09,
+   "recent_minutes_weight": 1348.0
   },
   {
    "pid": 3914044,
@@ -3834,20 +3857,20 @@
    "recent_minutes_weight": 739.0
   },
   {
-   "pid": 4701230,
-   "player": "Jalen Johnson",
-   "team": "ATL",
-   "rating": 0.86,
-   "box_prior": 0.63,
-   "recent_minutes_weight": 1724.0
-  },
-  {
    "pid": 4066650,
    "player": "Zach Collins",
    "team": "CHI",
    "rating": 0.86,
    "box_prior": 0.01,
    "recent_minutes_weight": 299.0
+  },
+  {
+   "pid": 4701230,
+   "player": "Jalen Johnson",
+   "team": "ATL",
+   "rating": 0.86,
+   "box_prior": 0.63,
+   "recent_minutes_weight": 1724.0
   },
   {
    "pid": 2991235,
@@ -3914,20 +3937,20 @@
    "recent_minutes_weight": 2032.0
   },
   {
-   "pid": 4431684,
-   "player": "Trayce Jackson-Davis",
-   "team": "TOR",
-   "rating": 0.8,
-   "box_prior": 0.56,
-   "recent_minutes_weight": 370.0
-  },
-  {
    "pid": 3912848,
    "player": "Dean Wade",
    "team": "PHI",
    "rating": 0.8,
    "box_prior": 0.2,
    "recent_minutes_weight": 1218.0
+  },
+  {
+   "pid": 4431684,
+   "player": "Trayce Jackson-Davis",
+   "team": "TOR",
+   "rating": 0.8,
+   "box_prior": 0.56,
+   "recent_minutes_weight": 370.0
   },
   {
    "pid": 4592492,
@@ -4042,20 +4065,20 @@
    "recent_minutes_weight": 533.0
   },
   {
-   "pid": 4351851,
-   "player": "Anfernee Simons",
-   "team": "PHI",
-   "rating": 0.67,
-   "box_prior": 0.32,
-   "recent_minutes_weight": 1182.0
-  },
-  {
    "pid": 3150844,
    "player": "Moritz Wagner",
    "team": "BKN",
    "rating": 0.67,
    "box_prior": 0.62,
    "recent_minutes_weight": 462.0
+  },
+  {
+   "pid": 4351851,
+   "player": "Anfernee Simons",
+   "team": "PHI",
+   "rating": 0.67,
+   "box_prior": 0.32,
+   "recent_minutes_weight": 1182.0
   },
   {
    "pid": 3157465,
@@ -4234,20 +4257,20 @@
    "recent_minutes_weight": 68.0
   },
   {
-   "pid": 4871145,
-   "player": "Josh Giddey",
-   "team": "CHI",
-   "rating": 0.47,
-   "box_prior": -0.17,
-   "recent_minutes_weight": 1398.0
-  },
-  {
    "pid": 4683634,
    "player": "Bennedict Mathurin",
    "team": "NOP",
    "rating": 0.47,
    "box_prior": -0.45,
    "recent_minutes_weight": 1059.0
+  },
+  {
+   "pid": 4871145,
+   "player": "Josh Giddey",
+   "team": "CHI",
+   "rating": 0.47,
+   "box_prior": -0.17,
+   "recent_minutes_weight": 1398.0
   },
   {
    "pid": 4431786,
@@ -4610,20 +4633,20 @@
    "recent_minutes_weight": 325.0
   },
   {
-   "pid": 4684740,
-   "player": "Amen Thompson",
-   "team": "HOU",
-   "rating": 0.12,
-   "box_prior": 0.39,
-   "recent_minutes_weight": 2189.0
-  },
-  {
    "pid": 3147657,
    "player": "Mikal Bridges",
    "team": "NYK",
    "rating": 0.12,
    "box_prior": 0.25,
    "recent_minutes_weight": 2368.0
+  },
+  {
+   "pid": 4684740,
+   "player": "Amen Thompson",
+   "team": "HOU",
+   "rating": 0.12,
+   "box_prior": 0.39,
+   "recent_minutes_weight": 2189.0
   },
   {
    "pid": 4701208,
@@ -4746,20 +4769,20 @@
    "recent_minutes_weight": 731.0
   },
   {
-   "pid": 4684806,
-   "player": "Taylor Hendricks",
-   "team": "MEM",
-   "rating": -0.0,
-   "box_prior": 0.09,
-   "recent_minutes_weight": 781.0
-  },
-  {
    "pid": 3064514,
    "player": "Julius Randle",
    "team": "BKN",
    "rating": 0.0,
    "box_prior": -0.24,
    "recent_minutes_weight": 2156.0
+  },
+  {
+   "pid": 4684806,
+   "player": "Taylor Hendricks",
+   "team": "MEM",
+   "rating": -0.0,
+   "box_prior": 0.09,
+   "recent_minutes_weight": 781.0
   },
   {
    "pid": 5211983,
@@ -4770,20 +4793,20 @@
    "recent_minutes_weight": 186.0
   },
   {
-   "pid": 4713010,
-   "player": "David Jones Garcia",
-   "team": "SAS",
-   "rating": -0.02,
-   "box_prior": -0.14,
-   "recent_minutes_weight": 42.0
-  },
-  {
    "pid": 4869780,
    "player": "Derik Queen",
    "team": "NOP",
    "rating": -0.02,
    "box_prior": -0.47,
    "recent_minutes_weight": 1267.0
+  },
+  {
+   "pid": 4713010,
+   "player": "David Jones Garcia",
+   "team": "SAS",
+   "rating": -0.02,
+   "box_prior": -0.14,
+   "recent_minutes_weight": 42.0
   },
   {
    "pid": 4397002,
@@ -5130,20 +5153,20 @@
    "recent_minutes_weight": 52.0
   },
   {
-   "pid": 5106258,
-   "player": "Gradey Dick",
-   "team": "LAC",
-   "rating": -0.26,
-   "box_prior": -0.11,
-   "recent_minutes_weight": 735.0
-  },
-  {
    "pid": 3934719,
    "player": "OG Anunoby",
    "team": "NYK",
    "rating": -0.26,
    "box_prior": 0.72,
    "recent_minutes_weight": 2148.0
+  },
+  {
+   "pid": 5106258,
+   "player": "Gradey Dick",
+   "team": "LAC",
+   "rating": -0.26,
+   "box_prior": -0.11,
+   "recent_minutes_weight": 735.0
   },
   {
    "pid": 5106283,
@@ -6074,20 +6097,20 @@
    "recent_minutes_weight": 336.0
   },
   {
-   "pid": 4898371,
-   "player": "Maxime Raynaud",
-   "team": "SAC",
-   "rating": -1.23,
-   "box_prior": 0.09,
-   "recent_minutes_weight": 823.0
-  },
-  {
    "pid": 5175643,
    "player": "Egor Demin",
    "team": "BKN",
    "rating": -1.23,
    "box_prior": -0.73,
    "recent_minutes_weight": 805.0
+  },
+  {
+   "pid": 4898371,
+   "player": "Maxime Raynaud",
+   "team": "SAC",
+   "rating": -1.23,
+   "box_prior": 0.09,
+   "recent_minutes_weight": 823.0
   },
   {
    "pid": 4065731,
