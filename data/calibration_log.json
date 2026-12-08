@@ -2110,5 +2110,42 @@
   "best": "B_per_stat",
   "gain": 0.0046,
   "state": "adopted B_per_stat: held-out Brier 0.2471 -> 0.2425"
+ },
+ {
+  "run_at": "2026-12-08 07:04 UTC",
+  "lines": 5210,
+  "nights": 13,
+  "held_out_nights": [
+   "2026-12-06",
+   "2026-12-05",
+   "2026-12-04",
+   "2026-12-03",
+   "2026-12-02",
+   "2026-12-01"
+  ],
+  "fit_nights": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30"
+  ],
+  "held_out_lines": 1949,
+  "raw_held_out_brier": 0.2471,
+  "candidates": {
+   "A_global": {
+    "held_out_brier": 0.2434,
+    "per_stat": false
+   },
+   "B_per_stat": {
+    "held_out_brier": 0.2425,
+    "per_stat": true
+   }
+  },
+  "best": "B_per_stat",
+  "gain": 0.0046,
+  "state": "adopted B_per_stat: held-out Brier 0.2471 -> 0.2425"
  }
 ]
