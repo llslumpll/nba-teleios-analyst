@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-12 12:17 UTC",
+ "updated": "2026-12-12 15:04 UTC",
  "overall": {
-  "games": 107,
-  "accuracy": 0.6168,
-  "brier": 0.2484,
-  "log_loss": 0.697
+  "games": 108,
+  "accuracy": 0.6111,
+  "brier": 0.2485,
+  "log_loss": 0.6971
  },
  "live": {
   "note": "Frozen before tip-off with that day's injury report, graded after the game.",
   "metrics": {
-   "games": 107,
-   "accuracy": 0.6168,
-   "brier": 0.2484,
-   "log_loss": 0.697
+   "games": 108,
+   "accuracy": 0.6111,
+   "brier": 0.2485,
+   "log_loss": 0.6971
   },
   "calibration": [
    {
     "range": "50-60%",
-    "games": 31,
-    "said": 0.547,
-    "won": 0.548
+    "games": 32,
+    "said": 0.546,
+    "won": 0.531
    },
    {
     "range": "60-70%",
@@ -41,41 +41,41 @@
    }
   ],
   "vs_kalshi": {
-   "games": 107,
+   "games": 108,
    "teleios": {
-    "games": 107,
-    "accuracy": 0.6168,
-    "brier": 0.2484,
-    "log_loss": 0.697
+    "games": 108,
+    "accuracy": 0.6111,
+    "brier": 0.2485,
+    "log_loss": 0.6971
    },
    "kalshi": {
-    "games": 107,
-    "accuracy": 0.5981,
-    "brier": 0.2389,
-    "log_loss": 0.6705
+    "games": 108,
+    "accuracy": 0.5926,
+    "brier": 0.2394,
+    "log_loss": 0.6715
    },
-   "brier_gap": 0.0094,
+   "brier_gap": 0.0091,
    "verdict": "too close to call yet",
-   "z": 1.24,
+   "z": 1.2,
    "disagreements": {
     "games": 12,
     "teleios_right": 7
    }
   },
   "margin": {
-   "games": 107,
+   "games": 108,
    "avg_miss": 10.95,
-   "median_miss": 8.71,
-   "within_5": 0.28,
-   "within_10": 0.542,
-   "bias_home": -0.82
+   "median_miss": 8.78,
+   "within_5": 0.278,
+   "within_10": 0.537,
+   "bias_home": -0.72
   },
   "spread": {
-   "games": 97,
-   "wins": 42,
+   "games": 98,
+   "wins": 43,
    "losses": 55,
    "pushes": 0,
-   "win_rate": 0.433,
+   "win_rate": 0.4388,
    "breakeven_note": "About 52.4% is needed to beat standard -110 betting prices.",
    "by_disagreement": {
     "0-2 pts off the line": {
@@ -83,7 +83,7 @@
      "losses": 35
     },
     "2-4 pts": {
-     "wins": 13,
+     "wins": 14,
      "losses": 13
     },
     "4+ pts": {
@@ -92,16 +92,16 @@
     }
    },
    "vs_kalshi": {
-    "games": 97,
-    "teleios_brier": 0.2634,
-    "market_brier": 0.2484
+    "games": 98,
+    "teleios_brier": 0.2626,
+    "market_brier": 0.2482
    }
   },
   "last_30_days": {
-   "games": 107,
-   "accuracy": 0.6168,
-   "brier": 0.2484,
-   "log_loss": 0.697
+   "games": 108,
+   "accuracy": 0.6111,
+   "brier": 0.2485,
+   "log_loss": 0.6971
   }
  },
  "backfill_2026_27": {
@@ -205,116 +205,116 @@
  },
  "players_live": {
   "note": "Players projected 20+ minutes; average miss vs the season-average baseline on the same players.",
-  "player_games": 1223,
+  "player_games": 1234,
   "stats": {
    "pts": {
-    "teleios_avg_miss": 4.993,
-    "season_avg_miss_same_players": 5.108,
-    "teleios_on_those_players": 4.992,
-    "in_80pct_range": 0.815
+    "teleios_avg_miss": 4.995,
+    "season_avg_miss_same_players": 5.111,
+    "teleios_on_those_players": 4.994,
+    "in_80pct_range": 0.816
    },
    "reb": {
-    "teleios_avg_miss": 1.939,
-    "season_avg_miss_same_players": 1.977,
-    "teleios_on_those_players": 1.937,
+    "teleios_avg_miss": 1.94,
+    "season_avg_miss_same_players": 1.978,
+    "teleios_on_those_players": 1.939,
     "in_80pct_range": 0.866
    },
    "ast": {
     "teleios_avg_miss": 1.531,
     "season_avg_miss_same_players": 1.551,
     "teleios_on_those_players": 1.531,
-    "in_80pct_range": 0.907
+    "in_80pct_range": 0.908
    },
    "fg3m": {
-    "teleios_avg_miss": 1.031,
-    "season_avg_miss_same_players": 1.061,
-    "teleios_on_those_players": 1.031,
+    "teleios_avg_miss": 1.032,
+    "season_avg_miss_same_players": 1.062,
+    "teleios_on_those_players": 1.033,
     "in_80pct_range": 0.952
    },
    "stl": {
-    "teleios_avg_miss": 0.819,
-    "season_avg_miss_same_players": 0.852,
-    "teleios_on_those_players": 0.819,
+    "teleios_avg_miss": 0.817,
+    "season_avg_miss_same_players": 0.851,
+    "teleios_on_those_players": 0.817,
     "in_80pct_range": 0.947
    },
    "blk": {
-    "teleios_avg_miss": 0.564,
-    "season_avg_miss_same_players": 0.568,
-    "teleios_on_those_players": 0.565,
-    "in_80pct_range": 0.95
+    "teleios_avg_miss": 0.566,
+    "season_avg_miss_same_players": 0.571,
+    "teleios_on_those_players": 0.566,
+    "in_80pct_range": 0.949
    },
    "tov": {
-    "teleios_avg_miss": 1.043,
+    "teleios_avg_miss": 1.041,
     "season_avg_miss_same_players": 1.077,
-    "teleios_on_those_players": 1.043,
-    "in_80pct_range": 0.954
+    "teleios_on_those_players": 1.042,
+    "in_80pct_range": 0.955
    },
    "pra": {
-    "teleios_avg_miss": 6.245,
-    "season_avg_miss_same_players": 6.301,
-    "teleios_on_those_players": 6.236,
-    "in_80pct_range": 0.825
+    "teleios_avg_miss": 6.233,
+    "season_avg_miss_same_players": 6.289,
+    "teleios_on_those_players": 6.225,
+    "in_80pct_range": 0.826
    }
   },
   "vs_kalshi": {
    "note": "Kalshi main line (tight quote nearest 50%); OVER chance at that line. Brier: lower is better.",
    "all": {
-    "lines": 6344,
-    "teleios_brier": 0.2465,
-    "market_brier": 0.2409,
-    "z": 6.86,
+    "lines": 6401,
+    "teleios_brier": 0.2464,
+    "market_brier": 0.2408,
+    "z": 6.92,
     "verdict": "market ahead",
     "over_rate": 0.502,
-    "disagreements": 1041,
-    "teleios_right_when_disagreeing": 467
+    "disagreements": 1048,
+    "teleios_right_when_disagreeing": 469
    },
    "pts": {
-    "lines": 1400,
-    "teleios_brier": 0.2459,
-    "market_brier": 0.2413,
-    "z": 3.18,
+    "lines": 1413,
+    "teleios_brier": 0.2456,
+    "market_brier": 0.2411,
+    "z": 3.15,
     "verdict": "market ahead",
-    "over_rate": 0.489,
+    "over_rate": 0.488,
     "disagreements": 147,
     "teleios_right_when_disagreeing": 62
    },
    "reb": {
-    "lines": 1345,
+    "lines": 1358,
     "teleios_brier": 0.2449,
-    "market_brier": 0.2412,
-    "z": 2.39,
+    "market_brier": 0.2411,
+    "z": 2.44,
     "verdict": "market ahead",
     "over_rate": 0.517,
     "disagreements": 201,
     "teleios_right_when_disagreeing": 97
    },
    "ast": {
-    "lines": 1199,
-    "teleios_brier": 0.2379,
-    "market_brier": 0.2316,
+    "lines": 1209,
+    "teleios_brier": 0.238,
+    "market_brier": 0.2317,
     "z": 3.96,
     "verdict": "market ahead",
     "over_rate": 0.508,
-    "disagreements": 153,
-    "teleios_right_when_disagreeing": 74
+    "disagreements": 155,
+    "teleios_right_when_disagreeing": 75
    },
    "fg3m": {
-    "lines": 1193,
-    "teleios_brier": 0.2499,
-    "market_brier": 0.243,
-    "z": 2.9,
+    "lines": 1204,
+    "teleios_brier": 0.25,
+    "market_brier": 0.2427,
+    "z": 3.03,
     "verdict": "market ahead",
-    "over_rate": 0.486,
-    "disagreements": 263,
-    "teleios_right_when_disagreeing": 111
+    "over_rate": 0.487,
+    "disagreements": 268,
+    "teleios_right_when_disagreeing": 112
    },
    "pra": {
-    "lines": 1207,
-    "teleios_brier": 0.254,
-    "market_brier": 0.2474,
-    "z": 3.21,
+    "lines": 1217,
+    "teleios_brier": 0.2537,
+    "market_brier": 0.2472,
+    "z": 3.19,
     "verdict": "market ahead",
-    "over_rate": 0.513,
+    "over_rate": 0.512,
     "disagreements": 277,
     "teleios_right_when_disagreeing": 123
    }
@@ -467,6 +467,23 @@
    "away_score"
   ],
   "rows": [
+   [
+    "2026-12-11",
+    "SAS",
+    "BOS",
+    "SAS",
+    0.512,
+    0.4,
+    -10,
+    10.4,
+    false,
+    0.54,
+    "BOS",
+    2.5,
+    "win",
+    94,
+    84
+   ],
    [
     "2026-12-10",
     "POR",
@@ -2310,6 +2327,855 @@
    "calls"
   ],
   "rows": [
+   [
+    "2026-12-11",
+    "Victor Wembanyama",
+    "SAS",
+    "BOS",
+    32.5,
+    39.0,
+    30.2,
+    30.0,
+    11.8,
+    14.0,
+    2.9,
+    1.0,
+    2.1,
+    2.0,
+    45.8,
+    45.0,
+    7,
+    [
+     [
+      "ast",
+      3.5,
+      "u",
+      0.328,
+      0.385,
+      1
+     ],
+     [
+      "fg3m",
+      2.5,
+      "u",
+      0.319,
+      0.415,
+      1
+     ],
+     [
+      "pra",
+      44.5,
+      "o",
+      0.543,
+      0.55,
+      1
+     ],
+     [
+      "pts",
+      29.5,
+      "o",
+      0.53,
+      0.535,
+      1
+     ],
+     [
+      "reb",
+      11.5,
+      "o",
+      0.501,
+      0.525,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Jayson Tatum",
+    "BOS",
+    "SAS",
+    30.3,
+    41.0,
+    24.9,
+    14.0,
+    7.2,
+    18.0,
+    6.0,
+    7.0,
+    2.7,
+    0.0,
+    38.0,
+    39.0,
+    7,
+    [
+     [
+      "ast",
+      5.5,
+      "o",
+      0.523,
+      0.58,
+      1
+     ],
+     [
+      "fg3m",
+      2.5,
+      "u",
+      0.433,
+      0.545,
+      1
+     ],
+     [
+      "pra",
+      39.5,
+      "u",
+      0.443,
+      0.475,
+      1
+     ],
+     [
+      "pts",
+      24.5,
+      "o",
+      0.521,
+      0.555,
+      0
+     ],
+     [
+      "reb",
+      7.5,
+      "u",
+      0.419,
+      0.465,
+      0
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Stephon Castle",
+    "SAS",
+    "BOS",
+    31.8,
+    36.0,
+    17.4,
+    15.0,
+    5.5,
+    5.0,
+    6.5,
+    5.0,
+    1.9,
+    3.0,
+    29.9,
+    25.0,
+    8,
+    [
+     [
+      "ast",
+      5.5,
+      "o",
+      0.599,
+      0.645,
+      0
+     ],
+     [
+      "fg3m",
+      2.5,
+      "u",
+      0.297,
+      0.395,
+      0
+     ],
+     [
+      "pra",
+      29.5,
+      "o",
+      0.516,
+      0.52,
+      0
+     ],
+     [
+      "pts",
+      19.5,
+      "u",
+      0.385,
+      0.39,
+      1
+     ],
+     [
+      "reb",
+      5.5,
+      "u",
+      0.454,
+      0.495,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Dylan Harper",
+    "SAS",
+    "BOS",
+    25.1,
+    32.0,
+    16.8,
+    11.0,
+    4.5,
+    4.0,
+    3.8,
+    7.0,
+    1.2,
+    0.0,
+    26.2,
+    22.0,
+    8,
+    [
+     [
+      "ast",
+      3.5,
+      "o",
+      0.5,
+      0.575,
+      1
+     ],
+     [
+      "fg3m",
+      1.5,
+      "u",
+      0.285,
+      0.445,
+      1
+     ],
+     [
+      "pra",
+      29.5,
+      "u",
+      0.358,
+      0.405,
+      1
+     ],
+     [
+      "pts",
+      19.5,
+      "u",
+      0.35,
+      0.385,
+      1
+     ],
+     [
+      "reb",
+      5.5,
+      "u",
+      0.304,
+      0.365,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Paul George",
+    "BOS",
+    "SAS",
+    26.8,
+    37.0,
+    16.5,
+    22.0,
+    4.7,
+    6.0,
+    3.2,
+    5.0,
+    2.3,
+    4.0,
+    25.3,
+    33.0,
+    8,
+    [
+     [
+      "ast",
+      3.5,
+      "u",
+      0.398,
+      0.455,
+      0
+     ],
+     [
+      "fg3m",
+      2.5,
+      "u",
+      0.365,
+      0.46,
+      0
+     ],
+     [
+      "pra",
+      24.5,
+      "o",
+      0.537,
+      0.565,
+      1
+     ],
+     [
+      "pts",
+      14.5,
+      "o",
+      0.613,
+      0.64,
+      1
+     ],
+     [
+      "reb",
+      5.5,
+      "u",
+      0.339,
+      0.395,
+      0
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Payton Pritchard",
+    "BOS",
+    "SAS",
+    25.4,
+    27.0,
+    13.4,
+    7.0,
+    2.7,
+    1.0,
+    4.0,
+    2.0,
+    2.0,
+    1.0,
+    20.5,
+    10.0,
+    6,
+    [
+     [
+      "ast",
+      3.5,
+      "o",
+      0.525,
+      0.585,
+      0
+     ],
+     [
+      "fg3m",
+      2.5,
+      "u",
+      0.31,
+      0.415,
+      1
+     ],
+     [
+      "pra",
+      19.5,
+      "o",
+      0.549,
+      0.57,
+      0
+     ],
+     [
+      "pts",
+      14.5,
+      "u",
+      0.432,
+      0.45,
+      1
+     ],
+     [
+      "reb",
+      3.5,
+      "u",
+      0.299,
+      0.365,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "De'Aaron Fox",
+    "SAS",
+    "BOS",
+    29.9,
+    20.0,
+    13.2,
+    3.0,
+    3.6,
+    5.0,
+    5.5,
+    5.0,
+    1.0,
+    1.0,
+    22.4,
+    13.0,
+    7,
+    [
+     [
+      "ast",
+      5.5,
+      "u",
+      0.462,
+      0.505,
+      1
+     ],
+     [
+      "fg3m",
+      1.5,
+      "u",
+      0.234,
+      0.365,
+      1
+     ],
+     [
+      "pra",
+      24.5,
+      "u",
+      0.401,
+      0.405,
+      1
+     ],
+     [
+      "pts",
+      14.5,
+      "u",
+      0.417,
+      0.425,
+      1
+     ],
+     [
+      "reb",
+      3.5,
+      "u",
+      0.456,
+      0.495,
+      0
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Devin Vassell",
+    "SAS",
+    "BOS",
+    31.3,
+    32.0,
+    12.1,
+    13.0,
+    3.9,
+    6.0,
+    2.4,
+    3.0,
+    2.0,
+    3.0,
+    18.7,
+    22.0,
+    8,
+    [
+     [
+      "ast",
+      1.5,
+      "o",
+      0.638,
+      0.7,
+      1
+     ],
+     [
+      "fg3m",
+      1.5,
+      "u",
+      0.48,
+      0.595,
+      0
+     ],
+     [
+      "pra",
+      19.5,
+      "u",
+      0.458,
+      0.46,
+      0
+     ],
+     [
+      "pts",
+      14.5,
+      "u",
+      0.343,
+      0.36,
+      1
+     ],
+     [
+      "reb",
+      3.5,
+      "o",
+      0.514,
+      0.565,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Derrick White",
+    "BOS",
+    "SAS",
+    25.8,
+    36.0,
+    11.8,
+    19.0,
+    3.2,
+    4.0,
+    4.3,
+    2.0,
+    1.9,
+    4.0,
+    19.9,
+    25.0,
+    8,
+    [
+     [
+      "ast",
+      3.5,
+      "o",
+      0.577,
+      0.64,
+      0
+     ],
+     [
+      "fg3m",
+      1.5,
+      "u",
+      0.467,
+      0.605,
+      0
+     ],
+     [
+      "pra",
+      19.5,
+      "o",
+      0.52,
+      0.545,
+      1
+     ],
+     [
+      "pts",
+      14.5,
+      "u",
+      0.327,
+      0.355,
+      0
+     ],
+     [
+      "reb",
+      3.5,
+      "u",
+      0.391,
+      0.46,
+      0
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Julian Champagnie",
+    "SAS",
+    "BOS",
+    28.0,
+    30.0,
+    10.5,
+    5.0,
+    4.9,
+    5.0,
+    1.7,
+    3.0,
+    2.6,
+    1.0,
+    17.0,
+    13.0,
+    8,
+    []
+   ],
+   [
+    "2026-12-11",
+    "Neemias Queta",
+    "BOS",
+    "SAS",
+    20.5,
+    22.0,
+    9.5,
+    7.0,
+    6.8,
+    5.0,
+    1.6,
+    3.0,
+    0.2,
+    1.0,
+    18.2,
+    15.0,
+    8,
+    [
+     [
+      "ast",
+      1.5,
+      "u",
+      0.455,
+      0.545,
+      0
+     ],
+     [
+      "pra",
+      19.5,
+      "u",
+      0.433,
+      0.45,
+      1
+     ],
+     [
+      "pts",
+      9.5,
+      "o",
+      0.503,
+      0.515,
+      0
+     ],
+     [
+      "reb",
+      7.5,
+      "u",
+      0.37,
+      0.415,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Sam Hauser",
+    "BOS",
+    "SAS",
+    15.5,
+    13.0,
+    5.6,
+    2.0,
+    2.3,
+    3.0,
+    0.9,
+    0.0,
+    1.6,
+    0.0,
+    8.8,
+    5.0,
+    8,
+    []
+   ],
+   [
+    "2026-12-11",
+    "Carter Bryant",
+    "SAS",
+    "BOS",
+    17.0,
+    22.0,
+    4.8,
+    7.0,
+    2.9,
+    3.0,
+    1.0,
+    0.0,
+    1.2,
+    1.0,
+    8.7,
+    10.0,
+    7,
+    []
+   ],
+   [
+    "2026-12-11",
+    "Mitchell Robinson",
+    "BOS",
+    "SAS",
+    15.9,
+    26.0,
+    4.8,
+    6.0,
+    6.7,
+    6.0,
+    0.6,
+    0.0,
+    0.0,
+    0.0,
+    11.0,
+    12.0,
+    8,
+    [
+     [
+      "pts",
+      4.5,
+      "o",
+      0.528,
+      0.535,
+      1
+     ],
+     [
+      "reb",
+      7.5,
+      "u",
+      0.359,
+      0.425,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Baylor Scheierman",
+    "BOS",
+    "SAS",
+    14.7,
+    28.0,
+    4.3,
+    14.0,
+    2.8,
+    10.0,
+    1.2,
+    2.0,
+    0.8,
+    4.0,
+    8.8,
+    26.0,
+    3,
+    [
+     [
+      "fg3m",
+      0.5,
+      "u",
+      0.418,
+      0.605,
+      0
+     ],
+     [
+      "pts",
+      4.5,
+      "u",
+      0.483,
+      0.475,
+      0
+     ],
+     [
+      "reb",
+      3.5,
+      "u",
+      0.309,
+      0.365,
+      0
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Jordan Walsh",
+    "BOS",
+    "SAS",
+    12.0,
+    9.0,
+    4.1,
+    3.0,
+    2.6,
+    0.0,
+    0.4,
+    1.0,
+    0.6,
+    1.0,
+    6.8,
+    4.0,
+    8,
+    [
+     [
+      "fg3m",
+      0.5,
+      "u",
+      0.303,
+      0.525,
+      0
+     ],
+     [
+      "pts",
+      4.5,
+      "u",
+      0.45,
+      0.455,
+      1
+     ],
+     [
+      "reb",
+      3.5,
+      "u",
+      0.28,
+      0.355,
+      1
+     ]
+    ]
+   ],
+   [
+    "2026-12-11",
+    "Harrison Barnes",
+    "SAS",
+    "BOS",
+    11.8,
+    14.0,
+    3.9,
+    0.0,
+    1.2,
+    2.0,
+    0.8,
+    0.0,
+    0.8,
+    0.0,
+    5.9,
+    2.0,
+    8,
+    []
+   ],
+   [
+    "2026-12-11",
+    "Jordan McLaughlin",
+    "SAS",
+    "BOS",
+    10.6,
+    6.0,
+    3.0,
+    0.0,
+    1.5,
+    1.0,
+    1.3,
+    0.0,
+    0.4,
+    0.0,
+    5.8,
+    1.0,
+    7,
+    []
+   ],
+   [
+    "2026-12-11",
+    "Tarris Reed Jr.",
+    "SAS",
+    "BOS",
+    8.5,
+    9.0,
+    2.0,
+    0.0,
+    3.6,
+    2.0,
+    0.4,
+    0.0,
+    0.0,
+    0.0,
+    6.0,
+    2.0,
+    8,
+    []
+   ],
    [
     "2026-12-10",
     "Shai Gilgeous-Alexander",
@@ -99827,29 +100693,29 @@
    ]
   ],
   "summary": {
-   "player_games": 2268,
-   "lines_called": 6344,
-   "calls_right": 3546,
+   "player_games": 2287,
+   "lines_called": 6401,
+   "calls_right": 3580,
    "calls_by_stat": {
     "ast": {
-     "right": 728,
-     "lines": 1199
+     "right": 733,
+     "lines": 1209
     },
     "fg3m": {
-     "right": 639,
-     "lines": 1193
+     "right": 644,
+     "lines": 1204
     },
     "pra": {
-     "right": 626,
-     "lines": 1207
+     "right": 633,
+     "lines": 1217
     },
     "pts": {
-     "right": 789,
-     "lines": 1400
+     "right": 798,
+     "lines": 1413
     },
     "reb": {
-     "right": 764,
-     "lines": 1345
+     "right": 772,
+     "lines": 1358
     }
    }
   },
