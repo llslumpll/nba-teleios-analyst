@@ -10,7 +10,7 @@
    "p_home": 0.1787,
    "spread": null
   },
-  "frozen_at": "2026-12-12 06:46 UTC",
+  "frozen_at": "2026-12-12 08:10 UTC",
   "game_id": 401910098,
   "home": "BKN",
   "locked": false,
@@ -174,19 +174,19 @@
   "away": "TOR",
   "chance": 0.5627,
   "date": "2026-12-13",
-  "edge_vs_market": -0.0512,
+  "edge_vs_market": -0.0561,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.6139,
    "p_home": 0.5627,
    "spread": null
   },
-  "frozen_at": "2026-12-12 06:46 UTC",
+  "frozen_at": "2026-12-12 08:10 UTC",
   "game_id": 401910099,
   "home": "OKC",
   "locked": false,
   "margin": 2.01,
-  "market_p_home": 0.6139,
+  "market_p_home": 0.6188,
   "neutral": false,
   "p_home": 0.5627,
   "pick": "OKC",
@@ -363,19 +363,19 @@
   "away": "DET",
   "chance": 0.6449,
   "date": "2026-12-13",
-  "edge_vs_market": -0.1723,
+  "edge_vs_market": -0.1699,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.5274,
    "p_home": 0.3551,
    "spread": null
   },
-  "frozen_at": "2026-12-12 06:46 UTC",
+  "frozen_at": "2026-12-12 08:10 UTC",
   "game_id": 401910100,
   "home": "IND",
   "locked": false,
   "margin": -4.74,
-  "market_p_home": 0.5274,
+  "market_p_home": 0.525,
   "neutral": false,
   "p_home": 0.3551,
   "pick": "DET",
@@ -564,7 +564,7 @@
    "p_home": 0.2433,
    "spread": null
   },
-  "frozen_at": "2026-12-12 06:46 UTC",
+  "frozen_at": "2026-12-12 08:10 UTC",
   "game_id": 401910101,
   "home": "CHI",
   "locked": false,
@@ -713,23 +713,23 @@
  },
  "401910102": {
   "away": "LAC",
-  "chance": 0.8323,
+  "chance": 0.8267,
   "date": "2026-12-13",
-  "edge_vs_market": 0.0223,
+  "edge_vs_market": 0.0167,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.81,
    "p_home": 0.8323,
    "spread": null
   },
-  "frozen_at": "2026-12-12 06:46 UTC",
+  "frozen_at": "2026-12-12 08:10 UTC",
   "game_id": 401910102,
   "home": "SAS",
   "locked": false,
-  "margin": 12.28,
+  "margin": 12.0,
   "market_p_home": 0.81,
   "neutral": false,
-  "p_home": 0.8323,
+  "p_home": 0.8267,
   "pick": "SAS",
   "spread": null,
   "tip_utc": "2026-12-14 00:00:00+00:00",
@@ -762,12 +762,6 @@
     ],
     "SAS": [
      {
-      "minutes": 30.4,
-      "pid": 4066259,
-      "player": "De'Aaron Fox",
-      "status": "Out"
-     },
-     {
       "minutes": 32.4,
       "pid": 6440,
       "player": "Tobias Harris",
@@ -789,7 +783,13 @@
    },
    "questionable": {
     "LAC": [],
-    "SAS": []
+    "SAS": [
+     {
+      "pid": 4066259,
+      "player": "De'Aaron Fox",
+      "status": "Day-To-Day"
+     }
+    ]
    },
    "rest_days": {
     "LAC": 3,
@@ -797,7 +797,7 @@
    },
    "strength": {
     "LAC": -0.16,
-    "SAS": 11.99
+    "SAS": 11.71
    },
    "team_term": {
     "LAC": 0.45,
@@ -856,52 +856,52 @@
     ],
     "SAS": [
      {
-      "impact": 3.57,
-      "minutes": 37.8,
+      "impact": 3.26,
+      "minutes": 34.5,
       "player": "Victor Wembanyama",
       "rating": 4.54
      },
      {
-      "impact": 2.28,
-      "minutes": 31.7,
+      "impact": 2.09,
+      "minutes": 29.0,
       "player": "Dylan Harper",
       "rating": 3.46
      },
      {
-      "impact": 1.3,
-      "minutes": 19.2,
+      "impact": 1.19,
+      "minutes": 17.5,
       "player": "Carter Bryant",
       "rating": 3.25
      },
      {
-      "impact": 0.61,
-      "minutes": 12.5,
+      "impact": 0.56,
+      "minutes": 11.4,
       "player": "Jordan McLaughlin",
       "rating": 2.34
      },
      {
-      "impact": 0.47,
-      "minutes": 33.1,
+      "impact": 0.43,
+      "minutes": 20.7,
+      "player": "De'Aaron Fox",
+      "rating": 1.0
+     },
+     {
+      "impact": 0.43,
+      "minutes": 30.2,
       "player": "Julian Champagnie",
       "rating": 0.68
      },
      {
-      "impact": 0.23,
-      "minutes": 37.4,
+      "impact": 0.21,
+      "minutes": 34.2,
       "player": "Stephon Castle",
       "rating": 0.29
      },
      {
-      "impact": 0.09,
-      "minutes": 9.5,
+      "impact": 0.08,
+      "minutes": 8.7,
       "player": "Tarris Reed Jr.",
       "rating": 0.46
-     },
-     {
-      "impact": -0.0,
-      "minutes": 0.6,
-      "player": "Maliq Brown",
-      "rating": -0.24
      }
     ]
    }
@@ -918,7 +918,7 @@
    "p_home": 0.4236,
    "spread": null
   },
-  "frozen_at": "2026-12-12 06:46 UTC",
+  "frozen_at": "2026-12-12 08:10 UTC",
   "game_id": 401910103,
   "home": "SAC",
   "locked": false,
