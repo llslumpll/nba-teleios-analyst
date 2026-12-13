@@ -13,7 +13,7 @@
   "frozen_at": "2026-12-12 15:04 UTC",
   "game_id": 401910090,
   "home": "MEM",
-  "locked": false,
+  "locked": true,
   "margin": 10.93,
   "market_p_home": 0.7574,
   "neutral": false,
@@ -210,7 +210,7 @@
   "frozen_at": "2026-12-12 15:04 UTC",
   "game_id": 401910091,
   "home": "WAS",
-  "locked": false,
+  "locked": true,
   "margin": 0.6,
   "market_p_home": 0.5025,
   "neutral": false,
@@ -400,7 +400,7 @@
   "frozen_at": "2026-12-12 15:04 UTC",
   "game_id": 401910092,
   "home": "PHI",
-  "locked": false,
+  "locked": true,
   "margin": -1.69,
   "market_p_home": 0.5792,
   "neutral": false,
@@ -602,7 +602,7 @@
   "frozen_at": "2026-12-12 15:04 UTC",
   "game_id": 401910093,
   "home": "CLE",
-  "locked": false,
+  "locked": true,
   "margin": 2.29,
   "market_p_home": 0.565,
   "neutral": false,
@@ -819,7 +819,7 @@
   "frozen_at": "2026-12-12 15:04 UTC",
   "game_id": 401910094,
   "home": "MIA",
-  "locked": false,
+  "locked": true,
   "margin": -1.46,
   "market_p_home": 0.5495,
   "neutral": false,
@@ -1002,7 +1002,7 @@
   "frozen_at": "2026-12-12 15:04 UTC",
   "game_id": 401910095,
   "home": "PHX",
-  "locked": false,
+  "locked": true,
   "margin": -3.56,
   "market_p_home": 0.4627,
   "neutral": false,
@@ -1192,31 +1192,31 @@
  },
  "401910096": {
   "away": "DEN",
-  "chance": 0.5969,
+  "chance": 0.5932,
   "date": "2026-12-12",
-  "edge_vs_market": 0.0648,
+  "edge_vs_market": 0.0652,
   "first": {
    "at": "2026-12-11 06:49 UTC",
    "market_p_home": 0.3317,
    "p_home": 0.3652,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910096,
   "home": "UTA",
   "locked": false,
-  "margin": -3.13,
-  "market_p_home": 0.3383,
+  "margin": -3.01,
+  "market_p_home": 0.3416,
   "neutral": false,
-  "p_home": 0.4031,
+  "p_home": 0.4068,
   "pick": "DEN",
   "spread": {
    "home_line": 5.5,
-   "market_p_home_cover": 0.5,
+   "market_p_home_cover": 0.495,
    "pick": "UTA",
    "pick_line": 5.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.5738
+   "teleios_p_home_cover": 0.5775
   },
   "tip_utc": "2026-12-13 02:30:00+00:00",
   "why": {
@@ -1246,24 +1246,12 @@
       "pid": 4277961,
       "player": "Jaren Jackson Jr.",
       "status": "Out"
-     },
-     {
-      "minutes": 23.9,
-      "pid": 3133602,
-      "player": "Svi Mykhailiuk",
-      "status": "Out"
      }
     ]
    },
    "questionable": {
     "DEN": [],
-    "UTA": [
-     {
-      "pid": 3102530,
-      "player": "Jusuf Nurkic",
-      "status": "Day-To-Day"
-     }
-    ]
+    "UTA": []
    },
    "rest_days": {
     "DEN": 2,
@@ -1271,7 +1259,7 @@
    },
    "strength": {
     "DEN": 3.28,
-    "UTA": -1.2
+    "UTA": -1.08
    },
    "team_term": {
     "DEN": 0.88,
@@ -1330,44 +1318,44 @@
     ],
     "UTA": [
      {
-      "impact": 0.78,
-      "minutes": 26.2,
-      "player": "Lauri Markkanen",
-      "rating": 1.43
-     },
-     {
-      "impact": 0.72,
-      "minutes": 31.3,
-      "player": "Keyonte George",
-      "rating": 1.1
-     },
-     {
-      "impact": 0.64,
-      "minutes": 13.3,
+      "impact": 0.91,
+      "minutes": 19.0,
       "player": "Jusuf Nurkic",
       "rating": 2.31
      },
      {
-      "impact": 0.55,
-      "minutes": 15.5,
+      "impact": 0.73,
+      "minutes": 24.4,
+      "player": "Lauri Markkanen",
+      "rating": 1.43
+     },
+     {
+      "impact": 0.67,
+      "minutes": 29.2,
+      "player": "Keyonte George",
+      "rating": 1.1
+     },
+     {
+      "impact": 0.51,
+      "minutes": 14.4,
       "player": "Mo Bamba",
       "rating": 1.7
      },
      {
-      "impact": 0.43,
-      "minutes": 28.2,
+      "impact": 0.41,
+      "minutes": 26.3,
       "player": "Darryn Peterson",
       "rating": 0.74
      },
      {
-      "impact": 0.29,
-      "minutes": 20.6,
+      "impact": 0.27,
+      "minutes": 19.2,
       "player": "Jaxson Hayes",
       "rating": 0.66
      },
      {
       "impact": 0.04,
-      "minutes": 12.9,
+      "minutes": 12.1,
       "player": "Josh Okogie",
       "rating": 0.14
      },
@@ -1385,25 +1373,25 @@
   "away": "ATL",
   "chance": 0.5158,
   "date": "2026-12-12",
-  "edge_vs_market": -0.004,
+  "edge_vs_market": -0.0044,
   "first": {
    "at": "2026-12-11 06:49 UTC",
    "market_p_home": 0.5369,
    "p_home": 0.5769,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910097,
   "home": "POR",
   "locked": false,
   "margin": 0.51,
-  "market_p_home": 0.5198,
+  "market_p_home": 0.5202,
   "neutral": false,
   "p_home": 0.5158,
   "pick": "POR",
   "spread": {
    "home_line": -1.5,
-   "market_p_home_cover": 0.5,
+   "market_p_home_cover": 0.495,
    "pick": "ATL",
    "pick_line": 1.5,
    "source": "Kalshi",

@@ -1,25 +1,32 @@
 {
  "401910098": {
   "away": "BOS",
-  "chance": 0.8288,
+  "chance": 0.8409,
   "date": "2026-12-13",
-  "edge_vs_market": -0.0838,
+  "edge_vs_market": -0.0909,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.255,
    "p_home": 0.1787,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910098,
   "home": "BKN",
   "locked": false,
-  "margin": -12.11,
-  "market_p_home": 0.255,
+  "margin": -12.73,
+  "market_p_home": 0.25,
   "neutral": false,
-  "p_home": 0.1712,
+  "p_home": 0.1591,
   "pick": "BOS",
-  "spread": null,
+  "spread": {
+   "home_line": 8.5,
+   "market_p_home_cover": 0.49,
+   "pick": "BOS",
+   "pick_line": -8.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.3702
+  },
   "tip_utc": "2026-12-13 20:00:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -29,6 +36,12 @@
    },
    "out": {
     "BKN": [
+     {
+      "minutes": 14.2,
+      "pid": 4702670,
+      "player": "Grant Nelson",
+      "status": "Out"
+     },
      {
       "minutes": 22.6,
       "pid": 5279130,
@@ -47,20 +60,36 @@
    "questionable": {
     "BKN": [
      {
-      "pid": 4702670,
-      "player": "Grant Nelson",
+      "pid": 4397688,
+      "player": "Trey Murphy III",
+      "status": "Day-To-Day"
+     },
+     {
+      "pid": 4277956,
+      "player": "Jordan Poole",
       "status": "Day-To-Day"
      }
     ],
-    "BOS": []
+    "BOS": [
+     {
+      "pid": 4251,
+      "player": "Paul George",
+      "status": "Day-To-Day"
+     },
+     {
+      "pid": 4397424,
+      "player": "Neemias Queta",
+      "status": "Day-To-Day"
+     }
+    ]
    },
    "rest_days": {
     "BKN": 3,
     "BOS": 2
    },
    "strength": {
-    "BKN": -3.69,
-    "BOS": 10.2
+    "BKN": -4.13,
+    "BOS": 10.37
    },
    "team_term": {
     "BKN": -4.63,
@@ -69,102 +98,102 @@
    "top_players": {
     "BKN": [
      {
-      "impact": 1.85,
-      "minutes": 28.1,
+      "impact": 1.34,
+      "minutes": 20.3,
       "player": "Trey Murphy III",
       "rating": 3.17
      },
      {
-      "impact": 0.6,
-      "minutes": 23.2,
+      "impact": 0.66,
+      "minutes": 25.7,
       "player": "Day'Ron Sharpe",
       "rating": 1.24
      },
      {
-      "impact": 0.29,
-      "minutes": 29.6,
+      "impact": 0.33,
+      "minutes": 32.9,
       "player": "Julius Randle",
       "rating": 0.48
      },
      {
-      "impact": 0.25,
-      "minutes": 15.6,
+      "impact": 0.27,
+      "minutes": 17.4,
       "player": "Keon Ellis",
       "rating": 0.76
      },
      {
-      "impact": 0.23,
-      "minutes": 20.9,
+      "impact": 0.26,
+      "minutes": 23.3,
       "player": "Noah Clowney",
       "rating": 0.53
      },
      {
       "impact": 0.04,
-      "minutes": 23.1,
+      "minutes": 25.7,
       "player": "Mikel Brown Jr.",
       "rating": 0.08
      },
      {
-      "impact": 0.04,
-      "minutes": 7.8,
-      "player": "Grant Nelson",
-      "rating": 0.23
-     },
-     {
       "impact": -0.01,
-      "minutes": 2.4,
+      "minutes": 2.7,
       "player": "Tyler Bilodeau",
       "rating": -0.11
+     },
+     {
+      "impact": -0.02,
+      "minutes": 1.9,
+      "player": "Joshua Jefferson",
+      "rating": -0.43
      }
     ],
     "BOS": [
      {
-      "impact": 1.66,
-      "minutes": 31.0,
+      "impact": 1.78,
+      "minutes": 33.3,
       "player": "Jayson Tatum",
       "rating": 2.57
      },
      {
-      "impact": 0.99,
-      "minutes": 16.6,
+      "impact": 1.07,
+      "minutes": 17.9,
       "player": "Mitchell Robinson",
       "rating": 2.87
      },
      {
-      "impact": 0.86,
-      "minutes": 26.6,
+      "impact": 0.93,
+      "minutes": 28.6,
       "player": "Derrick White",
       "rating": 1.56
      },
      {
-      "impact": 0.86,
-      "minutes": 24.9,
+      "impact": 0.92,
+      "minutes": 26.8,
       "player": "Payton Pritchard",
       "rating": 1.65
      },
      {
-      "impact": 0.45,
-      "minutes": 11.4,
+      "impact": 0.48,
+      "minutes": 12.2,
       "player": "Jordan Walsh",
       "rating": 1.89
      },
      {
-      "impact": 0.41,
-      "minutes": 27.3,
+      "impact": 0.37,
+      "minutes": 17.5,
+      "player": "Baylor Scheierman",
+      "rating": 1.03
+     },
+     {
+      "impact": 0.29,
+      "minutes": 19.1,
       "player": "Paul George",
       "rating": 0.72
      },
      {
-      "impact": 0.36,
-      "minutes": 20.6,
+      "impact": 0.25,
+      "minutes": 14.4,
       "player": "Neemias Queta",
       "rating": 0.85
-     },
-     {
-      "impact": 0.35,
-      "minutes": 16.2,
-      "player": "Baylor Scheierman",
-      "rating": 1.03
      }
     ]
    }
@@ -172,25 +201,32 @@
  },
  "401910099": {
   "away": "TOR",
-  "chance": 0.5621,
+  "chance": 0.5654,
   "date": "2026-12-13",
-  "edge_vs_market": -0.072,
+  "edge_vs_market": -0.0622,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.6139,
    "p_home": 0.5627,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910099,
   "home": "OKC",
   "locked": false,
-  "margin": 1.99,
-  "market_p_home": 0.6341,
+  "margin": 2.1,
+  "market_p_home": 0.6276,
   "neutral": false,
-  "p_home": 0.5621,
+  "p_home": 0.5654,
   "pick": "OKC",
-  "spread": null,
+  "spread": {
+   "home_line": -4.5,
+   "market_p_home_cover": 0.49,
+   "pick": "TOR",
+   "pick_line": 4.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.4254
+  },
   "tip_utc": "2026-12-13 20:30:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -216,12 +252,6 @@
       "pid": 4593803,
       "player": "Jalen Williams",
       "status": "Out"
-     },
-     {
-      "minutes": 17.5,
-      "pid": 4432823,
-      "player": "Jaylin Williams",
-      "status": "Out"
      }
     ],
     "TOR": [
@@ -241,15 +271,21 @@
    },
    "questionable": {
     "OKC": [],
-    "TOR": []
+    "TOR": [
+     {
+      "pid": 5093267,
+      "player": "Collin Murray-Boyles",
+      "status": "Day-To-Day"
+     }
+    ]
    },
    "rest_days": {
     "OKC": 3,
     "TOR": 3
    },
    "strength": {
-    "OKC": 4.82,
-    "TOR": 3.86
+    "OKC": 5.02,
+    "TOR": 3.95
    },
    "team_term": {
     "OKC": 3.12,
@@ -258,102 +294,102 @@
    "top_players": {
     "OKC": [
      {
-      "impact": 2.0,
-      "minutes": 31.3,
+      "impact": 1.94,
+      "minutes": 30.3,
       "player": "Shai Gilgeous-Alexander",
       "rating": 3.07
      },
      {
-      "impact": 1.98,
-      "minutes": 28.0,
+      "impact": 1.92,
+      "minutes": 27.2,
       "player": "Ajay Mitchell",
       "rating": 3.39
      },
      {
-      "impact": 0.84,
-      "minutes": 21.3,
+      "impact": 0.81,
+      "minutes": 20.7,
       "player": "Alex Caruso",
       "rating": 1.89
      },
      {
-      "impact": 0.57,
-      "minutes": 25.3,
+      "impact": 0.55,
+      "minutes": 24.5,
       "player": "Isaiah Hartenstein",
       "rating": 1.08
      },
      {
-      "impact": -0.11,
-      "minutes": 7.4,
+      "impact": 0.26,
+      "minutes": 7.5,
+      "player": "Jaylin Williams",
+      "rating": 1.64
+     },
+     {
+      "impact": -0.1,
+      "minutes": 7.2,
       "player": "Josh Dix",
       "rating": -0.68
      },
      {
       "impact": -0.14,
-      "minutes": 18.3,
+      "minutes": 17.8,
       "player": "Bennett Stirtz",
       "rating": -0.37
      },
      {
-      "impact": -0.16,
-      "minutes": 5.9,
+      "impact": -0.15,
+      "minutes": 5.7,
       "player": "Brooks Barnhizer",
       "rating": -1.27
-     },
-     {
-      "impact": -0.3,
-      "minutes": 6.3,
-      "player": "Nikola Topic",
-      "rating": -2.26
      }
     ],
     "TOR": [
      {
-      "impact": 0.97,
-      "minutes": 27.2,
+      "impact": 1.0,
+      "minutes": 28.0,
       "player": "Immanuel Quickley",
       "rating": 1.71
      },
      {
-      "impact": 0.92,
-      "minutes": 27.6,
+      "impact": 0.95,
+      "minutes": 28.4,
       "player": "RJ Barrett",
       "rating": 1.6
      },
      {
-      "impact": 0.84,
-      "minutes": 30.1,
+      "impact": 0.86,
+      "minutes": 30.9,
       "player": "Scottie Barnes",
       "rating": 1.34
      },
      {
-      "impact": 0.7,
-      "minutes": 22.6,
+      "impact": 0.72,
+      "minutes": 23.2,
       "player": "Jakob Poeltl",
       "rating": 1.48
      },
      {
-      "impact": 0.45,
-      "minutes": 19.2,
+      "impact": 0.46,
+      "minutes": 19.7,
       "player": "Allen Graves",
       "rating": 1.13
      },
      {
-      "impact": 0.05,
-      "minutes": 18.2,
+      "impact": 0.06,
+      "minutes": 18.8,
       "player": "Jamison Battle",
       "rating": 0.14
      },
      {
       "impact": 0.04,
-      "minutes": 25.5,
+      "minutes": 26.3,
       "player": "Ja'Kobe Walter",
       "rating": 0.07
      },
      {
       "impact": -0.02,
-      "minutes": 2.6,
-      "player": "Jaden Bradley",
-      "rating": -0.31
+      "minutes": 12.9,
+      "player": "Collin Murray-Boyles",
+      "rating": -0.06
      }
     ]
    }
@@ -361,25 +397,32 @@
  },
  "401910100": {
   "away": "DET",
-  "chance": 0.6461,
+  "chance": 0.6403,
   "date": "2026-12-13",
-  "edge_vs_market": -0.1709,
+  "edge_vs_market": -0.1627,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.5274,
    "p_home": 0.3551,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910100,
   "home": "IND",
   "locked": false,
-  "margin": -4.78,
-  "market_p_home": 0.5248,
+  "margin": -4.58,
+  "market_p_home": 0.5224,
   "neutral": false,
-  "p_home": 0.3539,
+  "p_home": 0.3597,
   "pick": "DET",
-  "spread": null,
+  "spread": {
+   "home_line": -1.5,
+   "market_p_home_cover": 0.495,
+   "pick": "DET",
+   "pick_line": 1.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.3167
+  },
   "tip_utc": "2026-12-13 22:00:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -401,9 +444,21 @@
       "status": "Out"
      },
      {
+      "minutes": 17.2,
+      "pid": 2596112,
+      "player": "Javonte Green",
+      "status": "Out"
+     },
+     {
       "minutes": 20.6,
       "pid": 2990962,
       "player": "Taurean Prince",
+      "status": "Out"
+     },
+     {
+      "minutes": 23.7,
+      "pid": 4278562,
+      "player": "Paul Reed",
       "status": "Out"
      }
     ],
@@ -423,27 +478,22 @@
     ]
    },
    "questionable": {
-    "DET": [
+    "DET": [],
+    "IND": [
      {
-      "pid": 2596112,
-      "player": "Javonte Green",
-      "status": "Day-To-Day"
-     },
-     {
-      "pid": 4278562,
-      "player": "Paul Reed",
+      "pid": 4396993,
+      "player": "Tyrese Haliburton",
       "status": "Day-To-Day"
      }
-    ],
-    "IND": []
+    ]
    },
    "rest_days": {
     "DET": 3,
     "IND": 3
    },
    "strength": {
-    "DET": 8.63,
-    "IND": 2.61
+    "DET": 7.9,
+    "IND": 2.09
    },
    "team_term": {
     "DET": 3.31,
@@ -452,100 +502,100 @@
    "top_players": {
     "DET": [
      {
-      "impact": 1.76,
-      "minutes": 24.0,
+      "impact": 1.96,
+      "minutes": 26.8,
       "player": "Isaiah Joe",
       "rating": 3.51
      },
      {
-      "impact": 1.36,
-      "minutes": 27.1,
+      "impact": 1.51,
+      "minutes": 30.1,
       "player": "Kevin Huerter",
       "rating": 2.41
      },
      {
       "impact": 0.64,
-      "minutes": 14.1,
-      "player": "Paul Reed",
-      "rating": 2.16
-     },
-     {
-      "impact": 0.57,
-      "minutes": 28.7,
+      "minutes": 31.9,
       "player": "Ausar Thompson",
       "rating": 0.96
      },
      {
-      "impact": 0.56,
-      "minutes": 10.2,
-      "player": "Javonte Green",
-      "rating": 2.61
-     },
-     {
-      "impact": 0.53,
-      "minutes": 26.4,
+      "impact": 0.59,
+      "minutes": 29.4,
       "player": "Duncan Robinson",
       "rating": 0.96
      },
      {
-      "impact": 0.44,
-      "minutes": 15.5,
+      "impact": 0.49,
+      "minutes": 17.2,
       "player": "Ronald Holland II",
       "rating": 1.36
      },
      {
-      "impact": 0.18,
-      "minutes": 7.7,
+      "impact": 0.2,
+      "minutes": 8.6,
       "player": "Chaz Lanier",
       "rating": 1.1
+     },
+     {
+      "impact": 0.03,
+      "minutes": 8.7,
+      "player": "Tolu Smith",
+      "rating": 0.19
+     },
+     {
+      "impact": 0.01,
+      "minutes": 8.2,
+      "player": "Ebuka Okorie",
+      "rating": 0.05
      }
     ],
     "IND": [
      {
-      "impact": 1.87,
-      "minutes": 21.7,
+      "impact": 1.26,
+      "minutes": 14.6,
       "player": "Tyrese Haliburton",
       "rating": 4.15
      },
      {
-      "impact": 0.98,
-      "minutes": 24.8,
+      "impact": 1.02,
+      "minutes": 25.6,
       "player": "Pascal Siakam",
       "rating": 1.9
      },
      {
-      "impact": 0.7,
-      "minutes": 25.4,
+      "impact": 0.73,
+      "minutes": 26.2,
       "player": "Andrew Nembhard",
       "rating": 1.33
      },
      {
-      "impact": 0.62,
-      "minutes": 16.2,
+      "impact": 0.64,
+      "minutes": 16.7,
       "player": "Obi Toppin",
       "rating": 1.84
      },
      {
-      "impact": 0.55,
-      "minutes": 12.6,
+      "impact": 0.57,
+      "minutes": 13.0,
       "player": "T.J. McConnell",
       "rating": 2.1
      },
      {
-      "impact": 0.55,
-      "minutes": 25.0,
+      "impact": 0.56,
+      "minutes": 25.8,
       "player": "Aaron Nesmith",
       "rating": 1.05
      },
      {
-      "impact": 0.35,
-      "minutes": 22.8,
+      "impact": 0.36,
+      "minutes": 23.6,
       "player": "Kelly Oubre Jr.",
       "rating": 0.73
      },
      {
       "impact": 0.25,
-      "minutes": 9.7,
+      "minutes": 10.0,
       "player": "Larry Nance Jr.",
       "rating": 1.21
      }
@@ -555,25 +605,32 @@
  },
  "401910101": {
   "away": "HOU",
-  "chance": 0.7561,
+  "chance": 0.7697,
   "date": "2026-12-13",
-  "edge_vs_market": 0.0001,
+  "edge_vs_market": 0.0153,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.2438,
    "p_home": 0.2433,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910101,
   "home": "CHI",
   "locked": false,
-  "margin": -8.85,
-  "market_p_home": 0.2438,
+  "margin": -9.41,
+  "market_p_home": 0.215,
   "neutral": false,
-  "p_home": 0.2439,
+  "p_home": 0.2303,
   "pick": "HOU",
-  "spread": null,
+  "spread": {
+   "home_line": 10.5,
+   "market_p_home_cover": 0.51,
+   "pick": "CHI",
+   "pick_line": 10.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.5342
+  },
   "tip_utc": "2026-12-13 23:00:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -582,6 +639,12 @@
    },
    "out": {
     "CHI": [
+     {
+      "minutes": 28.7,
+      "pid": 2595516,
+      "player": "Norman Powell",
+      "status": "Out"
+     },
      {
       "minutes": 28.9,
       "pid": 5095151,
@@ -592,7 +655,13 @@
     "HOU": []
    },
    "questionable": {
-    "CHI": [],
+    "CHI": [
+     {
+      "pid": 5044385,
+      "player": "Leonard Miller",
+      "status": "Day-To-Day"
+     }
+    ],
     "HOU": []
    },
    "rest_days": {
@@ -600,7 +669,7 @@
     "HOU": 3
    },
    "strength": {
-    "CHI": -1.45,
+    "CHI": -2.01,
     "HOU": 9.31
    },
    "team_term": {
@@ -610,52 +679,52 @@
    "top_players": {
     "CHI": [
      {
-      "impact": 0.77,
-      "minutes": 16.7,
+      "impact": 0.86,
+      "minutes": 18.7,
       "player": "Tre Jones",
       "rating": 2.2
      },
      {
-      "impact": 0.76,
-      "minutes": 22.1,
-      "player": "Norman Powell",
-      "rating": 1.65
-     },
-     {
-      "impact": 0.58,
-      "minutes": 16.2,
+      "impact": 0.65,
+      "minutes": 18.1,
       "player": "Nic Claxton",
       "rating": 1.74
      },
      {
-      "impact": 0.58,
-      "minutes": 19.8,
+      "impact": 0.65,
+      "minutes": 22.1,
       "player": "Jalen Smith",
       "rating": 1.41
      },
      {
-      "impact": 0.56,
-      "minutes": 22.7,
+      "impact": 0.63,
+      "minutes": 25.4,
       "player": "Josh Giddey",
       "rating": 1.18
      },
      {
-      "impact": 0.53,
-      "minutes": 20.6,
+      "impact": 0.59,
+      "minutes": 23.1,
       "player": "Isaac Okoro",
       "rating": 1.23
      },
      {
-      "impact": 0.2,
-      "minutes": 17.6,
+      "impact": 0.23,
+      "minutes": 19.7,
       "player": "Buddy Hield",
       "rating": 0.56
      },
      {
-      "impact": 0.1,
-      "minutes": 9.8,
+      "impact": 0.11,
+      "minutes": 11.0,
       "player": "Zach Collins",
       "rating": 0.49
+     },
+     {
+      "impact": -0.01,
+      "minutes": 1.3,
+      "player": "Orlando Robinson",
+      "rating": -0.25
      }
     ],
     "HOU": [
@@ -713,25 +782,32 @@
  },
  "401910102": {
   "away": "LAC",
-  "chance": 0.8183,
+  "chance": 0.8006,
   "date": "2026-12-13",
-  "edge_vs_market": 0.0123,
+  "edge_vs_market": 0.1256,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.81,
    "p_home": 0.8323,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910102,
   "home": "SAS",
   "locked": false,
-  "margin": 11.59,
-  "market_p_home": 0.806,
+  "margin": 10.76,
+  "market_p_home": 0.675,
   "neutral": false,
-  "p_home": 0.8183,
+  "p_home": 0.8006,
   "pick": "SAS",
-  "spread": null,
+  "spread": {
+   "home_line": -6.5,
+   "market_p_home_cover": 0.505,
+   "pick": "SAS",
+   "pick_line": -6.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.6308
+  },
   "tip_utc": "2026-12-14 00:00:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -762,6 +838,12 @@
     ],
     "SAS": [
      {
+      "minutes": 29.0,
+      "pid": 4066259,
+      "player": "De'Aaron Fox",
+      "status": "Out"
+     },
+     {
       "minutes": 32.4,
       "pid": 6440,
       "player": "Tobias Harris",
@@ -772,12 +854,6 @@
       "pid": 4395723,
       "player": "Keldon Johnson",
       "status": "Out"
-     },
-     {
-      "minutes": 15.0,
-      "pid": 3064560,
-      "player": "Luke Kornet",
-      "status": "Out"
      }
     ]
    },
@@ -785,8 +861,13 @@
     "LAC": [],
     "SAS": [
      {
-      "pid": 4066259,
-      "player": "De'Aaron Fox",
+      "pid": 5037871,
+      "player": "Dylan Harper",
+      "status": "Day-To-Day"
+     },
+     {
+      "pid": 5104157,
+      "player": "Victor Wembanyama",
       "status": "Day-To-Day"
      }
     ]
@@ -797,7 +878,7 @@
    },
    "strength": {
     "LAC": -0.18,
-    "SAS": 11.28
+    "SAS": 10.45
    },
    "team_term": {
     "LAC": 0.45,
@@ -856,50 +937,50 @@
     ],
     "SAS": [
      {
-      "impact": 3.24,
-      "minutes": 35.2,
+      "impact": 2.37,
+      "minutes": 25.7,
       "player": "Victor Wembanyama",
       "rating": 4.42
      },
      {
-      "impact": 1.99,
-      "minutes": 29.4,
+      "impact": 1.46,
+      "minutes": 21.5,
       "player": "Dylan Harper",
       "rating": 3.26
      },
      {
-      "impact": 1.17,
-      "minutes": 18.3,
+      "impact": 1.32,
+      "minutes": 20.5,
       "player": "Carter Bryant",
       "rating": 3.08
      },
      {
-      "impact": 0.51,
-      "minutes": 10.7,
+      "impact": 0.77,
+      "minutes": 17.5,
+      "player": "Luke Kornet",
+      "rating": 2.1
+     },
+     {
+      "impact": 0.57,
+      "minutes": 12.0,
       "player": "Jordan McLaughlin",
       "rating": 2.3
      },
      {
-      "impact": 0.43,
-      "minutes": 19.6,
-      "player": "De'Aaron Fox",
-      "rating": 1.06
-     },
-     {
-      "impact": 0.4,
-      "minutes": 30.2,
+      "impact": 0.45,
+      "minutes": 33.9,
       "player": "Julian Champagnie",
       "rating": 0.63
      },
      {
-      "impact": 0.14,
-      "minutes": 34.4,
+      "impact": 0.15,
+      "minutes": 38.7,
       "player": "Stephon Castle",
       "rating": 0.19
      },
      {
       "impact": 0.03,
-      "minutes": 8.7,
+      "minutes": 9.8,
       "player": "Tarris Reed Jr.",
       "rating": 0.16
      }
@@ -909,25 +990,32 @@
  },
  "401910103": {
   "away": "NOP",
-  "chance": 0.5762,
+  "chance": 0.5624,
   "date": "2026-12-13",
-  "edge_vs_market": 0.0288,
+  "edge_vs_market": 0.0326,
   "first": {
    "at": "2026-12-12 06:46 UTC",
    "market_p_home": 0.398,
    "p_home": 0.4236,
    "spread": null
   },
-  "frozen_at": "2026-12-12 15:04 UTC",
+  "frozen_at": "2026-12-13 02:22 UTC",
   "game_id": 401910103,
   "home": "SAC",
   "locked": false,
-  "margin": -2.45,
-  "market_p_home": 0.395,
+  "margin": -2.0,
+  "market_p_home": 0.405,
   "neutral": false,
-  "p_home": 0.4238,
+  "p_home": 0.4376,
   "pick": "NOP",
-  "spread": null,
+  "spread": {
+   "home_line": 3.5,
+   "market_p_home_cover": 0.49,
+   "pick": "SAC",
+   "pick_line": 3.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.5468
+  },
   "tip_utc": "2026-12-14 02:00:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -951,12 +1039,6 @@
     ],
     "SAC": [
      {
-      "minutes": 32.1,
-      "pid": 3064440,
-      "player": "Zach LaVine",
-      "status": "Out"
-     },
-     {
       "minutes": 12.0,
       "pid": 3907387,
       "player": "Ben Simmons",
@@ -965,22 +1047,22 @@
     ]
    },
    "questionable": {
-    "NOP": [
+    "NOP": [],
+    "SAC": [
      {
-      "pid": 4683742,
-      "player": "Julian Reese",
+      "pid": 4594327,
+      "player": "Keegan Murray",
       "status": "Day-To-Day"
      }
-    ],
-    "SAC": []
+    ]
    },
    "rest_days": {
     "NOP": 3,
     "SAC": 3
    },
    "strength": {
-    "NOP": -1.32,
-    "SAC": -7.46
+    "NOP": -1.21,
+    "SAC": -6.9
    },
    "team_term": {
     "NOP": -3.53,
@@ -989,32 +1071,32 @@
    "top_players": {
     "NOP": [
      {
-      "impact": 2.03,
-      "minutes": 27.8,
+      "impact": 2.05,
+      "minutes": 28.0,
       "player": "Michael Porter Jr.",
       "rating": 3.52
      },
      {
-      "impact": 1.15,
-      "minutes": 26.9,
+      "impact": 1.16,
+      "minutes": 27.1,
       "player": "Zion Williamson",
       "rating": 2.05
      },
      {
       "impact": 0.62,
-      "minutes": 24.8,
+      "minutes": 24.9,
       "player": "Saddiq Bey",
       "rating": 1.19
      },
      {
       "impact": 0.21,
-      "minutes": 20.8,
+      "minutes": 21.0,
       "player": "Herbert Jones",
       "rating": 0.49
      },
      {
       "impact": 0.15,
-      "minutes": 13.9,
+      "minutes": 14.0,
       "player": "Bryce McGowens",
       "rating": 0.52
      },
@@ -1026,51 +1108,57 @@
      },
      {
       "impact": -0.02,
-      "minutes": 16.7,
+      "minutes": 16.8,
       "player": "Derik Queen",
       "rating": -0.06
      },
      {
       "impact": -0.02,
-      "minutes": 8.0,
+      "minutes": 8.1,
       "player": "Terance Mann",
       "rating": -0.14
      }
     ],
     "SAC": [
      {
+      "impact": 0.29,
+      "minutes": 13.3,
+      "player": "Zach LaVine",
+      "rating": 1.03
+     },
+     {
       "impact": 0.09,
-      "minutes": 30.3,
+      "minutes": 29.8,
       "player": "De'Andre Hunter",
       "rating": 0.15
      },
      {
       "impact": 0.08,
-      "minutes": 13.9,
+      "minutes": 13.7,
       "player": "Malik Monk",
       "rating": 0.27
      },
      {
       "impact": -0.0,
-      "minutes": 1.7,
+      "minutes": 1.6,
       "player": "Sean Pedulla",
       "rating": -0.03
      },
      {
       "impact": -0.0,
-      "minutes": 11.9,
+      "minutes": 11.7,
       "player": "Gabe Vincent",
       "rating": -0.02
      },
      {
       "impact": -0.06,
-      "minutes": 17.8,
+      "minutes": 17.5,
       "player": "Precious Achiuwa",
       "rating": -0.16
      },
      {
       "impact": -0.15,
-      "minutes": 11.3,
+      "minutes": 11.1,
       "player": "Dylan Cardwell",
       "rating": -0.66
      },
@@ -1079,12 +1167,6 @@
       "minutes": 3.6,
       "player": "Alex Karaban",
       "rating": -2.15
-     },
-     {
-      "impact": -0.17,
-      "minutes": 14.2,
-      "player": "Leaky Black",
-      "rating": -0.57
      }
     ]
    }
