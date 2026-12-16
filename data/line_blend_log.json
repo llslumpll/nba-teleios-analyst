@@ -1,11 +1,5 @@
 [
  {
-  "run_at": "2026-11-26 03:29 UTC",
-  "lines": 755,
-  "nights": 2,
-  "state": "waiting: 2/3 nights, 755/1200 lines"
- },
- {
   "run_at": "2026-11-26 04:56 UTC",
   "lines": 755,
   "nights": 2,
@@ -6319,6 +6313,70 @@
  },
  {
   "run_at": "2026-12-16 20:04 UTC",
+  "lines": 7854,
+  "nights": 21,
+  "held_out_nights": [
+   "2026-12-15",
+   "2026-12-14",
+   "2026-12-13",
+   "2026-12-12",
+   "2026-12-11",
+   "2026-12-10",
+   "2026-12-08"
+  ],
+  "fit_nights": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06",
+   "2026-12-07"
+  ],
+  "held_out_lines": 2397,
+  "by_stat": {
+   "pts": {
+    "w": 0.8,
+    "held_out_raw_miss": 5.006,
+    "held_out_blended_miss": 4.932,
+    "change": 0.0149
+   },
+   "reb": {
+    "w": 0.8,
+    "held_out_raw_miss": 2.079,
+    "held_out_blended_miss": 2.055,
+    "change": 0.0116
+   },
+   "ast": {
+    "w": 0.8,
+    "held_out_raw_miss": 1.63,
+    "held_out_blended_miss": 1.591,
+    "change": 0.0241
+   },
+   "fg3m": {
+    "w": 0.7,
+    "held_out_raw_miss": 1.161,
+    "held_out_blended_miss": 1.147,
+    "change": 0.0123
+   },
+   "pra": {
+    "w": 0.8,
+    "held_out_raw_miss": 6.49,
+    "held_out_blended_miss": 6.334,
+    "change": 0.0241
+   }
+  },
+  "state": "adopted: average miss 1.7% lower on held-out nights"
+ },
+ {
+  "run_at": "2026-12-16 21:56 UTC",
   "lines": 7854,
   "nights": 21,
   "held_out_nights": [
