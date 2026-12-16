@@ -1,11 +1,5 @@
 [
  {
-  "run_at": "2026-11-25 00:35 UTC",
-  "lines": 575,
-  "nights": 1,
-  "state": "waiting: 1/3 nights, 575/1200 lines"
- },
- {
   "run_at": "2026-11-25 04:06 UTC",
   "lines": 575,
   "nights": 1,
@@ -3849,6 +3843,50 @@
  },
  {
   "run_at": "2026-12-15 19:50 UTC",
+  "lines": 7743,
+  "nights": 20,
+  "held_out_nights": [
+   "2026-12-14",
+   "2026-12-13",
+   "2026-12-12",
+   "2026-12-11",
+   "2026-12-10",
+   "2026-12-08",
+   "2026-12-07"
+  ],
+  "fit_nights": [
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-27",
+   "2026-11-28",
+   "2026-11-29",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-05",
+   "2026-12-06"
+  ],
+  "held_out_lines": 2533,
+  "raw_held_out_brier": 0.2467,
+  "candidates": {
+   "A_global": {
+    "held_out_brier": 0.2441,
+    "per_stat": false
+   },
+   "B_per_stat": {
+    "held_out_brier": 0.2429,
+    "per_stat": true
+   }
+  },
+  "best": "B_per_stat",
+  "gain": 0.0038,
+  "state": "adopted B_per_stat: held-out Brier 0.2467 -> 0.2429"
+ },
+ {
+  "run_at": "2026-12-16 04:52 UTC",
   "lines": 7743,
   "nights": 20,
   "held_out_nights": [
