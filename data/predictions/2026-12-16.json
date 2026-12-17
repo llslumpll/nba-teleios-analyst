@@ -13,7 +13,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910117,
   "home": "BOS",
-  "locked": false,
+  "locked": true,
   "margin": 15.03,
   "market_p_home": 0.825,
   "neutral": false,
@@ -196,7 +196,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910118,
   "home": "CHA",
-  "locked": false,
+  "locked": true,
   "margin": -0.0,
   "market_p_home": 0.601,
   "neutral": false,
@@ -381,7 +381,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910119,
   "home": "DET",
-  "locked": false,
+  "locked": true,
   "margin": 7.33,
   "market_p_home": 0.645,
   "neutral": false,
@@ -601,7 +601,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910120,
   "home": "IND",
-  "locked": false,
+  "locked": true,
   "margin": 5.05,
   "market_p_home": 0.685,
   "neutral": false,
@@ -816,7 +816,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910121,
   "home": "ORL",
-  "locked": false,
+  "locked": true,
   "margin": 6.76,
   "market_p_home": 0.555,
   "neutral": false,
@@ -1007,7 +1007,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910122,
   "home": "BKN",
-  "locked": false,
+  "locked": true,
   "margin": -5.16,
   "market_p_home": 0.3713,
   "neutral": false,
@@ -1209,7 +1209,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910123,
   "home": "TOR",
-  "locked": false,
+  "locked": true,
   "margin": -4.28,
   "market_p_home": 0.605,
   "neutral": false,
@@ -1429,7 +1429,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910124,
   "home": "CHI",
-  "locked": false,
+  "locked": true,
   "margin": 2.56,
   "market_p_home": 0.5025,
   "neutral": false,
@@ -1607,7 +1607,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910125,
   "home": "MEM",
-  "locked": false,
+  "locked": true,
   "margin": 1.54,
   "market_p_home": 0.465,
   "neutral": false,
@@ -1801,7 +1801,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910126,
   "home": "NOP",
-  "locked": false,
+  "locked": true,
   "margin": -8.81,
   "market_p_home": 0.3119,
   "neutral": false,
@@ -1997,7 +1997,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910127,
   "home": "OKC",
-  "locked": false,
+  "locked": true,
   "margin": 14.77,
   "market_p_home": 0.855,
   "neutral": false,
@@ -2187,7 +2187,7 @@
   "frozen_at": "2026-12-16 23:00 UTC",
   "game_id": 401910128,
   "home": "HOU",
-  "locked": false,
+  "locked": true,
   "margin": 15.4,
   "market_p_home": 0.8794,
   "neutral": false,
@@ -2370,31 +2370,31 @@
  },
  "401910129": {
   "away": "LAL",
-  "chance": 0.672,
+  "chance": 0.6632,
   "date": "2026-12-16",
-  "edge_vs_market": 0.0999,
+  "edge_vs_market": 0.1682,
   "first": {
    "at": "2026-12-15 07:59 UTC",
    "market_p_home": 0.555,
    "p_home": 0.6328,
    "spread": null
   },
-  "frozen_at": "2026-12-16 23:00 UTC",
+  "frozen_at": "2026-12-17 01:45 UTC",
   "game_id": 401910129,
   "home": "MIN",
   "locked": false,
-  "margin": 5.68,
-  "market_p_home": 0.5721,
+  "margin": 5.37,
+  "market_p_home": 0.495,
   "neutral": false,
-  "p_home": 0.672,
+  "p_home": 0.6632,
   "pick": "MIN",
   "spread": {
-   "home_line": -2.5,
+   "home_line": 1.5,
    "market_p_home_cover": 0.52,
    "pick": "MIN",
-   "pick_line": -2.5,
+   "pick_line": 1.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.5985
+   "teleios_p_home_cover": 0.7051
   },
   "tip_utc": "2026-12-17 02:30:00+00:00",
   "why": {
@@ -2404,6 +2404,12 @@
    },
    "out": {
     "LAL": [
+     {
+      "minutes": 6.9,
+      "pid": 5113969,
+      "player": "Cameron Carr",
+      "status": "Out"
+     },
      {
       "minutes": 4.1,
       "pid": 4683774,
@@ -2416,12 +2422,6 @@
       "minutes": 18.3,
       "pid": 5279133,
       "player": "Joan Beringer",
-      "status": "Out"
-     },
-     {
-      "minutes": 14.3,
-      "pid": 4432247,
-      "player": "Jaylen Clark",
       "status": "Out"
      },
      {
@@ -2445,13 +2445,7 @@
     ]
    },
    "questionable": {
-    "LAL": [
-     {
-      "pid": 3945274,
-      "player": "Luka Doncic",
-      "status": "Day-To-Day"
-     }
-    ],
+    "LAL": [],
     "MIN": [
      {
       "pid": 4592492,
@@ -2465,8 +2459,8 @@
     "MIN": 2
    },
    "strength": {
-    "LAL": 5.91,
-    "MIN": 9.81
+    "LAL": 6.27,
+    "MIN": 9.86
    },
    "team_term": {
     "LAL": 1.52,
@@ -2476,101 +2470,101 @@
     "LAL": [
      {
       "impact": 1.36,
-      "minutes": 32.0,
-      "player": "Austin Reaves",
-      "rating": 2.04
-     },
-     {
-      "impact": 0.91,
-      "minutes": 21.1,
+      "minutes": 31.4,
       "player": "Luka Doncic",
       "rating": 2.08
      },
      {
-      "impact": 0.72,
-      "minutes": 29.0,
+      "impact": 1.32,
+      "minutes": 31.0,
+      "player": "Austin Reaves",
+      "rating": 2.04
+     },
+     {
+      "impact": 0.69,
+      "minutes": 28.0,
       "player": "Walker Kessler",
       "rating": 1.18
      },
      {
-      "impact": 0.64,
-      "minutes": 23.0,
+      "impact": 0.62,
+      "minutes": 22.2,
       "player": "Jake LaRavia",
       "rating": 1.34
      },
      {
-      "impact": 0.56,
-      "minutes": 17.0,
+      "impact": 0.55,
+      "minutes": 16.4,
       "player": "Sandro Mamukelashvili",
       "rating": 1.6
      },
      {
-      "impact": 0.51,
-      "minutes": 20.8,
+      "impact": 0.49,
+      "minutes": 20.1,
       "player": "Matisse Thybulle",
       "rating": 1.18
      },
      {
-      "impact": 0.23,
-      "minutes": 27.2,
+      "impact": 0.22,
+      "minutes": 26.3,
       "player": "Quentin Grimes",
       "rating": 0.41
      },
      {
-      "impact": 0.16,
-      "minutes": 18.5,
+      "impact": 0.15,
+      "minutes": 17.9,
       "player": "Ziaire Williams",
       "rating": 0.41
      }
     ],
     "MIN": [
      {
-      "impact": 2.52,
-      "minutes": 30.2,
+      "impact": 2.45,
+      "minutes": 29.3,
       "player": "LaMelo Ball",
       "rating": 4.02
      },
      {
-      "impact": 1.65,
-      "minutes": 32.5,
+      "impact": 1.61,
+      "minutes": 31.6,
       "player": "Rudy Gobert",
       "rating": 2.44
      },
      {
-      "impact": 1.27,
-      "minutes": 35.0,
+      "impact": 1.23,
+      "minutes": 34.0,
       "player": "Jaden McDaniels",
       "rating": 1.74
      },
      {
-      "impact": 0.88,
-      "minutes": 33.2,
+      "impact": 0.86,
+      "minutes": 32.3,
       "player": "Jonathan Kuminga",
       "rating": 1.28
      },
      {
-      "impact": 0.5,
-      "minutes": 23.6,
+      "impact": 0.48,
+      "minutes": 22.9,
       "player": "Trey Lyles",
       "rating": 1.01
      },
      {
+      "impact": 0.24,
+      "minutes": 7.1,
+      "player": "Jaylen Clark",
+      "rating": 1.66
+     },
+     {
       "impact": 0.18,
-      "minutes": 15.7,
+      "minutes": 15.2,
       "player": "Bones Hyland",
       "rating": 0.56
      },
      {
-      "impact": 0.14,
-      "minutes": 13.4,
+      "impact": 0.13,
+      "minutes": 13.0,
       "player": "Zyon Pullin",
       "rating": 0.49
-     },
-     {
-      "impact": 0.01,
-      "minutes": 3.2,
-      "player": "Isaiah Evans",
-      "rating": 0.17
      }
     ]
    }
