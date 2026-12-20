@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20 05:38 UTC",
- "games_checked": 411,
+ "updated": "2026-12-20 15:51 UTC",
+ "games_checked": 415,
  "rule": "confirmed = same direction in both halves and |z| >= 2.5",
  "entries": [
   {
@@ -15,31 +15,31 @@
    "reading": "Did 2.0 pts worse than predicted on average"
   },
   {
-   "name": "back_to_back",
-   "description": "Teams on the 2nd night of a back-to-back",
-   "games": 81,
-   "avg_miss_points": 0.59,
-   "earlier_half": -0.69,
-   "later_half": 1.83,
-   "z": 0.38,
-   "state": "watching",
-   "reading": "Did 0.6 pts better than predicted on average"
-  },
-  {
    "name": "home_court",
    "description": "Home teams vs prediction",
-   "games": 411,
-   "avg_miss_points": -0.2,
-   "earlier_half": 0.37,
-   "later_half": -0.76,
-   "z": -0.28,
+   "games": 415,
+   "avg_miss_points": -0.17,
+   "earlier_half": 0.33,
+   "later_half": -0.67,
+   "z": -0.25,
    "state": "watching",
    "reading": "Did 0.2 pts worse than predicted on average"
   },
   {
+   "name": "back_to_back",
+   "description": "Teams on the 2nd night of a back-to-back",
+   "games": 85,
+   "avg_miss_points": 0.24,
+   "earlier_half": 0.46,
+   "later_half": 0.03,
+   "z": 0.16,
+   "state": "watching",
+   "reading": "Did 0.2 pts better than predicted on average"
+  },
+  {
    "name": "team_ATL",
    "description": "ATL: result vs prediction (all games)",
-   "games": 26,
+   "games": 27,
    "state": "not enough games yet"
   },
   {
@@ -57,13 +57,13 @@
   {
    "name": "team_CHA",
    "description": "CHA: result vs prediction (all games)",
-   "games": 26,
+   "games": 27,
    "state": "not enough games yet"
   },
   {
    "name": "team_CHI",
    "description": "CHI: result vs prediction (all games)",
-   "games": 27,
+   "games": 28,
    "state": "not enough games yet"
   },
   {
@@ -75,13 +75,13 @@
   {
    "name": "team_DAL",
    "description": "DAL: result vs prediction (all games)",
-   "games": 26,
+   "games": 27,
    "state": "not enough games yet"
   },
   {
    "name": "team_DEN",
    "description": "DEN: result vs prediction (all games)",
-   "games": 25,
+   "games": 26,
    "state": "not enough games yet"
   },
   {
@@ -117,7 +117,7 @@
   {
    "name": "team_LAL",
    "description": "LAL: result vs prediction (all games)",
-   "games": 27,
+   "games": 28,
    "state": "not enough games yet"
   },
   {
@@ -165,7 +165,7 @@
   {
    "name": "team_ORL",
    "description": "ORL: result vs prediction (all games)",
-   "games": 26,
+   "games": 27,
    "state": "not enough games yet"
   },
   {
@@ -183,7 +183,7 @@
   {
    "name": "team_POR",
    "description": "POR: result vs prediction (all games)",
-   "games": 27,
+   "games": 28,
    "state": "not enough games yet"
   },
   {
@@ -219,7 +219,7 @@
   {
    "name": "altitude",
    "description": "Denver and Utah at home",
-   "games": 25,
+   "games": 26,
    "state": "not enough games yet"
   }
  ]
