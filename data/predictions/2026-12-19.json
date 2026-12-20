@@ -216,7 +216,7 @@
   "frozen_at": "2026-12-19 23:50 UTC",
   "game_id": 401910146,
   "home": "ATL",
-  "locked": false,
+  "locked": true,
   "margin": -0.92,
   "market_p_home": 0.575,
   "neutral": false,
@@ -431,7 +431,7 @@
   "frozen_at": "2026-12-19 23:50 UTC",
   "game_id": 401910147,
   "home": "DAL",
-  "locked": false,
+  "locked": true,
   "margin": 3.17,
   "market_p_home": 0.665,
   "neutral": false,
@@ -647,31 +647,31 @@
  },
  "401910148": {
   "away": "LAL",
-  "chance": 0.5259,
+  "chance": 0.5188,
   "date": "2026-12-19",
-  "edge_vs_market": -0.1691,
+  "edge_vs_market": -0.1662,
   "first": {
    "at": "2026-12-18 05:53 UTC",
    "market_p_home": 0.5172,
    "p_home": 0.5264,
    "spread": null
   },
-  "frozen_at": "2026-12-19 23:50 UTC",
+  "frozen_at": "2026-12-20 01:49 UTC",
   "game_id": 401910148,
   "home": "DEN",
   "locked": false,
-  "margin": 0.83,
-  "market_p_home": 0.695,
+  "margin": 0.6,
+  "market_p_home": 0.685,
   "neutral": false,
-  "p_home": 0.5259,
+  "p_home": 0.5188,
   "pick": "DEN",
   "spread": {
    "home_line": -6.5,
-   "market_p_home_cover": 0.515,
+   "market_p_home_cover": 0.525,
    "pick": "LAL",
    "pick_line": 6.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.3282
+   "teleios_p_home_cover": 0.3218
   },
   "tip_utc": "2026-12-20 02:00:00+00:00",
   "why": {
@@ -702,23 +702,24 @@
       "pid": 4683774,
       "player": "Bronny James",
       "status": "Out"
+     },
+     {
+      "minutes": 9.2,
+      "pid": 5060631,
+      "player": "Adou Thiero",
+      "status": "Out"
+     },
+     {
+      "minutes": 21.3,
+      "pid": 3907498,
+      "player": "Matisse Thybulle",
+      "status": "Out"
      }
     ]
    },
    "questionable": {
     "DEN": [],
-    "LAL": [
-     {
-      "pid": 5060631,
-      "player": "Adou Thiero",
-      "status": "Day-To-Day"
-     },
-     {
-      "pid": 3907498,
-      "player": "Matisse Thybulle",
-      "status": "Day-To-Day"
-     }
-    ]
+    "LAL": []
    },
    "rest_days": {
     "DEN": 2,
@@ -726,7 +727,7 @@
    },
    "strength": {
     "DEN": 3.4,
-    "LAL": 6.08
+    "LAL": 6.31
    },
    "team_term": {
     "DEN": 0.98,
@@ -785,52 +786,52 @@
     ],
     "LAL": [
      {
-      "impact": 1.89,
-      "minutes": 37.6,
+      "impact": 2.06,
+      "minutes": 41.1,
       "player": "Austin Reaves",
       "rating": 2.4
      },
      {
-      "impact": 0.96,
-      "minutes": 33.4,
+      "impact": 1.05,
+      "minutes": 36.5,
       "player": "Walker Kessler",
       "rating": 1.38
      },
      {
-      "impact": 0.88,
-      "minutes": 28.0,
+      "impact": 0.97,
+      "minutes": 30.5,
       "player": "Jake LaRavia",
       "rating": 1.52
      },
      {
-      "impact": 0.57,
-      "minutes": 17.9,
+      "impact": 0.63,
+      "minutes": 19.5,
       "player": "Sandro Mamukelashvili",
       "rating": 1.54
      },
      {
-      "impact": 0.4,
-      "minutes": 31.7,
+      "impact": 0.44,
+      "minutes": 34.6,
       "player": "Quentin Grimes",
       "rating": 0.61
      },
      {
-      "impact": 0.24,
-      "minutes": 14.1,
-      "player": "Matisse Thybulle",
-      "rating": 0.83
-     },
-     {
-      "impact": 0.2,
-      "minutes": 20.2,
+      "impact": 0.22,
+      "minutes": 22.0,
       "player": "Ziaire Williams",
       "rating": 0.47
      },
      {
-      "impact": 0.04,
-      "minutes": 6.0,
+      "impact": 0.05,
+      "minutes": 6.6,
       "player": "Kevon Looney",
       "rating": 0.36
+     },
+     {
+      "impact": -0.02,
+      "minutes": 2.8,
+      "player": "Chris Manon",
+      "rating": -0.33
      }
     ]
    }
