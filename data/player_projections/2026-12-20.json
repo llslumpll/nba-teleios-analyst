@@ -5,7 +5,7 @@
   "frozen_at": "2026-12-20 19:58 UTC",
   "game_id": 401910149,
   "home": "BKN",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -3429,7 +3429,7 @@
   "frozen_at": "2026-12-20 19:58 UTC",
   "game_id": 401910150,
   "home": "TOR",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -6649,7 +6649,7 @@
   "frozen_at": "2026-12-20 19:58 UTC",
   "game_id": 401910151,
   "home": "MEM",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -9564,7 +9564,7 @@
   "frozen_at": "2026-12-20 19:58 UTC",
   "game_id": 401910152,
   "home": "CLE",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -13179,7 +13179,7 @@
   "frozen_at": "2026-12-20 19:58 UTC",
   "game_id": 401910153,
   "home": "MIA",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -16681,7 +16681,7 @@
   "frozen_at": "2026-12-20 19:58 UTC",
   "game_id": 401910154,
   "home": "ATL",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -19316,7 +19316,7 @@
   "frozen_at": "2026-12-20 19:58 UTC",
   "game_id": 401910155,
   "home": "NOP",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -22587,7 +22587,7 @@
  "401910156": {
   "away": "DET",
   "date": "2026-12-20",
-  "frozen_at": "2026-12-20 19:58 UTC",
+  "frozen_at": "2026-12-21 00:21 UTC",
   "game_id": 401910156,
   "home": "BOS",
   "locked": false,
@@ -22596,55 +22596,190 @@
     "market": {
      "ast": {
       "line": 5.5,
-      "market_p_over": 0.375,
-      "teleios_p_over": 0.4261,
-      "teleios_p_over_raw": 0.3233
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.6006,
+      "teleios_p_over_raw": 0.5353
+     },
+     "fg3m": {
+      "line": 2.5,
+      "market_p_over": 0.545,
+      "teleios_p_over": 0.5567,
+      "teleios_p_over_raw": 0.4293
+     },
+     "pra": {
+      "line": 39.5,
+      "market_p_over": 0.565,
+      "teleios_p_over": 0.5363,
+      "teleios_p_over_raw": 0.5206
+     },
+     "pts": {
+      "line": 24.5,
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.5522,
+      "teleios_p_over_raw": 0.5558
+     },
+     "reb": {
+      "line": 7.5,
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5277,
+      "teleios_p_over_raw": 0.4806
+     }
+    },
+    "minutes": 30.3,
+    "opp": "DET",
+    "pid": 4065648,
+    "player": "Jayson Tatum",
+    "proj": {
+     "ast": 6.06,
+     "blk": 0.46,
+     "fg3m": 2.67,
+     "pra": 40.07,
+     "pts": 25.74,
+     "reb": 7.66,
+     "stl": 1.0,
+     "tov": 2.9
+    },
+    "proj_raw": {
+     "ast": 5.61,
+     "fg3m": 2.44,
+     "pra": 35.19,
+     "pts": 22.43,
+     "reb": 7.15
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      4.0,
+      8.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      1.0,
+      4.0
+     ],
+     "pra": [
+      32.6,
+      47.5
+     ],
+     "pts": [
+      19.8,
+      31.7
+     ],
+     "reb": [
+      5.0,
+      10.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      1.0,
+      4.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      3.0,
+      10.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      6.0
+     ],
+     "pra": [
+      25.9,
+      54.2
+     ],
+     "pts": [
+      14.4,
+      37.1
+     ],
+     "reb": [
+      4.0,
+      12.0
+     ],
+     "stl": [
+      0.0,
+      3.0
+     ],
+     "tov": [
+      0.0,
+      6.0
+     ]
+    },
+    "season_avg": {
+     "ast": 7.0,
+     "blk": 0.58,
+     "fg3m": 3.0,
+     "pra": 41.46,
+     "pts": 26.92,
+     "reb": 7.54,
+     "stl": 1.0,
+     "tov": 3.38
+    },
+    "team": "BOS"
+   },
+   {
+    "market": {
+     "ast": {
+      "line": 5.5,
+      "market_p_over": 0.365,
+      "teleios_p_over": 0.4063,
+      "teleios_p_over_raw": 0.3015
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.435,
-      "teleios_p_over": 0.4789,
-      "teleios_p_over_raw": 0.3376
+      "teleios_p_over": 0.4673,
+      "teleios_p_over_raw": 0.3247
      },
      "pra": {
       "line": 24.5,
-      "market_p_over": 0.465,
-      "teleios_p_over": 0.4874,
-      "teleios_p_over_raw": 0.4596
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4486,
+      "teleios_p_over_raw": 0.4119
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.5363,
-      "teleios_p_over_raw": 0.5359
+      "market_p_over": 0.52,
+      "teleios_p_over": 0.5128,
+      "teleios_p_over_raw": 0.5066
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.445,
-      "teleios_p_over": 0.4593,
-      "teleios_p_over_raw": 0.3966
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4418,
+      "teleios_p_over_raw": 0.3757
      }
     },
-    "minutes": 32.6,
+    "minutes": 29.6,
     "opp": "BOS",
     "pid": 5107199,
     "player": "Daniss Jenkins",
     "proj": {
-     "ast": 4.6,
-     "blk": 0.19,
-     "fg3m": 2.16,
-     "pra": 23.64,
-     "pts": 15.11,
-     "reb": 3.24,
-     "stl": 1.02,
-     "tov": 2.19
+     "ast": 4.45,
+     "blk": 0.17,
+     "fg3m": 2.09,
+     "pra": 22.65,
+     "pts": 14.61,
+     "reb": 3.13,
+     "stl": 0.92,
+     "tov": 1.97
     },
     "proj_raw": {
-     "ast": 4.57,
-     "fg3m": 2.29,
-     "pra": 23.21,
-     "pts": 15.21,
-     "reb": 3.42
+     "ast": 4.12,
+     "fg3m": 2.06,
+     "pra": 20.9,
+     "pts": 13.7,
+     "reb": 3.08
     },
     "questionable": false,
     "range50": {
@@ -22657,16 +22792,16 @@
       0.0
      ],
      "fg3m": [
-      1.0,
+      0.0,
       3.0
      ],
      "pra": [
-      17.9,
-      29.4
+      17.0,
+      28.3
      ],
      "pts": [
-      10.5,
-      19.7
+      10.1,
+      19.1
      ],
      "reb": [
       2.0,
@@ -22674,7 +22809,7 @@
      ],
      "stl": [
       0.0,
-      2.0
+      1.0
      ],
      "tov": [
       1.0,
@@ -22695,12 +22830,12 @@
       5.0
      ],
      "pra": [
-      12.8,
-      34.5
+      12.0,
+      33.3
      ],
      "pts": [
-      6.4,
-      23.8
+      6.1,
+      23.1
      ],
      "reb": [
       1.0,
@@ -22712,7 +22847,7 @@
      ],
      "tov": [
       0.0,
-      5.0
+      4.0
      ]
     },
     "season_avg": {
@@ -22732,54 +22867,54 @@
      "ast": {
       "line": 3.5,
       "market_p_over": 0.355,
-      "teleios_p_over": 0.4114,
-      "teleios_p_over_raw": 0.3071
+      "teleios_p_over": 0.3994,
+      "teleios_p_over_raw": 0.294
      },
      "fg3m": {
       "line": 2.5,
-      "market_p_over": 0.595,
-      "teleios_p_over": 0.6248,
-      "teleios_p_over_raw": 0.5168
+      "market_p_over": 0.585,
+      "teleios_p_over": 0.6063,
+      "teleios_p_over_raw": 0.4923
      },
      "pra": {
       "line": 19.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.553,
-      "teleios_p_over_raw": 0.5415
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5423,
+      "teleios_p_over_raw": 0.5281
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.495,
-      "teleios_p_over": 0.5142,
-      "teleios_p_over_raw": 0.5084
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.4928,
+      "teleios_p_over_raw": 0.4818
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.375,
-      "teleios_p_over": 0.394,
-      "teleios_p_over_raw": 0.3202
+      "teleios_p_over": 0.3839,
+      "teleios_p_over_raw": 0.3088
      }
     },
-    "minutes": 30.0,
+    "minutes": 27.3,
     "opp": "BOS",
     "pid": 4395702,
     "player": "Isaiah Joe",
     "proj": {
-     "ast": 2.77,
-     "blk": 0.24,
-     "fg3m": 3.19,
-     "pra": 20.32,
-     "pts": 14.64,
-     "reb": 2.84,
-     "stl": 1.09,
-     "tov": 1.23
+     "ast": 2.7,
+     "blk": 0.21,
+     "fg3m": 3.04,
+     "pra": 20.05,
+     "pts": 14.2,
+     "reb": 2.78,
+     "stl": 0.98,
+     "tov": 1.11
     },
     "proj_raw": {
-     "ast": 3.14,
-     "fg3m": 3.47,
-     "pra": 21.68,
-     "pts": 15.55,
-     "reb": 2.99
+     "ast": 2.83,
+     "fg3m": 3.12,
+     "pra": 19.53,
+     "pts": 14.01,
+     "reb": 2.69
     },
     "questionable": false,
     "range50": {
@@ -22793,15 +22928,15 @@
      ],
      "fg3m": [
       1.0,
-      5.0
+      4.0
      ],
      "pra": [
-      15.0,
-      25.6
+      14.8,
+      25.3
      ],
      "pts": [
-      10.2,
-      19.1
+      9.8,
+      18.6
      ],
      "reb": [
       1.0,
@@ -22809,7 +22944,7 @@
      ],
      "stl": [
       0.0,
-      2.0
+      1.0
      ],
      "tov": [
       0.0,
@@ -22818,7 +22953,7 @@
     },
     "range80": {
      "ast": [
-      1.0,
+      0.0,
       5.0
      ],
      "blk": [
@@ -22830,12 +22965,12 @@
       7.0
      ],
      "pra": [
-      10.2,
-      30.4
+      10.0,
+      30.1
      ],
      "pts": [
-      6.1,
-      23.2
+      5.8,
+      22.6
      ],
      "reb": [
       1.0,
@@ -22867,47 +23002,47 @@
      "ast": {
       "line": 5.5,
       "market_p_over": 0.475,
-      "teleios_p_over": 0.5107,
-      "teleios_p_over_raw": 0.4222
+      "teleios_p_over": 0.4985,
+      "teleios_p_over_raw": 0.4074
      },
      "pra": {
       "line": 24.5,
       "market_p_over": 0.495,
-      "teleios_p_over": 0.5158,
-      "teleios_p_over_raw": 0.4949
+      "teleios_p_over": 0.4973,
+      "teleios_p_over_raw": 0.472
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.605,
-      "teleios_p_over": 0.5873,
-      "teleios_p_over_raw": 0.5994
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.5703,
+      "teleios_p_over_raw": 0.5783
      },
      "reb": {
       "line": 7.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.5496,
-      "teleios_p_over_raw": 0.5081
+      "market_p_over": 0.545,
+      "teleios_p_over": 0.5402,
+      "teleios_p_over_raw": 0.4963
      }
     },
-    "minutes": 29.8,
+    "minutes": 27.1,
     "opp": "BOS",
     "pid": 4684742,
     "player": "Ausar Thompson",
     "proj": {
-     "ast": 5.27,
-     "blk": 1.13,
-     "fg3m": 0.05,
-     "pra": 24.39,
-     "pts": 10.95,
-     "reb": 7.89,
-     "stl": 1.42,
-     "tov": 2.14
+     "ast": 5.17,
+     "blk": 1.01,
+     "fg3m": 0.04,
+     "pra": 23.9,
+     "pts": 10.62,
+     "reb": 7.79,
+     "stl": 1.28,
+     "tov": 1.92
     },
     "proj_raw": {
-     "ast": 5.05,
-     "pra": 24.38,
-     "pts": 11.04,
-     "reb": 8.29
+     "ast": 4.54,
+     "pra": 21.95,
+     "pts": 9.94,
+     "reb": 7.47
     },
     "questionable": false,
     "range50": {
@@ -22924,12 +23059,12 @@
       0.0
      ],
      "pra": [
-      18.6,
-      30.2
+      18.1,
+      29.7
      ],
      "pts": [
-      7.1,
-      14.8
+      6.8,
+      14.4
      ],
      "reb": [
       5.0,
@@ -22958,12 +23093,12 @@
       0.0
      ],
      "pra": [
-      13.3,
-      35.4
+      13.0,
+      34.8
      ],
      "pts": [
-      3.6,
-      18.3
+      3.4,
+      17.9
      ],
      "reb": [
       4.0,
@@ -22971,11 +23106,11 @@
      ],
      "stl": [
       0.0,
-      4.0
+      3.0
      ],
      "tov": [
       0.0,
-      5.0
+      4.0
      ]
     },
     "season_avg": {
@@ -22993,191 +23128,56 @@
    {
     "market": {
      "ast": {
-      "line": 5.5,
-      "market_p_over": 0.595,
-      "teleios_p_over": 0.5963,
-      "teleios_p_over_raw": 0.5298
-     },
-     "fg3m": {
-      "line": 2.5,
-      "market_p_over": 0.545,
-      "teleios_p_over": 0.5539,
-      "teleios_p_over_raw": 0.4258
-     },
-     "pra": {
-      "line": 39.5,
-      "market_p_over": 0.555,
-      "teleios_p_over": 0.523,
-      "teleios_p_over_raw": 0.504
-     },
-     "pts": {
-      "line": 24.5,
-      "market_p_over": 0.595,
-      "teleios_p_over": 0.547,
-      "teleios_p_over_raw": 0.5493
-     },
-     "reb": {
-      "line": 7.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.5229,
-      "teleios_p_over_raw": 0.4746
-     }
-    },
-    "minutes": 29.0,
-    "opp": "DET",
-    "pid": 4065648,
-    "player": "Jayson Tatum",
-    "proj": {
-     "ast": 6.02,
-     "blk": 0.45,
-     "fg3m": 2.65,
-     "pra": 39.61,
-     "pts": 25.59,
-     "reb": 7.61,
-     "stl": 0.97,
-     "tov": 2.8
-    },
-    "proj_raw": {
-     "ast": 5.42,
-     "fg3m": 2.36,
-     "pra": 34.0,
-     "pts": 21.68,
-     "reb": 6.91
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      4.0,
-      8.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      1.0,
-      4.0
-     ],
-     "pra": [
-      32.2,
-      47.0
-     ],
-     "pts": [
-      19.7,
-      31.5
-     ],
-     "reb": [
-      5.0,
-      10.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      1.0,
-      4.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      3.0,
-      10.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      6.0
-     ],
-     "pra": [
-      25.5,
-      53.7
-     ],
-     "pts": [
-      14.3,
-      36.9
-     ],
-     "reb": [
-      4.0,
-      12.0
-     ],
-     "stl": [
-      0.0,
-      3.0
-     ],
-     "tov": [
-      0.0,
-      6.0
-     ]
-    },
-    "season_avg": {
-     "ast": 7.0,
-     "blk": 0.58,
-     "fg3m": 3.0,
-     "pra": 41.46,
-     "pts": 26.92,
-     "reb": 7.54,
-     "stl": 1.0,
-     "tov": 3.38
-    },
-    "team": "BOS"
-   },
-   {
-    "market": {
-     "ast": {
       "line": 1.5,
-      "market_p_over": 0.64,
-      "teleios_p_over": 0.6191,
-      "teleios_p_over_raw": 0.5595
+      "market_p_over": 0.635,
+      "teleios_p_over": 0.6079,
+      "teleios_p_over_raw": 0.5448
      },
      "fg3m": {
       "line": 2.5,
-      "market_p_over": 0.54,
-      "teleios_p_over": 0.5802,
-      "teleios_p_over_raw": 0.4587
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5652,
+      "teleios_p_over_raw": 0.4398
      },
      "pra": {
       "line": 19.5,
-      "market_p_over": 0.41,
-      "teleios_p_over": 0.4474,
-      "teleios_p_over_raw": 0.4103
+      "market_p_over": 0.39,
+      "teleios_p_over": 0.4161,
+      "teleios_p_over_raw": 0.3725
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.375,
-      "teleios_p_over": 0.4146,
-      "teleios_p_over_raw": 0.3852
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.4221,
+      "teleios_p_over_raw": 0.3944
      },
      "reb": {
       "line": 1.5,
       "market_p_over": 0.665,
-      "teleios_p_over": 0.6057,
-      "teleios_p_over_raw": 0.5792
+      "teleios_p_over": 0.5982,
+      "teleios_p_over_raw": 0.5696
      }
     },
-    "minutes": 28.8,
+    "minutes": 26.2,
     "opp": "BOS",
     "pid": 3157465,
     "player": "Duncan Robinson",
     "proj": {
-     "ast": 2.05,
-     "blk": 0.19,
-     "fg3m": 2.84,
-     "pra": 17.83,
-     "pts": 12.69,
-     "reb": 2.11,
-     "stl": 0.84,
-     "tov": 1.05
+     "ast": 1.99,
+     "blk": 0.17,
+     "fg3m": 2.73,
+     "pra": 17.15,
+     "pts": 12.83,
+     "reb": 2.07,
+     "stl": 0.76,
+     "tov": 0.94
     },
     "proj_raw": {
-     "ast": 2.15,
-     "fg3m": 3.08,
-     "pra": 18.15,
-     "pts": 13.88,
-     "reb": 2.13
+     "ast": 1.93,
+     "fg3m": 2.78,
+     "pra": 16.35,
+     "pts": 12.5,
+     "reb": 1.92
     },
     "questionable": false,
     "range50": {
@@ -23194,12 +23194,12 @@
       4.0
      ],
      "pra": [
-      12.9,
-      22.8
+      12.3,
+      22.0
      ],
      "pts": [
-      8.5,
-      16.9
+      8.6,
+      17.0
      ],
      "reb": [
       1.0,
@@ -23211,7 +23211,7 @@
      ],
      "tov": [
       0.0,
-      2.0
+      1.0
      ]
     },
     "range80": {
@@ -23228,12 +23228,12 @@
       6.0
      ],
      "pra": [
-      8.4,
-      27.3
+      7.9,
+      26.4
      ],
      "pts": [
-      4.7,
-      20.6
+      4.8,
+      20.8
      ],
      "reb": [
       0.0,
@@ -23261,275 +23261,58 @@
     "team": "DET"
    },
    {
-    "minutes": 26.5,
-    "opp": "BOS",
-    "pid": 4066372,
-    "player": "Kevin Huerter",
-    "proj": {
-     "ast": 3.09,
-     "blk": 0.56,
-     "fg3m": 1.47,
-     "pra": 16.25,
-     "pts": 9.93,
-     "reb": 3.23,
-     "stl": 0.86,
-     "tov": 1.57
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      2.0,
-      4.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      2.0
-     ],
-     "pra": [
-      11.5,
-      21.0
-     ],
-     "pts": [
-      6.2,
-      13.6
-     ],
-     "reb": [
-      2.0,
-      4.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      1.0,
-      6.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      4.0
-     ],
-     "pra": [
-      7.2,
-      25.3
-     ],
-     "pts": [
-      2.9,
-      17.0
-     ],
-     "reb": [
-      1.0,
-      6.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      4.0
-     ]
-    },
-    "season_avg": {
-     "ast": 3.08,
-     "blk": 0.73,
-     "fg3m": 1.35,
-     "pra": 16.19,
-     "pts": 10.04,
-     "reb": 3.08,
-     "stl": 0.81,
-     "tov": 1.69
-    },
-    "team": "DET"
-   },
-   {
-    "market": {
-     "fg3m": {
-      "line": 1.5,
-      "market_p_over": 0.465,
-      "teleios_p_over": 0.4855,
-      "teleios_p_over_raw": 0.3449
-     },
-     "pts": {
-      "line": 14.5,
-      "market_p_over": 0.365,
-      "teleios_p_over": 0.3932,
-      "teleios_p_over_raw": 0.3593
-     },
-     "reb": {
-      "line": 5.5,
-      "market_p_over": 0.495,
-      "teleios_p_over": 0.5065,
-      "teleios_p_over_raw": 0.4542
-     }
-    },
-    "minutes": 26.1,
-    "opp": "BOS",
-    "pid": 3908845,
-    "player": "John Collins",
-    "proj": {
-     "ast": 1.04,
-     "blk": 0.72,
-     "fg3m": 1.4,
-     "pra": 19.27,
-     "pts": 12.3,
-     "reb": 5.49,
-     "stl": 0.77,
-     "tov": 1.6
-    },
-    "proj_raw": {
-     "fg3m": 1.55,
-     "pts": 12.66,
-     "reb": 5.57
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      2.0
-     ],
-     "pra": [
-      14.1,
-      24.4
-     ],
-     "pts": [
-      8.2,
-      16.4
-     ],
-     "reb": [
-      3.0,
-      7.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      3.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      4.0
-     ],
-     "pra": [
-      9.5,
-      29.1
-     ],
-     "pts": [
-      4.5,
-      20.1
-     ],
-     "reb": [
-      2.0,
-      9.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      4.0
-     ]
-    },
-    "season_avg": {
-     "ast": 0.93,
-     "blk": 0.85,
-     "fg3m": 1.63,
-     "pra": 18.81,
-     "pts": 12.37,
-     "reb": 5.52,
-     "stl": 0.7,
-     "tov": 1.52
-    },
-    "team": "DET"
-   },
-   {
     "market": {
      "ast": {
       "line": 5.5,
-      "market_p_over": 0.35,
-      "teleios_p_over": 0.3876,
-      "teleios_p_over_raw": 0.2814
+      "market_p_over": 0.36,
+      "teleios_p_over": 0.3983,
+      "teleios_p_over_raw": 0.2929
      },
      "fg3m": {
-      "line": 2.5,
-      "market_p_over": 0.385,
-      "teleios_p_over": 0.4112,
-      "teleios_p_over_raw": 0.2656
+      "line": 1.5,
+      "market_p_over": 0.625,
+      "teleios_p_over": 0.597,
+      "teleios_p_over_raw": 0.4803
      },
      "pra": {
       "line": 24.5,
-      "market_p_over": 0.385,
-      "teleios_p_over": 0.3889,
-      "teleios_p_over_raw": 0.3401
+      "market_p_over": 0.39,
+      "teleios_p_over": 0.3976,
+      "teleios_p_over_raw": 0.3505
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.445,
-      "teleios_p_over": 0.4382,
-      "teleios_p_over_raw": 0.414
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4355,
+      "teleios_p_over_raw": 0.4108
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.475,
-      "teleios_p_over": 0.464,
-      "teleios_p_over_raw": 0.4023
+      "market_p_over": 0.495,
+      "teleios_p_over": 0.4795,
+      "teleios_p_over_raw": 0.4212
      }
     },
-    "minutes": 25.0,
+    "minutes": 26.1,
     "opp": "DET",
     "pid": 3078576,
     "player": "Derrick White",
     "proj": {
-     "ast": 4.31,
-     "blk": 0.61,
-     "fg3m": 1.77,
-     "pra": 21.19,
-     "pts": 13.13,
-     "reb": 3.27,
-     "stl": 0.91,
-     "tov": 1.35
+     "ast": 4.39,
+     "blk": 0.63,
+     "fg3m": 1.99,
+     "pra": 21.4,
+     "pts": 13.08,
+     "reb": 3.37,
+     "stl": 0.94,
+     "tov": 1.4
     },
     "proj_raw": {
-     "ast": 3.83,
-     "fg3m": 1.71,
-     "pra": 18.04,
-     "pts": 11.33,
-     "reb": 2.88
+     "ast": 3.96,
+     "fg3m": 1.77,
+     "pra": 18.67,
+     "pts": 11.73,
+     "reb": 2.98
     },
     "questionable": false,
     "range50": {
@@ -23546,16 +23329,16 @@
       3.0
      ],
      "pra": [
-      15.8,
-      26.6
+      16.0,
+      26.8
      ],
      "pts": [
-      8.9,
-      17.4
+      8.8,
+      17.3
      ],
      "reb": [
       2.0,
-      4.0
+      5.0
      ],
      "stl": [
       0.0,
@@ -23577,15 +23360,15 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      5.0
      ],
      "pra": [
-      10.9,
-      31.5
+      11.1,
+      31.7
      ],
      "pts": [
       5.0,
-      21.2
+      21.1
      ],
      "reb": [
       1.0,
@@ -23616,55 +23399,55 @@
     "market": {
      "ast": {
       "line": 3.5,
-      "market_p_over": 0.555,
-      "teleios_p_over": 0.5634,
-      "teleios_p_over_raw": 0.4877
+      "market_p_over": 0.545,
+      "teleios_p_over": 0.5606,
+      "teleios_p_over_raw": 0.4842
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.615,
-      "teleios_p_over": 0.5937,
-      "teleios_p_over_raw": 0.476
+      "market_p_over": 0.605,
+      "teleios_p_over": 0.5903,
+      "teleios_p_over_raw": 0.4717
      },
      "pra": {
       "line": 19.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.526,
-      "teleios_p_over_raw": 0.5077
+      "market_p_over": 0.545,
+      "teleios_p_over": 0.537,
+      "teleios_p_over_raw": 0.5215
      },
      "pts": {
       "line": 14.5,
       "market_p_over": 0.425,
-      "teleios_p_over": 0.4264,
-      "teleios_p_over_raw": 0.3996
+      "teleios_p_over": 0.4307,
+      "teleios_p_over_raw": 0.4049
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.32,
-      "teleios_p_over": 0.3304,
-      "teleios_p_over_raw": 0.2503
+      "market_p_over": 0.305,
+      "teleios_p_over": 0.3198,
+      "teleios_p_over_raw": 0.2392
      }
     },
-    "minutes": 23.9,
+    "minutes": 24.9,
     "opp": "DET",
     "pid": 4066354,
     "player": "Payton Pritchard",
     "proj": {
-     "ast": 3.74,
-     "blk": 0.13,
-     "fg3m": 1.97,
-     "pra": 19.65,
-     "pts": 12.91,
-     "reb": 2.47,
-     "stl": 0.68,
-     "tov": 1.2
+     "ast": 3.72,
+     "blk": 0.14,
+     "fg3m": 1.95,
+     "pra": 19.92,
+     "pts": 12.99,
+     "reb": 2.41,
+     "stl": 0.7,
+     "tov": 1.24
     },
     "proj_raw": {
-     "ast": 3.47,
-     "fg3m": 1.8,
-     "pra": 17.52,
-     "pts": 11.58,
-     "reb": 2.47
+     "ast": 3.59,
+     "fg3m": 1.86,
+     "pra": 18.13,
+     "pts": 11.98,
+     "reb": 2.56
     },
     "questionable": false,
     "range50": {
@@ -23681,16 +23464,16 @@
       3.0
      ],
      "pra": [
-      14.4,
-      24.9
+      14.7,
+      25.2
      ],
      "pts": [
-      8.7,
-      17.1
+      8.8,
+      17.2
      ],
      "reb": [
       1.0,
-      4.0
+      3.0
      ],
      "stl": [
       0.0,
@@ -23715,12 +23498,12 @@
       5.0
      ],
      "pra": [
-      9.7,
-      29.6
+      9.9,
+      29.9
      ],
      "pts": [
-      4.9,
-      20.9
+      5.0,
+      21.0
      ],
      "reb": [
       0.0,
@@ -23751,61 +23534,61 @@
     "market": {
      "ast": {
       "line": 3.5,
-      "market_p_over": 0.465,
-      "teleios_p_over": 0.4841,
-      "teleios_p_over_raw": 0.3902
+      "market_p_over": 0.475,
+      "teleios_p_over": 0.4935,
+      "teleios_p_over_raw": 0.4015
      },
      "fg3m": {
       "line": 2.5,
       "market_p_over": 0.465,
-      "teleios_p_over": 0.4887,
-      "teleios_p_over_raw": 0.3486
+      "teleios_p_over": 0.4935,
+      "teleios_p_over_raw": 0.3541
      },
      "pra": {
       "line": 24.5,
-      "market_p_over": 0.555,
-      "teleios_p_over": 0.5246,
-      "teleios_p_over_raw": 0.506
+      "market_p_over": 0.565,
+      "teleios_p_over": 0.5359,
+      "teleios_p_over_raw": 0.5201
      },
      "pts": {
       "line": 19.5,
-      "market_p_over": 0.37,
-      "teleios_p_over": 0.3635,
-      "teleios_p_over_raw": 0.3238
+      "market_p_over": 0.375,
+      "teleios_p_over": 0.372,
+      "teleios_p_over_raw": 0.334
      },
      "reb": {
       "line": 5.5,
-      "market_p_over": 0.375,
-      "teleios_p_over": 0.3798,
-      "teleios_p_over_raw": 0.3042
+      "market_p_over": 0.385,
+      "teleios_p_over": 0.3902,
+      "teleios_p_over_raw": 0.3159
      }
     },
-    "minutes": 23.5,
+    "minutes": 24.5,
     "opp": "DET",
     "pid": 4251,
     "player": "Paul George",
     "proj": {
-     "ast": 3.21,
-     "blk": 0.23,
-     "fg3m": 2.22,
-     "pra": 24.63,
-     "pts": 16.29,
-     "reb": 4.47,
-     "stl": 1.19,
-     "tov": 1.87
+     "ast": 3.27,
+     "blk": 0.24,
+     "fg3m": 2.25,
+     "pra": 24.94,
+     "pts": 16.47,
+     "reb": 4.55,
+     "stl": 1.23,
+     "tov": 1.93
     },
     "proj_raw": {
-     "ast": 2.81,
-     "fg3m": 2.07,
-     "pra": 20.36,
-     "pts": 13.67,
-     "reb": 3.89
+     "ast": 2.91,
+     "fg3m": 2.14,
+     "pra": 21.07,
+     "pts": 14.14,
+     "reb": 4.02
     },
     "questionable": false,
     "range50": {
      "ast": [
       2.0,
-      4.0
+      5.0
      ],
      "blk": [
       0.0,
@@ -23816,12 +23599,12 @@
       3.0
      ],
      "pra": [
-      18.8,
-      30.5
+      19.1,
+      30.8
      ],
      "pts": [
-      11.6,
-      21.0
+      11.7,
+      21.2
      ],
      "reb": [
       3.0,
@@ -23832,7 +23615,7 @@
       2.0
      ],
      "tov": [
-      0.0,
+      1.0,
       3.0
      ]
     },
@@ -23850,12 +23633,12 @@
       5.0
      ],
      "pra": [
-      13.5,
-      35.7
+      13.8,
+      36.1
      ],
      "pts": [
-      7.3,
-      25.3
+      7.4,
+      25.5
      ],
      "reb": [
       2.0,
@@ -23883,24 +23666,266 @@
     "team": "BOS"
    },
    {
-    "minutes": 19.4,
-    "opp": "DET",
-    "pid": 4593841,
-    "player": "Baylor Scheierman",
+    "minutes": 24.1,
+    "opp": "BOS",
+    "pid": 4066372,
+    "player": "Kevin Huerter",
     "proj": {
-     "ast": 1.6,
-     "blk": 0.09,
-     "fg3m": 1.37,
-     "pra": 13.35,
-     "pts": 7.28,
-     "reb": 4.47,
-     "stl": 0.76,
-     "tov": 0.95
+     "ast": 2.78,
+     "blk": 0.51,
+     "fg3m": 1.32,
+     "pra": 14.63,
+     "pts": 8.94,
+     "reb": 2.91,
+     "stl": 0.78,
+     "tov": 1.41
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      1.0,
+      4.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      2.0
+     ],
+     "pra": [
+      10.1,
+      19.1
+     ],
+     "pts": [
+      5.4,
+      12.5
+     ],
+     "reb": [
+      1.0,
+      4.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      1.0,
+      5.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      4.0
+     ],
+     "pra": [
+      6.1,
+      23.2
+     ],
+     "pts": [
+      2.3,
+      15.6
+     ],
+     "reb": [
+      1.0,
+      6.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      4.0
+     ]
+    },
+    "season_avg": {
+     "ast": 3.08,
+     "blk": 0.73,
+     "fg3m": 1.35,
+     "pra": 16.19,
+     "pts": 10.04,
+     "reb": 3.08,
+     "stl": 0.81,
+     "tov": 1.69
+    },
+    "team": "DET"
+   },
+   {
+    "market": {
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.455,
+      "teleios_p_over": 0.4678,
+      "teleios_p_over_raw": 0.3253
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.345,
+      "teleios_p_over": 0.3634,
+      "teleios_p_over_raw": 0.3238
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.4863,
+      "teleios_p_over_raw": 0.4295
+     }
+    },
+    "minutes": 23.7,
+    "opp": "BOS",
+    "pid": 3908845,
+    "player": "John Collins",
+    "proj": {
+     "ast": 0.93,
+     "blk": 0.65,
+     "fg3m": 1.32,
+     "pra": 17.35,
+     "pts": 11.77,
+     "reb": 5.32,
+     "stl": 0.7,
+     "tov": 1.44
+    },
+    "proj_raw": {
+     "fg3m": 1.4,
+     "pts": 11.4,
+     "reb": 5.02
     },
     "questionable": false,
     "range50": {
      "ast": [
       0.0,
+      1.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      2.0
+     ],
+     "pra": [
+      12.4,
+      22.3
+     ],
+     "pts": [
+      7.7,
+      15.8
+     ],
+     "reb": [
+      3.0,
+      7.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      4.0
+     ],
+     "pra": [
+      8.0,
+      26.7
+     ],
+     "pts": [
+      4.1,
+      19.4
+     ],
+     "reb": [
+      2.0,
+      9.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      4.0
+     ]
+    },
+    "season_avg": {
+     "ast": 0.93,
+     "blk": 0.85,
+     "fg3m": 1.63,
+     "pra": 18.81,
+     "pts": 12.37,
+     "reb": 5.52,
+     "stl": 0.7,
+     "tov": 1.52
+    },
+    "team": "DET"
+   },
+   {
+    "market": {
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.4424,
+      "teleios_p_over_raw": 0.2978
+     },
+     "pts": {
+      "line": 4.5,
+      "market_p_over": 0.67,
+      "teleios_p_over": 0.6432,
+      "teleios_p_over_raw": 0.6677
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.565,
+      "teleios_p_over": 0.5719,
+      "teleios_p_over_raw": 0.5363
+     }
+    },
+    "minutes": 20.2,
+    "opp": "DET",
+    "pid": 4593841,
+    "player": "Baylor Scheierman",
+    "proj": {
+     "ast": 1.66,
+     "blk": 0.09,
+     "fg3m": 1.21,
+     "pra": 13.82,
+     "pts": 6.41,
+     "reb": 4.01,
+     "stl": 0.79,
+     "tov": 0.98
+    },
+    "proj_raw": {
+     "fg3m": 1.42,
+     "pts": 7.53,
+     "reb": 4.63
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      1.0,
       2.0
      ],
      "blk": [
@@ -23912,16 +23937,16 @@
       2.0
      ],
      "pra": [
-      9.1,
-      17.7
+      9.4,
+      18.2
      ],
      "pts": [
-      4.1,
-      10.4
+      3.4,
+      9.4
      ],
      "reb": [
-      3.0,
-      6.0
+      2.0,
+      5.0
      ],
      "stl": [
       0.0,
@@ -23929,7 +23954,7 @@
      ],
      "tov": [
       0.0,
-      1.0
+      2.0
      ]
     },
     "range80": {
@@ -23943,19 +23968,19 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      3.0
      ],
      "pra": [
-      5.2,
-      21.5
+      5.5,
+      22.1
      ],
      "pts": [
-      1.3,
-      13.3
+      0.8,
+      12.1
      ],
      "reb": [
-      2.0,
-      8.0
+      1.0,
+      7.0
      ],
      "stl": [
       0.0,
@@ -23979,19 +24004,115 @@
     "team": "BOS"
    },
    {
-    "minutes": 18.7,
+    "minutes": 19.8,
+    "opp": "BOS",
+    "pid": 4278562,
+    "player": "Paul Reed",
+    "proj": {
+     "ast": 1.62,
+     "blk": 0.7,
+     "fg3m": 0.31,
+     "pra": 16.17,
+     "pts": 9.08,
+     "reb": 5.47,
+     "stl": 0.83,
+     "tov": 1.24
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      11.4,
+      20.9
+     ],
+     "pts": [
+      5.5,
+      12.6
+     ],
+     "reb": [
+      3.0,
+      7.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      4.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      1.0
+     ],
+     "pra": [
+      7.2,
+      25.2
+     ],
+     "pts": [
+      2.4,
+      15.8
+     ],
+     "reb": [
+      2.0,
+      9.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      3.0
+     ]
+    },
+    "season_avg": {
+     "ast": 2.1,
+     "blk": 0.86,
+     "fg3m": 0.38,
+     "pra": 20.24,
+     "pts": 11.29,
+     "reb": 6.86,
+     "stl": 1.33,
+     "tov": 1.48
+    },
+    "team": "DET"
+   },
+   {
+    "minutes": 19.6,
     "opp": "DET",
     "pid": 4065804,
     "player": "Sam Hauser",
     "proj": {
-     "ast": 1.07,
-     "blk": 0.18,
-     "fg3m": 1.82,
-     "pra": 11.1,
-     "pts": 7.29,
-     "reb": 2.74,
-     "stl": 0.55,
-     "tov": 0.3
+     "ast": 1.11,
+     "blk": 0.19,
+     "fg3m": 1.88,
+     "pra": 11.49,
+     "pts": 7.55,
+     "reb": 2.83,
+     "stl": 0.57,
+     "tov": 0.31
     },
     "questionable": false,
     "range50": {
@@ -24008,12 +24129,12 @@
       3.0
      ],
      "pra": [
-      7.2,
-      15.0
+      7.5,
+      15.5
      ],
      "pts": [
-      4.1,
-      10.5
+      4.3,
+      10.8
      ],
      "reb": [
       1.0,
@@ -24042,12 +24163,12 @@
       5.0
      ],
      "pra": [
-      3.6,
-      18.5
+      3.9,
+      19.1
      ],
      "pts": [
-      1.3,
-      13.3
+      1.4,
+      13.7
      ],
      "reb": [
       1.0,
@@ -24075,211 +24196,37 @@
     "team": "BOS"
    },
    {
-    "minutes": 18.0,
-    "opp": "DET",
-    "pid": 4397424,
-    "player": "Neemias Queta",
-    "proj": {
-     "ast": 1.62,
-     "blk": 0.83,
-     "fg3m": 0.17,
-     "pra": 15.57,
-     "pts": 8.04,
-     "reb": 5.92,
-     "stl": 0.53,
-     "tov": 1.15
+    "market": {
+     "pts": {
+      "line": 4.5,
+      "market_p_over": 0.66,
+      "teleios_p_over": 0.6062,
+      "teleios_p_over_raw": 0.6226
+     },
+     "reb": {
+      "line": 9.5,
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.3893,
+      "teleios_p_over_raw": 0.3149
+     }
     },
-    "questionable": true,
-    "range50": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      10.9,
-      20.2
-     ],
-     "pts": [
-      4.7,
-      11.4
-     ],
-     "reb": [
-      4.0,
-      8.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      4.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      1.0
-     ],
-     "pra": [
-      6.7,
-      24.4
-     ],
-     "pts": [
-      1.7,
-      14.4
-     ],
-     "reb": [
-      2.0,
-      10.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      3.0
-     ]
-    },
-    "season_avg": {
-     "ast": 2.22,
-     "blk": 1.04,
-     "fg3m": 0.33,
-     "pra": 20.04,
-     "pts": 10.59,
-     "reb": 7.22,
-     "stl": 0.41,
-     "tov": 1.78
-    },
-    "team": "BOS"
-   },
-   {
-    "minutes": 17.0,
-    "opp": "BOS",
-    "pid": 4683771,
-    "player": "Ronald Holland II",
-    "proj": {
-     "ast": 1.55,
-     "blk": 0.34,
-     "fg3m": 0.62,
-     "pra": 11.81,
-     "pts": 6.73,
-     "reb": 3.53,
-     "stl": 0.69,
-     "tov": 0.89
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      0.0
-     ],
-     "fg3m": [
-      0.0,
-      1.0
-     ],
-     "pra": [
-      7.8,
-      15.9
-     ],
-     "pts": [
-      3.7,
-      9.8
-     ],
-     "reb": [
-      2.0,
-      5.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      1.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      4.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      2.0
-     ],
-     "pra": [
-      4.1,
-      19.5
-     ],
-     "pts": [
-      0.9,
-      12.5
-     ],
-     "reb": [
-      1.0,
-      6.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      3.0
-     ]
-    },
-    "season_avg": {
-     "ast": 1.75,
-     "blk": 0.46,
-     "fg3m": 0.62,
-     "pra": 11.79,
-     "pts": 6.5,
-     "reb": 3.54,
-     "stl": 0.71,
-     "tov": 0.62
-    },
-    "team": "DET"
-   },
-   {
-    "minutes": 16.7,
+    "minutes": 17.4,
     "opp": "DET",
     "pid": 4351852,
     "player": "Mitchell Robinson",
     "proj": {
-     "ast": 0.59,
-     "blk": 0.96,
+     "ast": 0.61,
+     "blk": 0.99,
      "fg3m": 0.01,
-     "pra": 11.31,
-     "pts": 4.79,
-     "reb": 5.94,
-     "stl": 0.66,
-     "tov": 0.71
+     "pra": 11.71,
+     "pts": 5.81,
+     "reb": 8.11,
+     "stl": 0.69,
+     "tov": 0.74
+    },
+    "proj_raw": {
+     "pts": 4.96,
+     "reb": 6.14
     },
     "questionable": false,
     "range50": {
@@ -24289,23 +24236,23 @@
      ],
      "blk": [
       0.0,
-      1.0
+      2.0
      ],
      "fg3m": [
       0.0,
       0.0
      ],
      "pra": [
-      7.4,
-      15.3
+      7.7,
+      15.7
      ],
      "pts": [
-      2.2,
-      7.4
+      3.0,
+      8.6
      ],
      "reb": [
-      4.0,
-      8.0
+      6.0,
+      10.0
      ],
      "stl": [
       0.0,
@@ -24330,16 +24277,16 @@
       0.0
      ],
      "pra": [
-      3.8,
-      18.8
+      4.1,
+      19.4
      ],
      "pts": [
-      0.0,
-      9.7
+      0.4,
+      11.2
      ],
      "reb": [
-      2.0,
-      10.0
+      4.0,
+      13.0
      ],
      "stl": [
       0.0,
@@ -24363,115 +24310,19 @@
     "team": "BOS"
    },
    {
-    "minutes": 15.4,
-    "opp": "BOS",
-    "pid": 4397882,
-    "player": "Tolu Smith",
-    "proj": {
-     "ast": 1.02,
-     "blk": 0.69,
-     "fg3m": 0.04,
-     "pra": 11.77,
-     "pts": 5.09,
-     "reb": 5.67,
-     "stl": 0.47,
-     "tov": 0.94
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      7.7,
-      15.8
-     ],
-     "pts": [
-      2.4,
-      7.7
-     ],
-     "reb": [
-      4.0,
-      7.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      1.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      3.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      4.1,
-      19.4
-     ],
-     "pts": [
-      0.1,
-      10.1
-     ],
-     "reb": [
-      2.0,
-      9.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      3.0
-     ]
-    },
-    "season_avg": {
-     "ast": 0.59,
-     "blk": 0.53,
-     "fg3m": 0.0,
-     "pra": 7.41,
-     "pts": 3.12,
-     "reb": 3.71,
-     "stl": 0.18,
-     "tov": 0.59
-    },
-    "team": "DET"
-   },
-   {
-    "minutes": 15.0,
+    "minutes": 15.7,
     "opp": "DET",
     "pid": 5175647,
     "player": "Hugo Gonzalez",
     "proj": {
-     "ast": 0.76,
-     "blk": 0.42,
-     "fg3m": 0.57,
-     "pra": 8.24,
-     "pts": 4.38,
-     "reb": 3.1,
-     "stl": 0.55,
-     "tov": 0.73
+     "ast": 0.79,
+     "blk": 0.43,
+     "fg3m": 0.59,
+     "pra": 8.53,
+     "pts": 4.53,
+     "reb": 3.21,
+     "stl": 0.57,
+     "tov": 0.76
     },
     "questionable": false,
     "range50": {
@@ -24488,12 +24339,12 @@
       1.0
      ],
      "pra": [
-      4.9,
-      11.6
+      5.1,
+      12.0
      ],
      "pts": [
-      1.9,
-      6.8
+      2.0,
+      7.0
      ],
      "reb": [
       2.0,
@@ -24522,12 +24373,12 @@
       2.0
      ],
      "pra": [
-      1.8,
-      14.7
+      2.0,
+      15.1
      ],
      "pts": [
       0.0,
-      9.1
+      9.3
      ],
      "reb": [
       1.0,
@@ -24555,19 +24406,229 @@
     "team": "BOS"
    },
    {
-    "minutes": 13.2,
+    "minutes": 15.4,
+    "opp": "BOS",
+    "pid": 4683771,
+    "player": "Ronald Holland II",
+    "proj": {
+     "ast": 1.4,
+     "blk": 0.31,
+     "fg3m": 0.56,
+     "pra": 10.63,
+     "pts": 6.06,
+     "reb": 3.18,
+     "stl": 0.62,
+     "tov": 0.8
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      1.0
+     ],
+     "pra": [
+      6.8,
+      14.5
+     ],
+     "pts": [
+      3.2,
+      8.9
+     ],
+     "reb": [
+      2.0,
+      4.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      1.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      3.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      2.0
+     ],
+     "pra": [
+      3.3,
+      17.9
+     ],
+     "pts": [
+      0.6,
+      11.5
+     ],
+     "reb": [
+      1.0,
+      6.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "season_avg": {
+     "ast": 1.75,
+     "blk": 0.46,
+     "fg3m": 0.62,
+     "pra": 11.79,
+     "pts": 6.5,
+     "reb": 3.54,
+     "stl": 0.71,
+     "tov": 0.62
+    },
+    "team": "DET"
+   },
+   {
+    "minutes": 14.0,
+    "opp": "BOS",
+    "pid": 4397882,
+    "player": "Tolu Smith",
+    "proj": {
+     "ast": 0.92,
+     "blk": 0.62,
+     "fg3m": 0.03,
+     "pra": 10.6,
+     "pts": 4.58,
+     "reb": 5.1,
+     "stl": 0.42,
+     "tov": 0.85
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      1.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      6.8,
+      14.4
+     ],
+     "pts": [
+      2.1,
+      7.1
+     ],
+     "reb": [
+      3.0,
+      7.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      1.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      3.3,
+      17.9
+     ],
+     "pts": [
+      0.0,
+      9.4
+     ],
+     "reb": [
+      2.0,
+      9.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "season_avg": {
+     "ast": 0.59,
+     "blk": 0.53,
+     "fg3m": 0.0,
+     "pra": 7.41,
+     "pts": 3.12,
+     "reb": 3.71,
+     "stl": 0.18,
+     "tov": 0.59
+    },
+    "team": "DET"
+   },
+   {
+    "market": {
+     "pts": {
+      "line": 4.5,
+      "market_p_over": 0.495,
+      "teleios_p_over": 0.5126,
+      "teleios_p_over_raw": 0.5064
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.335,
+      "teleios_p_over": 0.3513,
+      "teleios_p_over_raw": 0.2727
+     }
+    },
+    "minutes": 13.8,
     "opp": "DET",
     "pid": 4683689,
     "player": "Jordan Walsh",
     "proj": {
-     "ast": 0.43,
+     "ast": 0.45,
      "blk": 0.2,
-     "fg3m": 0.69,
-     "pra": 7.84,
-     "pts": 4.82,
+     "fg3m": 0.71,
+     "pra": 8.12,
+     "pts": 4.56,
      "reb": 2.59,
-     "stl": 0.52,
-     "tov": 0.41
+     "stl": 0.54,
+     "tov": 0.42
+    },
+    "proj_raw": {
+     "pts": 4.99,
+     "reb": 2.68
     },
     "questionable": false,
     "range50": {
@@ -24584,12 +24645,12 @@
       1.0
      ],
      "pra": [
-      4.5,
-      11.1
+      4.8,
+      11.5
      ],
      "pts": [
-      2.2,
-      7.4
+      2.1,
+      7.1
      ],
      "reb": [
       1.0,
@@ -24618,12 +24679,12 @@
       2.0
      ],
      "pra": [
-      1.6,
-      14.1
+      1.7,
+      14.5
      ],
      "pts": [
       0.0,
-      9.7
+      9.3
      ],
      "reb": [
       0.0,
@@ -24651,25 +24712,25 @@
     "team": "BOS"
    },
    {
-    "minutes": 12.6,
+    "minutes": 13.7,
     "opp": "BOS",
-    "pid": 5258459,
-    "player": "Ebuka Okorie",
+    "pid": 2596112,
+    "player": "Javonte Green",
     "proj": {
-     "ast": 1.2,
-     "blk": 0.02,
-     "fg3m": 0.17,
-     "pra": 8.03,
-     "pts": 6.05,
-     "reb": 0.78,
-     "stl": 0.46,
-     "tov": 0.74
+     "ast": 0.35,
+     "blk": 0.16,
+     "fg3m": 0.88,
+     "pra": 7.59,
+     "pts": 5.02,
+     "reb": 2.23,
+     "stl": 0.61,
+     "tov": 0.33
     },
     "questionable": false,
     "range50": {
      "ast": [
       0.0,
-      2.0
+      1.0
      ],
      "blk": [
       0.0,
@@ -24677,19 +24738,19 @@
      ],
      "fg3m": [
       0.0,
-      0.0
+      1.0
      ],
      "pra": [
-      4.7,
-      11.4
+      4.3,
+      10.8
      ],
      "pts": [
-      3.2,
-      8.9
+      2.4,
+      7.6
      ],
      "reb": [
-      0.0,
-      1.0
+      1.0,
+      3.0
      ],
      "stl": [
       0.0,
@@ -24697,33 +24758,33 @@
      ],
      "tov": [
       0.0,
-      1.0
+      0.0
      ]
     },
     "range80": {
      "ast": [
       0.0,
-      3.0
+      1.0
      ],
      "blk": [
       0.0,
-      0.0
+      1.0
      ],
      "fg3m": [
       0.0,
-      1.0
+      3.0
      ],
      "pra": [
-      1.7,
-      14.4
+      1.4,
+      13.8
      ],
      "pts": [
-      0.6,
-      11.5
+      0.0,
+      10.0
      ],
      "reb": [
       0.0,
-      2.0
+      5.0
      ],
      "stl": [
       0.0,
@@ -24731,35 +24792,35 @@
      ],
      "tov": [
       0.0,
-      2.0
+      1.0
      ]
     },
     "season_avg": {
-     "ast": 1.0,
-     "blk": 0.0,
-     "fg3m": 0.1,
-     "pra": 6.6,
-     "pts": 5.1,
-     "reb": 0.5,
-     "stl": 0.6,
-     "tov": 0.6
+     "ast": 0.41,
+     "blk": 0.23,
+     "fg3m": 1.18,
+     "pra": 10.27,
+     "pts": 6.95,
+     "reb": 2.91,
+     "stl": 0.95,
+     "tov": 0.23
     },
     "team": "DET"
    },
    {
-    "minutes": 11.6,
+    "minutes": 12.2,
     "opp": "DET",
     "pid": 3195,
     "player": "Mike Conley",
     "proj": {
-     "ast": 2.21,
+     "ast": 2.29,
      "blk": 0.11,
-     "fg3m": 0.85,
-     "pra": 7.89,
-     "pts": 4.34,
-     "reb": 1.33,
-     "stl": 0.5,
-     "tov": 0.53
+     "fg3m": 0.88,
+     "pra": 8.16,
+     "pts": 4.49,
+     "reb": 1.38,
+     "stl": 0.52,
+     "tov": 0.54
     },
     "questionable": false,
     "range50": {
@@ -24776,12 +24837,12 @@
       1.0
      ],
      "pra": [
-      4.6,
-      11.2
+      4.8,
+      11.5
      ],
      "pts": [
-      1.9,
-      6.8
+      2.0,
+      7.0
      ],
      "reb": [
       0.0,
@@ -24810,12 +24871,12 @@
       3.0
      ],
      "pra": [
-      1.6,
-      14.2
+      1.8,
+      14.5
      ],
      "pts": [
       0.0,
-      9.0
+      9.2
      ],
      "reb": [
       0.0,
@@ -24843,19 +24904,19 @@
     "team": "BOS"
    },
    {
-    "minutes": 11.6,
+    "minutes": 12.1,
     "opp": "DET",
     "pid": 4277951,
     "player": "Luka Garza",
     "proj": {
-     "ast": 1.05,
-     "blk": 0.35,
-     "fg3m": 0.66,
-     "pra": 8.73,
-     "pts": 5.24,
-     "reb": 2.45,
-     "stl": 0.35,
-     "tov": 0.5
+     "ast": 1.08,
+     "blk": 0.37,
+     "fg3m": 0.68,
+     "pra": 9.04,
+     "pts": 5.42,
+     "reb": 2.54,
+     "stl": 0.37,
+     "tov": 0.52
     },
     "questionable": false,
     "range50": {
@@ -24872,16 +24933,16 @@
       1.0
      ],
      "pra": [
-      5.3,
-      12.2
+      5.5,
+      12.6
      ],
      "pts": [
-      2.6,
-      7.9
+      2.7,
+      8.2
      ],
      "reb": [
       1.0,
-      3.0
+      4.0
      ],
      "stl": [
       0.0,
@@ -24906,12 +24967,12 @@
       2.0
      ],
      "pra": [
-      2.1,
-      15.3
+      2.3,
+      15.8
      ],
      "pts": [
-      0.1,
-      10.3
+      0.2,
+      10.6
      ],
      "reb": [
       0.0,
@@ -24939,19 +25000,115 @@
     "team": "BOS"
    },
    {
-    "minutes": 11.3,
+    "minutes": 11.5,
+    "opp": "BOS",
+    "pid": 5258459,
+    "player": "Ebuka Okorie",
+    "proj": {
+     "ast": 1.08,
+     "blk": 0.02,
+     "fg3m": 0.16,
+     "pra": 7.23,
+     "pts": 5.45,
+     "reb": 0.7,
+     "stl": 0.41,
+     "tov": 0.67
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      4.1,
+      10.4
+     ],
+     "pts": [
+      2.7,
+      8.2
+     ],
+     "reb": [
+      0.0,
+      1.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      1.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      3.0
+     ],
+     "blk": [
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      1.2,
+      13.2
+     ],
+     "pts": [
+      0.2,
+      10.7
+     ],
+     "reb": [
+      0.0,
+      2.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "season_avg": {
+     "ast": 1.0,
+     "blk": 0.0,
+     "fg3m": 0.1,
+     "pra": 6.6,
+     "pts": 5.1,
+     "reb": 0.5,
+     "stl": 0.6,
+     "tov": 0.6
+    },
+    "team": "DET"
+   },
+   {
+    "minutes": 10.3,
     "opp": "BOS",
     "pid": 4397449,
     "player": "Elijah Harkless",
     "proj": {
-     "ast": 2.11,
-     "blk": 0.11,
-     "fg3m": 0.51,
-     "pra": 6.98,
-     "pts": 3.54,
-     "reb": 1.32,
-     "stl": 0.45,
-     "tov": 0.75
+     "ast": 1.9,
+     "blk": 0.1,
+     "fg3m": 0.46,
+     "pra": 6.28,
+     "pts": 3.19,
+     "reb": 1.19,
+     "stl": 0.41,
+     "tov": 0.68
     },
     "questionable": false,
     "range50": {
@@ -24968,12 +25125,12 @@
       1.0
      ],
      "pra": [
-      3.9,
-      10.1
+      3.3,
+      9.2
      ],
      "pts": [
-      1.3,
-      5.8
+      1.1,
+      5.3
      ],
      "reb": [
       0.0,
@@ -25002,12 +25159,12 @@
       2.0
      ],
      "pra": [
-      1.1,
-      12.9
+      0.7,
+      11.9
      ],
      "pts": [
       0.0,
-      7.7
+      7.2
      ],
      "reb": [
       0.0,
@@ -25015,7 +25172,7 @@
      ],
      "stl": [
       0.0,
-      2.0
+      1.0
      ],
      "tov": [
       0.0,
@@ -25035,19 +25192,19 @@
     "team": "DET"
    },
    {
-    "minutes": 9.8,
+    "minutes": 10.2,
     "opp": "DET",
     "pid": 4397251,
     "player": "Ron Harper Jr.",
     "proj": {
-     "ast": 0.46,
+     "ast": 0.48,
      "blk": 0.11,
-     "fg3m": 0.74,
-     "pra": 4.98,
-     "pts": 3.55,
-     "reb": 0.97,
-     "stl": 0.37,
-     "tov": 0.33
+     "fg3m": 0.76,
+     "pra": 5.16,
+     "pts": 3.67,
+     "reb": 1.0,
+     "stl": 0.39,
+     "tov": 0.34
     },
     "questionable": false,
     "range50": {
@@ -25064,12 +25221,12 @@
       1.0
      ],
      "pra": [
-      2.4,
-      7.6
+      2.5,
+      7.8
      ],
      "pts": [
-      1.3,
-      5.8
+      1.4,
+      5.9
      ],
      "reb": [
       0.0,
@@ -25087,7 +25244,7 @@
     "range80": {
      "ast": [
       0.0,
-      1.0
+      2.0
      ],
      "blk": [
       0.0,
@@ -25098,16 +25255,16 @@
       2.0
      ],
      "pra": [
-      0.0,
-      10.0
+      0.1,
+      10.2
      ],
      "pts": [
       0.0,
-      7.8
+      7.9
      ],
      "reb": [
       0.0,
-      2.0
+      3.0
      ],
      "stl": [
       0.0,
@@ -25131,115 +25288,19 @@
     "team": "BOS"
    },
    {
-    "minutes": 9.8,
-    "opp": "BOS",
-    "pid": 4700852,
-    "player": "Chaz Lanier",
-    "proj": {
-     "ast": 0.49,
-     "blk": 0.01,
-     "fg3m": 1.01,
-     "pra": 5.13,
-     "pts": 3.92,
-     "reb": 0.72,
-     "stl": 0.3,
-     "tov": 0.17
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      0.0,
-      1.0
-     ],
-     "blk": [
-      0.0,
-      0.0
-     ],
-     "fg3m": [
-      0.0,
-      1.0
-     ],
-     "pra": [
-      2.5,
-      7.8
-     ],
-     "pts": [
-      1.6,
-      6.2
-     ],
-     "reb": [
-      0.0,
-      1.0
-     ],
-     "stl": [
-      0.0,
-      0.0
-     ],
-     "tov": [
-      0.0,
-      0.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      0.0
-     ],
-     "fg3m": [
-      0.0,
-      3.0
-     ],
-     "pra": [
-      0.1,
-      10.2
-     ],
-     "pts": [
-      0.0,
-      8.3
-     ],
-     "reb": [
-      0.0,
-      2.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      1.0
-     ]
-    },
-    "season_avg": {
-     "ast": 0.4,
-     "blk": 0.0,
-     "fg3m": 1.13,
-     "pra": 5.2,
-     "pts": 4.2,
-     "reb": 0.6,
-     "stl": 0.13,
-     "tov": 0.07
-    },
-    "team": "DET"
-   },
-   {
-    "minutes": 9.0,
+    "minutes": 9.4,
     "opp": "DET",
     "pid": 4702745,
     "player": "Amari Williams",
     "proj": {
-     "ast": 0.6,
-     "blk": 0.48,
+     "ast": 0.63,
+     "blk": 0.5,
      "fg3m": 0.08,
-     "pra": 5.01,
-     "pts": 2.12,
-     "reb": 2.29,
-     "stl": 0.33,
-     "tov": 0.67
+     "pra": 5.18,
+     "pts": 2.19,
+     "reb": 2.37,
+     "stl": 0.34,
+     "tov": 0.7
     },
     "questionable": false,
     "range50": {
@@ -25256,12 +25317,12 @@
       0.0
      ],
      "pra": [
-      2.4,
-      7.6
+      2.5,
+      7.9
      ],
      "pts": [
-      0.4,
-      3.8
+      0.5,
+      3.9
      ],
      "reb": [
       1.0,
@@ -25290,12 +25351,12 @@
       0.0
      ],
      "pra": [
-      0.0,
-      10.0
+      0.1,
+      10.3
      ],
      "pts": [
       0.0,
-      5.4
+      5.5
      ],
      "reb": [
       0.0,
@@ -25323,19 +25384,19 @@
     "team": "BOS"
    },
    {
-    "minutes": 8.9,
+    "minutes": 9.3,
     "opp": "DET",
     "pid": 5106283,
     "player": "Dillon Mitchell",
     "proj": {
-     "ast": 0.9,
-     "blk": 0.11,
-     "fg3m": 0.22,
-     "pra": 4.69,
-     "pts": 2.83,
-     "reb": 0.96,
-     "stl": 0.34,
-     "tov": 0.4
+     "ast": 0.93,
+     "blk": 0.12,
+     "fg3m": 0.23,
+     "pra": 4.85,
+     "pts": 2.93,
+     "reb": 0.99,
+     "stl": 0.35,
+     "tov": 0.42
     },
     "questionable": false,
     "range50": {
@@ -25352,16 +25413,16 @@
       0.0
      ],
      "pra": [
-      2.1,
-      7.2
+      2.3,
+      7.4
      ],
      "pts": [
       0.9,
-      4.8
+      4.9
      ],
      "reb": [
       0.0,
-      1.0
+      2.0
      ],
      "stl": [
       0.0,
@@ -25387,15 +25448,15 @@
      ],
      "pra": [
       0.0,
-      9.5
+      9.8
      ],
      "pts": [
       0.0,
-      6.6
+      6.7
      ],
      "reb": [
       0.0,
-      2.0
+      3.0
      ],
      "stl": [
       0.0,
@@ -25419,19 +25480,115 @@
     "team": "BOS"
    },
    {
-    "minutes": 7.9,
+    "minutes": 8.9,
+    "opp": "BOS",
+    "pid": 4700852,
+    "player": "Chaz Lanier",
+    "proj": {
+     "ast": 0.44,
+     "blk": 0.01,
+     "fg3m": 0.91,
+     "pra": 4.62,
+     "pts": 3.53,
+     "reb": 0.64,
+     "stl": 0.27,
+     "tov": 0.15
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      1.0
+     ],
+     "blk": [
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      1.0
+     ],
+     "pra": [
+      2.1,
+      7.1
+     ],
+     "pts": [
+      1.3,
+      5.7
+     ],
+     "reb": [
+      0.0,
+      1.0
+     ],
+     "stl": [
+      0.0,
+      0.0
+     ],
+     "tov": [
+      0.0,
+      0.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      1.0
+     ],
+     "blk": [
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      3.0
+     ],
+     "pra": [
+      0.0,
+      9.4
+     ],
+     "pts": [
+      0.0,
+      7.7
+     ],
+     "reb": [
+      0.0,
+      2.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      1.0
+     ]
+    },
+    "season_avg": {
+     "ast": 0.4,
+     "blk": 0.0,
+     "fg3m": 1.13,
+     "pra": 5.2,
+     "pts": 4.2,
+     "reb": 0.6,
+     "stl": 0.13,
+     "tov": 0.07
+    },
+    "team": "DET"
+   },
+   {
+    "minutes": 8.3,
     "opp": "DET",
     "pid": 4433188,
     "player": "Devin Carter",
     "proj": {
-     "ast": 1.08,
+     "ast": 1.12,
      "blk": 0.1,
-     "fg3m": 0.29,
-     "pra": 5.95,
-     "pts": 3.22,
-     "reb": 1.64,
-     "stl": 0.32,
-     "tov": 0.65
+     "fg3m": 0.3,
+     "pra": 6.16,
+     "pts": 3.34,
+     "reb": 1.7,
+     "stl": 0.34,
+     "tov": 0.67
     },
     "questionable": false,
     "range50": {
@@ -25448,16 +25605,16 @@
       0.0
      ],
      "pra": [
-      3.1,
-      8.8
+      3.2,
+      9.1
      ],
      "pts": [
-      1.1,
-      5.3
+      1.2,
+      5.5
      ],
      "reb": [
       1.0,
-      2.0
+      3.0
      ],
      "stl": [
       0.0,
@@ -25482,12 +25639,12 @@
       1.0
      ],
      "pra": [
-      0.5,
-      11.4
+      0.6,
+      11.7
      ],
      "pts": [
       0.0,
-      7.2
+      7.4
      ],
      "reb": [
       0.0,
@@ -25515,19 +25672,19 @@
     "team": "BOS"
    },
    {
-    "minutes": 7.3,
+    "minutes": 7.6,
     "opp": "DET",
     "pid": 5142621,
     "player": "Chris Cenac Jr.",
     "proj": {
-     "ast": 0.4,
-     "blk": 0.1,
-     "fg3m": 0.18,
-     "pra": 5.02,
-     "pts": 2.27,
-     "reb": 2.34,
-     "stl": 0.27,
-     "tov": 0.57
+     "ast": 0.42,
+     "blk": 0.11,
+     "fg3m": 0.19,
+     "pra": 5.19,
+     "pts": 2.35,
+     "reb": 2.43,
+     "stl": 0.28,
+     "tov": 0.59
     },
     "questionable": false,
     "range50": {
@@ -25544,12 +25701,12 @@
       0.0
      ],
      "pra": [
-      2.4,
-      7.7
+      2.5,
+      7.9
      ],
      "pts": [
-      0.5,
-      4.0
+      0.6,
+      4.2
      ],
      "reb": [
       1.0,
@@ -25578,12 +25735,12 @@
       1.0
      ],
      "pra": [
-      0.0,
-      10.0
+      0.1,
+      10.3
      ],
      "pts": [
       0.0,
-      5.6
+      5.8
      ],
      "reb": [
       0.0,
@@ -25611,19 +25768,19 @@
     "team": "BOS"
    },
    {
-    "minutes": 3.6,
+    "minutes": 3.3,
     "opp": "BOS",
     "pid": 5107818,
     "player": "Isaac Jones",
     "proj": {
-     "ast": 0.18,
-     "blk": 0.17,
+     "ast": 0.16,
+     "blk": 0.16,
      "fg3m": 0.04,
-     "pra": 2.24,
-     "pts": 1.19,
-     "reb": 0.87,
-     "stl": 0.12,
-     "tov": 0.22
+     "pra": 2.02,
+     "pts": 1.07,
+     "reb": 0.78,
+     "stl": 0.1,
+     "tov": 0.19
     },
     "questionable": false,
     "range50": {
@@ -25640,12 +25797,12 @@
       0.0
      ],
      "pra": [
-      0.5,
-      4.0
+      0.3,
+      3.7
      ],
      "pts": [
       0.0,
-      2.5
+      2.3
      ],
      "reb": [
       0.0,
@@ -25675,11 +25832,11 @@
      ],
      "pra": [
       0.0,
-      5.6
+      5.2
      ],
      "pts": [
       0.0,
-      3.6
+      3.4
      ],
      "reb": [
       0.0,
@@ -25712,7 +25869,7 @@
  "401910157": {
   "away": "GSW",
   "date": "2026-12-20",
-  "frozen_at": "2026-12-20 19:58 UTC",
+  "frozen_at": "2026-12-21 00:21 UTC",
   "game_id": 401910157,
   "home": "MIL",
   "locked": false,
@@ -25722,54 +25879,54 @@
      "ast": {
       "line": 3.5,
       "market_p_over": 0.635,
-      "teleios_p_over": 0.6272,
-      "teleios_p_over_raw": 0.57
+      "teleios_p_over": 0.6334,
+      "teleios_p_over_raw": 0.5781
      },
      "fg3m": {
       "line": 2.5,
-      "market_p_over": 0.455,
-      "teleios_p_over": 0.5093,
-      "teleios_p_over_raw": 0.3723
+      "market_p_over": 0.465,
+      "teleios_p_over": 0.5231,
+      "teleios_p_over_raw": 0.3885
      },
      "pra": {
       "line": 24.5,
-      "market_p_over": 0.58,
-      "teleios_p_over": 0.5828,
-      "teleios_p_over_raw": 0.5789
+      "market_p_over": 0.57,
+      "teleios_p_over": 0.5872,
+      "teleios_p_over_raw": 0.5843
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.61,
-      "teleios_p_over": 0.5979,
-      "teleios_p_over_raw": 0.6124
+      "market_p_over": 0.57,
+      "teleios_p_over": 0.5832,
+      "teleios_p_over_raw": 0.5943
      },
      "reb": {
       "line": 5.5,
-      "market_p_over": 0.435,
-      "teleios_p_over": 0.456,
-      "teleios_p_over_raw": 0.3927
+      "market_p_over": 0.425,
+      "teleios_p_over": 0.4572,
+      "teleios_p_over_raw": 0.3941
      }
     },
-    "minutes": 31.5,
+    "minutes": 33.7,
     "opp": "MIL",
     "pid": 4709138,
     "player": "Brandin Podziemski",
     "proj": {
-     "ast": 4.22,
-     "blk": 0.31,
-     "fg3m": 2.35,
-     "pra": 26.28,
-     "pts": 16.52,
-     "reb": 5.07,
-     "stl": 1.17,
-     "tov": 1.74
+     "ast": 4.27,
+     "blk": 0.33,
+     "fg3m": 2.44,
+     "pra": 26.41,
+     "pts": 16.17,
+     "reb": 5.08,
+     "stl": 1.24,
+     "tov": 1.84
     },
     "proj_raw": {
-     "ast": 4.04,
-     "fg3m": 2.64,
-     "pra": 26.42,
-     "pts": 17.18,
-     "reb": 5.19
+     "ast": 4.28,
+     "fg3m": 2.8,
+     "pra": 27.96,
+     "pts": 18.18,
+     "reb": 5.5
     },
     "questionable": false,
     "range50": {
@@ -25783,15 +25940,15 @@
      ],
      "fg3m": [
       1.0,
-      3.0
+      4.0
      ],
      "pra": [
-      20.2,
-      32.3
+      20.4,
+      32.5
      ],
      "pts": [
-      11.7,
-      21.3
+      11.5,
+      20.9
      ],
      "reb": [
       3.0,
@@ -25809,7 +25966,7 @@
     "range80": {
      "ast": [
       1.0,
-      7.0
+      8.0
      ],
      "blk": [
       0.0,
@@ -25817,15 +25974,15 @@
      ],
      "fg3m": [
       0.0,
-      5.0
+      6.0
      ],
      "pra": [
-      14.8,
-      37.7
+      14.9,
+      37.9
      ],
      "pts": [
-      7.5,
-      25.6
+      7.2,
+      25.1
      ],
      "reb": [
       2.0,
@@ -25856,55 +26013,55 @@
     "market": {
      "ast": {
       "line": 5.5,
-      "market_p_over": 0.405,
-      "teleios_p_over": 0.4379,
-      "teleios_p_over_raw": 0.3365
+      "market_p_over": 0.37,
+      "teleios_p_over": 0.4182,
+      "teleios_p_over_raw": 0.3146
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.515,
-      "teleios_p_over": 0.5306,
-      "teleios_p_over_raw": 0.3975
+      "market_p_over": 0.54,
+      "teleios_p_over": 0.5515,
+      "teleios_p_over_raw": 0.4229
      },
      "pra": {
       "line": 29.5,
-      "market_p_over": 0.59,
-      "teleios_p_over": 0.5726,
-      "teleios_p_over_raw": 0.5661
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5493,
+      "teleios_p_over_raw": 0.5369
      },
      "pts": {
       "line": 19.5,
-      "market_p_over": 0.485,
-      "teleios_p_over": 0.4834,
-      "teleios_p_over_raw": 0.47
+      "market_p_over": 0.445,
+      "teleios_p_over": 0.4656,
+      "teleios_p_over_raw": 0.4479
      },
      "reb": {
       "line": 7.5,
-      "market_p_over": 0.455,
-      "teleios_p_over": 0.472,
-      "teleios_p_over_raw": 0.412
+      "market_p_over": 0.465,
+      "teleios_p_over": 0.4862,
+      "teleios_p_over_raw": 0.4293
      }
     },
-    "minutes": 29.1,
+    "minutes": 31.1,
     "opp": "MIL",
     "pid": 5175737,
     "player": "Yaxel Lendeborg",
     "proj": {
-     "ast": 4.69,
-     "blk": 0.73,
-     "fg3m": 1.62,
-     "pra": 31.12,
-     "pts": 18.93,
-     "reb": 7.1,
-     "stl": 1.02,
-     "tov": 2.68
+     "ast": 4.54,
+     "blk": 0.77,
+     "fg3m": 1.73,
+     "pra": 30.39,
+     "pts": 18.52,
+     "reb": 7.24,
+     "stl": 1.07,
+     "tov": 2.84
     },
     "proj_raw": {
-     "ast": 4.14,
-     "fg3m": 1.74,
-     "pra": 28.95,
-     "pts": 17.83,
-     "reb": 6.98
+     "ast": 4.38,
+     "fg3m": 1.84,
+     "pra": 30.64,
+     "pts": 18.87,
+     "reb": 7.38
     },
     "questionable": false,
     "range50": {
@@ -25918,15 +26075,15 @@
      ],
      "fg3m": [
       0.0,
-      2.0
+      3.0
      ],
      "pra": [
-      24.6,
-      37.7
+      23.9,
+      36.9
      ],
      "pts": [
-      13.8,
-      24.0
+      13.5,
+      23.6
      ],
      "reb": [
       5.0,
@@ -25955,16 +26112,16 @@
       4.0
      ],
      "pra": [
-      18.6,
-      43.6
+      18.1,
+      42.7
      ],
      "pts": [
-      9.2,
-      28.6
+      8.9,
+      28.1
      ],
      "reb": [
       3.0,
-      11.0
+      12.0
      ],
      "stl": [
       0.0,
@@ -25991,55 +26148,55 @@
     "market": {
      "ast": {
       "line": 5.5,
-      "market_p_over": 0.345,
-      "teleios_p_over": 0.397,
-      "teleios_p_over_raw": 0.2914
+      "market_p_over": 0.355,
+      "teleios_p_over": 0.4103,
+      "teleios_p_over_raw": 0.3059
      },
      "fg3m": {
-      "line": 2.5,
-      "market_p_over": 0.52,
-      "teleios_p_over": 0.5496,
-      "teleios_p_over_raw": 0.4205
+      "line": 4.5,
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.5279,
+      "teleios_p_over_raw": 0.3942
      },
      "pra": {
-      "line": 29.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.5225,
-      "teleios_p_over_raw": 0.5034
+      "line": 34.5,
+      "market_p_over": 0.48,
+      "teleios_p_over": 0.5264,
+      "teleios_p_over_raw": 0.5081
      },
      "pts": {
-      "line": 19.5,
-      "market_p_over": 0.585,
-      "teleios_p_over": 0.5542,
-      "teleios_p_over_raw": 0.5583
+      "line": 24.5,
+      "market_p_over": 0.52,
+      "teleios_p_over": 0.554,
+      "teleios_p_over_raw": 0.558
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.545,
-      "teleios_p_over": 0.5302,
-      "teleios_p_over_raw": 0.4837
+      "market_p_over": 0.48,
+      "teleios_p_over": 0.4963,
+      "teleios_p_over_raw": 0.4417
      }
     },
-    "minutes": 27.6,
-    "opp": "GSW",
-    "pid": 4395725,
-    "player": "Tyler Herro",
+    "minutes": 29.0,
+    "opp": "MIL",
+    "pid": 3975,
+    "player": "Stephen Curry",
     "proj": {
-     "ast": 4.38,
-     "blk": 0.22,
-     "fg3m": 2.62,
-     "pra": 29.58,
-     "pts": 20.66,
-     "reb": 3.71,
-     "stl": 0.87,
-     "tov": 2.29
+     "ast": 4.48,
+     "blk": 0.28,
+     "fg3m": 4.26,
+     "pra": 34.71,
+     "pts": 25.79,
+     "reb": 3.48,
+     "stl": 1.02,
+     "tov": 2.16
     },
     "proj_raw": {
-     "ast": 4.33,
-     "fg3m": 2.61,
-     "pra": 26.55,
-     "pts": 18.68,
-     "reb": 3.55
+     "ast": 4.57,
+     "fg3m": 4.92,
+     "pra": 37.63,
+     "pts": 29.21,
+     "reb": 3.85
     },
     "questionable": false,
     "range50": {
@@ -26052,168 +26209,33 @@
       0.0
      ],
      "fg3m": [
-      1.0,
-      4.0
+      2.0,
+      6.0
      ],
      "pra": [
-      23.2,
-      36.0
+      27.8,
+      41.6
      ],
      "pts": [
-      15.3,
-      26.0
+      19.8,
+      31.7
      ],
      "reb": [
       2.0,
       5.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      1.0,
-      3.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      1.0,
-      8.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      6.0
-     ],
-     "pra": [
-      17.4,
-      41.7
-     ],
-     "pts": [
-      10.5,
-      30.8
-     ],
-     "reb": [
-      1.0,
-      7.0
      ],
      "stl": [
       0.0,
       2.0
      ],
      "tov": [
-      0.0,
-      5.0
-     ]
-    },
-    "season_avg": {
-     "ast": 4.58,
-     "blk": 0.23,
-     "fg3m": 2.96,
-     "pra": 29.54,
-     "pts": 20.92,
-     "reb": 4.04,
-     "stl": 0.85,
-     "tov": 2.77
-    },
-    "team": "MIL"
-   },
-   {
-    "market": {
-     "ast": {
-      "line": 3.5,
-      "market_p_over": 0.655,
-      "teleios_p_over": 0.6456,
-      "teleios_p_over_raw": 0.5941
-     },
-     "fg3m": {
-      "line": 4.5,
-      "market_p_over": 0.42,
-      "teleios_p_over": 0.509,
-      "teleios_p_over_raw": 0.3719
-     },
-     "pra": {
-      "line": 34.5,
-      "market_p_over": 0.455,
-      "teleios_p_over": 0.4974,
-      "teleios_p_over_raw": 0.4721
-     },
-     "pts": {
-      "line": 24.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.5455,
-      "teleios_p_over_raw": 0.5475
-     },
-     "reb": {
-      "line": 3.5,
-      "market_p_over": 0.475,
-      "teleios_p_over": 0.4872,
-      "teleios_p_over_raw": 0.4305
-     }
-    },
-    "minutes": 27.2,
-    "opp": "MIL",
-    "pid": 3975,
-    "player": "Stephen Curry",
-    "proj": {
-     "ast": 4.37,
-     "blk": 0.26,
-     "fg3m": 4.09,
-     "pra": 33.79,
-     "pts": 25.55,
-     "reb": 3.42,
-     "stl": 0.96,
-     "tov": 2.04
-    },
-    "proj_raw": {
-     "ast": 4.32,
-     "fg3m": 4.65,
-     "pra": 35.56,
-     "pts": 27.6,
-     "reb": 3.64
-    },
-    "questionable": true,
-    "range50": {
-     "ast": [
-      3.0,
-      6.0
-     ],
-     "blk": [
-      0.0,
-      0.0
-     ],
-     "fg3m": [
-      2.0,
-      6.0
-     ],
-     "pra": [
-      26.9,
-      40.6
-     ],
-     "pts": [
-      19.6,
-      31.5
-     ],
-     "reb": [
-      2.0,
-      5.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
       1.0,
       3.0
      ]
     },
     "range80": {
      "ast": [
-      1.0,
+      2.0,
       8.0
      ],
      "blk": [
@@ -26225,12 +26247,12 @@
       8.0
      ],
      "pra": [
-      20.8,
-      46.8
+      21.5,
+      47.9
      ],
      "pts": [
-      14.3,
-      36.8
+      14.5,
+      37.1
      ],
      "reb": [
       1.0,
@@ -26261,55 +26283,55 @@
     "market": {
      "ast": {
       "line": 1.5,
-      "market_p_over": 0.445,
-      "teleios_p_over": 0.4682,
-      "teleios_p_over_raw": 0.3714
+      "market_p_over": 0.5,
+      "teleios_p_over": 0.5147,
+      "teleios_p_over_raw": 0.4271
      },
      "fg3m": {
-      "line": 0.5,
-      "market_p_over": 0.665,
-      "teleios_p_over": 0.6008,
-      "teleios_p_over_raw": 0.4852
+      "line": 1.5,
+      "market_p_over": 0.395,
+      "teleios_p_over": 0.413,
+      "teleios_p_over_raw": 0.2675
      },
      "pra": {
-      "line": 24.5,
-      "market_p_over": 0.545,
-      "teleios_p_over": 0.5439,
-      "teleios_p_over_raw": 0.5301
+      "line": 29.5,
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4489,
+      "teleios_p_over_raw": 0.4122
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.495,
-      "teleios_p_over": 0.4923,
-      "teleios_p_over_raw": 0.4811
+      "market_p_over": 0.585,
+      "teleios_p_over": 0.5576,
+      "teleios_p_over_raw": 0.5625
      },
      "reb": {
       "line": 9.5,
-      "market_p_over": 0.515,
-      "teleios_p_over": 0.5159,
-      "teleios_p_over_raw": 0.4659
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5388,
+      "teleios_p_over_raw": 0.4945
      }
     },
-    "minutes": 26.2,
+    "minutes": 28.3,
     "opp": "GSW",
     "pid": 5105623,
     "player": "Kel'el Ware",
     "proj": {
-     "ast": 1.36,
-     "blk": 1.31,
-     "fg3m": 1.03,
-     "pra": 25.16,
-     "pts": 14.19,
-     "reb": 9.51,
-     "stl": 0.96,
-     "tov": 1.28
+     "ast": 1.55,
+     "blk": 1.4,
+     "fg3m": 1.09,
+     "pra": 27.47,
+     "pts": 15.58,
+     "reb": 9.78,
+     "stl": 1.03,
+     "tov": 1.37
     },
     "proj_raw": {
-     "ast": 1.63,
-     "fg3m": 1.2,
-     "pra": 23.89,
-     "pts": 13.29,
-     "reb": 8.97
+     "ast": 1.74,
+     "fg3m": 1.29,
+     "pra": 25.55,
+     "pts": 14.22,
+     "reb": 9.59
     },
     "questionable": false,
     "range50": {
@@ -26326,12 +26348,12 @@
       2.0
      ],
      "pra": [
-      19.3,
-      31.1
+      21.3,
+      33.6
      ],
      "pts": [
-      9.8,
-      18.6
+      10.9,
+      20.2
      ],
      "reb": [
       7.0,
@@ -26339,7 +26361,7 @@
      ],
      "stl": [
       0.0,
-      1.0
+      2.0
      ],
      "tov": [
       0.0,
@@ -26349,7 +26371,7 @@
     "range80": {
      "ast": [
       0.0,
-      3.0
+      4.0
      ],
      "blk": [
       0.0,
@@ -26360,16 +26382,16 @@
       3.0
      ],
      "pra": [
-      13.9,
-      36.4
+      15.7,
+      39.2
      ],
      "pts": [
-      5.8,
-      22.6
+      6.8,
+      24.4
      ],
      "reb": [
       5.0,
-      14.0
+      15.0
      ],
      "stl": [
       0.0,
@@ -26395,62 +26417,62 @@
    {
     "market": {
      "ast": {
-      "line": 1.5,
-      "market_p_over": 0.685,
-      "teleios_p_over": 0.6545,
-      "teleios_p_over_raw": 0.6059
+      "line": 3.5,
+      "market_p_over": 0.315,
+      "teleios_p_over": 0.3588,
+      "teleios_p_over_raw": 0.2514
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.465,
-      "teleios_p_over": 0.4833,
-      "teleios_p_over_raw": 0.3425
+      "market_p_over": 0.515,
+      "teleios_p_over": 0.5228,
+      "teleios_p_over_raw": 0.3881
      },
      "pra": {
       "line": 19.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.5313,
-      "teleios_p_over_raw": 0.5144
+      "market_p_over": 0.62,
+      "teleios_p_over": 0.5993,
+      "teleios_p_over_raw": 0.5994
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.385,
-      "teleios_p_over": 0.4048,
-      "teleios_p_over_raw": 0.3732
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.4844,
+      "teleios_p_over_raw": 0.4713
      },
      "reb": {
       "line": 5.5,
-      "market_p_over": 0.35,
-      "teleios_p_over": 0.3681,
-      "teleios_p_over_raw": 0.2911
+      "market_p_over": 0.355,
+      "teleios_p_over": 0.3798,
+      "teleios_p_over_raw": 0.3042
      }
     },
-    "minutes": 24.6,
+    "minutes": 26.6,
     "opp": "GSW",
     "pid": 3134907,
     "player": "Kyle Kuzma",
     "proj": {
-     "ast": 2.25,
-     "blk": 0.43,
-     "fg3m": 1.39,
-     "pra": 19.78,
-     "pts": 12.51,
-     "reb": 4.38,
-     "stl": 0.76,
-     "tov": 1.56
+     "ast": 2.47,
+     "blk": 0.46,
+     "fg3m": 1.58,
+     "pra": 21.54,
+     "pts": 14.03,
+     "reb": 4.47,
+     "stl": 0.82,
+     "tov": 1.67
     },
     "proj_raw": {
-     "ast": 2.45,
-     "fg3m": 1.5,
-     "pra": 18.96,
-     "pts": 12.29,
-     "reb": 4.22
+     "ast": 2.62,
+     "fg3m": 1.6,
+     "pra": 20.28,
+     "pts": 13.15,
+     "reb": 4.51
     },
     "questionable": false,
     "range50": {
      "ast": [
       1.0,
-      3.0
+      4.0
      ],
      "blk": [
       0.0,
@@ -26461,12 +26483,12 @@
       2.0
      ],
      "pra": [
-      14.5,
-      25.0
+      16.1,
+      27.0
      ],
      "pts": [
-      8.4,
-      16.7
+      9.6,
+      18.4
      ],
      "reb": [
       3.0,
@@ -26488,22 +26510,22 @@
      ],
      "blk": [
       0.0,
-      1.0
+      2.0
      ],
      "fg3m": [
       0.0,
       4.0
      ],
      "pra": [
-      9.8,
-      29.7
+      11.2,
+      31.9
      ],
      "pts": [
-      4.6,
-      20.4
+      5.7,
+      22.4
      ],
      "reb": [
-      1.0,
+      2.0,
       8.0
      ],
      "stl": [
@@ -26531,61 +26553,61 @@
     "market": {
      "ast": {
       "line": 3.5,
-      "market_p_over": 0.445,
-      "teleios_p_over": 0.4825,
-      "teleios_p_over_raw": 0.3883
+      "market_p_over": 0.575,
+      "teleios_p_over": 0.576,
+      "teleios_p_over_raw": 0.5037
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.385,
-      "teleios_p_over": 0.4028,
-      "teleios_p_over_raw": 0.2573
+      "market_p_over": 0.445,
+      "teleios_p_over": 0.4564,
+      "teleios_p_over_raw": 0.3128
      },
      "pra": {
-      "line": 19.5,
-      "market_p_over": 0.545,
-      "teleios_p_over": 0.5671,
-      "teleios_p_over_raw": 0.5591
+      "line": 24.5,
+      "market_p_over": 0.585,
+      "teleios_p_over": 0.5657,
+      "teleios_p_over_raw": 0.5574
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.385,
-      "teleios_p_over": 0.414,
-      "teleios_p_over_raw": 0.3845
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.5624,
+      "teleios_p_over_raw": 0.5685
      },
      "reb": {
       "line": 5.5,
-      "market_p_over": 0.445,
-      "teleios_p_over": 0.4719,
-      "teleios_p_over_raw": 0.4118
+      "market_p_over": 0.55,
+      "teleios_p_over": 0.5486,
+      "teleios_p_over_raw": 0.5069
      }
     },
-    "minutes": 24.4,
+    "minutes": 26.4,
     "opp": "GSW",
     "pid": 5082206,
     "player": "Brayden Burries",
     "proj": {
-     "ast": 3.2,
-     "blk": 0.13,
-     "fg3m": 1.05,
-     "pra": 20.68,
-     "pts": 12.68,
-     "reb": 5.2,
-     "stl": 1.06,
-     "tov": 1.44
+     "ast": 3.83,
+     "blk": 0.14,
+     "fg3m": 1.27,
+     "pra": 25.78,
+     "pts": 15.69,
+     "reb": 5.86,
+     "stl": 1.14,
+     "tov": 1.54
     },
     "proj_raw": {
-     "ast": 3.25,
-     "fg3m": 1.25,
-     "pra": 21.94,
-     "pts": 13.16,
-     "reb": 5.53
+     "ast": 3.47,
+     "fg3m": 1.34,
+     "pra": 23.47,
+     "pts": 14.08,
+     "reb": 5.91
     },
     "questionable": false,
     "range50": {
      "ast": [
       2.0,
-      4.0
+      5.0
      ],
      "blk": [
       0.0,
@@ -26596,16 +26618,16 @@
       2.0
      ],
      "pra": [
-      15.3,
-      26.0
+      19.8,
+      31.8
      ],
      "pts": [
-      8.5,
-      16.9
+      11.0,
+      20.3
      ],
      "reb": [
-      3.0,
-      7.0
+      4.0,
+      8.0
      ],
      "stl": [
       0.0,
@@ -26619,27 +26641,27 @@
     "range80": {
      "ast": [
       1.0,
-      6.0
+      7.0
      ],
      "blk": [
       0.0,
-      0.0
+      1.0
      ],
      "fg3m": [
       0.0,
       3.0
      ],
      "pra": [
-      10.5,
-      30.9
+      14.4,
+      37.1
      ],
      "pts": [
-      4.7,
-      20.6
+      6.9,
+      24.5
      ],
      "reb": [
       2.0,
-      9.0
+      10.0
      ],
      "stl": [
       0.0,
@@ -26666,61 +26688,61 @@
     "market": {
      "ast": {
       "line": 5.5,
-      "market_p_over": 0.395,
-      "teleios_p_over": 0.4379,
-      "teleios_p_over_raw": 0.3365
+      "market_p_over": 0.48,
+      "teleios_p_over": 0.5058,
+      "teleios_p_over_raw": 0.4163
      },
      "fg3m": {
-      "line": 1.5,
-      "market_p_over": 0.585,
-      "teleios_p_over": 0.5767,
-      "teleios_p_over_raw": 0.4543
+      "line": 2.5,
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.4399,
+      "teleios_p_over_raw": 0.2952
      },
      "pra": {
       "line": 24.5,
-      "market_p_over": 0.475,
-      "teleios_p_over": 0.4731,
-      "teleios_p_over_raw": 0.4419
+      "market_p_over": 0.605,
+      "teleios_p_over": 0.5674,
+      "teleios_p_over_raw": 0.5596
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.495,
-      "teleios_p_over": 0.4834,
-      "teleios_p_over_raw": 0.47
+      "market_p_over": 0.63,
+      "teleios_p_over": 0.5764,
+      "teleios_p_over_raw": 0.5858
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.545,
-      "teleios_p_over": 0.5345,
-      "teleios_p_over_raw": 0.4891
+      "market_p_over": 0.585,
+      "teleios_p_over": 0.5665,
+      "teleios_p_over_raw": 0.5294
      }
     },
-    "minutes": 24.2,
+    "minutes": 26.1,
     "opp": "GSW",
     "pid": 4591725,
     "player": "Ryan Rollins",
     "proj": {
-     "ast": 4.69,
-     "blk": 0.31,
-     "fg3m": 1.87,
-     "pra": 23.27,
-     "pts": 14.01,
-     "reb": 3.74,
-     "stl": 1.13,
-     "tov": 2.24
+     "ast": 5.23,
+     "blk": 0.33,
+     "fg3m": 1.93,
+     "pra": 25.83,
+     "pts": 16.01,
+     "reb": 3.97,
+     "stl": 1.21,
+     "tov": 2.39
     },
     "proj_raw": {
-     "ast": 4.42,
-     "fg3m": 1.82,
-     "pra": 20.51,
-     "pts": 12.4,
-     "reb": 3.7
+     "ast": 4.73,
+     "fg3m": 1.95,
+     "pra": 21.94,
+     "pts": 13.26,
+     "reb": 3.96
     },
     "questionable": false,
     "range50": {
      "ast": [
       3.0,
-      6.0
+      7.0
      ],
      "blk": [
       0.0,
@@ -26731,12 +26753,12 @@
       3.0
      ],
      "pra": [
-      17.6,
-      28.9
+      19.8,
+      31.8
      ],
      "pts": [
-      9.6,
-      18.4
+      11.3,
+      20.7
      ],
      "reb": [
       2.0,
@@ -26754,7 +26776,7 @@
     "range80": {
      "ast": [
       2.0,
-      8.0
+      9.0
      ],
      "blk": [
       0.0,
@@ -26765,12 +26787,12 @@
       5.0
      ],
      "pra": [
-      12.5,
-      34.1
+      14.5,
+      37.2
      ],
      "pts": [
-      5.7,
-      22.4
+      7.1,
+      24.9
      ],
      "reb": [
       1.0,
@@ -26798,115 +26820,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 22.8,
-    "opp": "MIL",
-    "pid": 4066436,
-    "player": "De'Anthony Melton",
-    "proj": {
-     "ast": 3.35,
-     "blk": 0.59,
-     "fg3m": 2.19,
-     "pra": 18.13,
-     "pts": 10.97,
-     "reb": 3.81,
-     "stl": 1.28,
-     "tov": 1.72
-    },
-    "questionable": true,
-    "range50": {
-     "ast": [
-      2.0,
-      5.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      1.0,
-      3.0
-     ],
-     "pra": [
-      13.1,
-      23.1
-     ],
-     "pts": [
-      7.1,
-      14.9
-     ],
-     "reb": [
-      2.0,
-      5.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      3.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      1.0,
-      6.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      5.0
-     ],
-     "pra": [
-      8.6,
-      27.7
-     ],
-     "pts": [
-      3.6,
-      18.4
-     ],
-     "reb": [
-      1.0,
-      7.0
-     ],
-     "stl": [
-      0.0,
-      3.0
-     ],
-     "tov": [
-      0.0,
-      4.0
-     ]
-    },
-    "season_avg": {
-     "ast": 3.17,
-     "blk": 0.58,
-     "fg3m": 2.25,
-     "pra": 16.92,
-     "pts": 10.0,
-     "reb": 3.75,
-     "stl": 1.54,
-     "tov": 1.88
-    },
-    "team": "GSW"
-   },
-   {
-    "minutes": 21.7,
+    "minutes": 23.1,
     "opp": "MIL",
     "pid": 4997536,
     "player": "Gui Santos",
     "proj": {
-     "ast": 2.54,
-     "blk": 0.31,
-     "fg3m": 1.14,
-     "pra": 16.81,
-     "pts": 10.21,
-     "reb": 4.06,
-     "stl": 0.81,
-     "tov": 1.33
+     "ast": 2.69,
+     "blk": 0.33,
+     "fg3m": 1.21,
+     "pra": 17.79,
+     "pts": 10.8,
+     "reb": 4.29,
+     "stl": 0.86,
+     "tov": 1.41
     },
     "questionable": true,
     "range50": {
@@ -26923,16 +26849,16 @@
       2.0
      ],
      "pra": [
-      12.0,
-      21.6
+      12.8,
+      22.7
      ],
      "pts": [
-      6.5,
-      14.0
+      6.9,
+      14.7
      ],
      "reb": [
-      2.0,
-      5.0
+      3.0,
+      6.0
      ],
      "stl": [
       0.0,
@@ -26957,16 +26883,16 @@
       3.0
      ],
      "pra": [
-      7.6,
-      26.0
+      8.4,
+      27.2
      ],
      "pts": [
-      3.1,
-      17.3
+      3.5,
+      18.1
      ],
      "reb": [
       1.0,
-      7.0
+      8.0
      ],
      "stl": [
       0.0,
@@ -26974,7 +26900,7 @@
      ],
      "tov": [
       0.0,
-      3.0
+      4.0
      ]
     },
     "season_avg": {
@@ -26990,25 +26916,25 @@
     "team": "GSW"
    },
    {
-    "minutes": 19.5,
+    "minutes": 21.1,
     "opp": "GSW",
     "pid": 4397233,
     "player": "Pete Nance",
     "proj": {
-     "ast": 1.59,
-     "blk": 0.34,
-     "fg3m": 1.3,
-     "pra": 10.82,
-     "pts": 6.32,
-     "reb": 2.91,
-     "stl": 0.62,
-     "tov": 0.73
+     "ast": 1.7,
+     "blk": 0.36,
+     "fg3m": 1.39,
+     "pra": 11.58,
+     "pts": 6.76,
+     "reb": 3.12,
+     "stl": 0.67,
+     "tov": 0.78
     },
     "questionable": false,
     "range50": {
      "ast": [
-      0.0,
-      2.0
+      1.0,
+      3.0
      ],
      "blk": [
       0.0,
@@ -27019,15 +26945,15 @@
       2.0
      ],
      "pra": [
-      6.9,
-      14.7
+      7.6,
+      15.6
      ],
      "pts": [
-      3.4,
-      9.3
+      3.7,
+      9.8
      ],
      "reb": [
-      1.0,
+      2.0,
       4.0
      ],
      "stl": [
@@ -27053,12 +26979,12 @@
       4.0
      ],
      "pra": [
-      3.5,
-      18.2
+      4.0,
+      19.2
      ],
      "pts": [
-      0.7,
-      11.9
+      1.0,
+      12.6
      ],
      "reb": [
       1.0,
@@ -27089,34 +27015,34 @@
     "market": {
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.555,
-      "teleios_p_over": 0.5531,
-      "teleios_p_over_raw": 0.5569
+      "market_p_over": 0.54,
+      "teleios_p_over": 0.5509,
+      "teleios_p_over_raw": 0.5542
      },
      "reb": {
       "line": 7.5,
-      "market_p_over": 0.52,
-      "teleios_p_over": 0.52,
-      "teleios_p_over_raw": 0.471
+      "market_p_over": 0.515,
+      "teleios_p_over": 0.5248,
+      "teleios_p_over_raw": 0.477
      }
     },
-    "minutes": 19.3,
+    "minutes": 20.6,
     "opp": "MIL",
     "pid": 4397886,
     "player": "Charles Bassey",
     "proj": {
-     "ast": 1.39,
-     "blk": 0.94,
-     "fg3m": 0.02,
-     "pra": 19.12,
-     "pts": 10.3,
-     "reb": 7.58,
-     "stl": 0.66,
-     "tov": 1.31
+     "ast": 1.47,
+     "blk": 0.99,
+     "fg3m": 0.03,
+     "pra": 20.24,
+     "pts": 10.26,
+     "reb": 7.63,
+     "stl": 0.7,
+     "tov": 1.39
     },
     "proj_raw": {
-     "pts": 10.51,
-     "reb": 7.22
+     "pts": 11.13,
+     "reb": 7.64
     },
     "questionable": false,
     "range50": {
@@ -27126,19 +27052,19 @@
      ],
      "blk": [
       0.0,
-      1.0
+      2.0
      ],
      "fg3m": [
       0.0,
       0.0
      ],
      "pra": [
-      14.0,
-      24.3
+      14.9,
+      25.5
      ],
      "pts": [
       6.5,
-      14.1
+      14.0
      ],
      "reb": [
       5.0,
@@ -27167,12 +27093,12 @@
       0.0
      ],
      "pra": [
-      9.3,
-      28.9
+      10.2,
+      30.3
      ],
      "pts": [
       3.1,
-      17.5
+      17.4
      ],
      "reb": [
       4.0,
@@ -27203,61 +27129,61 @@
     "market": {
      "ast": {
       "line": 3.5,
-      "market_p_over": 0.465,
-      "teleios_p_over": 0.4872,
-      "teleios_p_over_raw": 0.3939
+      "market_p_over": 0.51,
+      "teleios_p_over": 0.5242,
+      "teleios_p_over_raw": 0.4387
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.375,
-      "teleios_p_over": 0.3736,
-      "teleios_p_over_raw": 0.2291
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.418,
+      "teleios_p_over_raw": 0.2726
      },
      "pra": {
       "line": 14.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.5194,
-      "teleios_p_over_raw": 0.4994
+      "market_p_over": 0.605,
+      "teleios_p_over": 0.5709,
+      "teleios_p_over_raw": 0.564
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.395,
-      "teleios_p_over": 0.3937,
-      "teleios_p_over_raw": 0.3598
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4305,
+      "teleios_p_over_raw": 0.4046
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.495,
-      "teleios_p_over": 0.4703,
-      "teleios_p_over_raw": 0.4099
+      "market_p_over": 0.525,
+      "teleios_p_over": 0.4963,
+      "teleios_p_over_raw": 0.4417
      }
     },
-    "minutes": 17.3,
+    "minutes": 18.7,
     "opp": "GSW",
     "pid": 4997526,
     "player": "Ousmane Dieng",
     "proj": {
-     "ast": 3.23,
-     "blk": 0.31,
-     "fg3m": 0.94,
-     "pra": 14.49,
-     "pts": 7.76,
-     "reb": 3.31,
-     "stl": 0.58,
-     "tov": 1.0
+     "ast": 3.47,
+     "blk": 0.33,
+     "fg3m": 1.11,
+     "pra": 15.61,
+     "pts": 8.29,
+     "reb": 3.48,
+     "stl": 0.62,
+     "tov": 1.07
     },
     "proj_raw": {
-     "ast": 2.94,
-     "fg3m": 1.01,
-     "pra": 12.13,
-     "pts": 6.51,
-     "reb": 2.68
+     "ast": 3.14,
+     "fg3m": 1.08,
+     "pra": 12.98,
+     "pts": 6.97,
+     "reb": 2.86
     },
     "questionable": false,
     "range50": {
      "ast": [
       2.0,
-      4.0
+      5.0
      ],
      "blk": [
       0.0,
@@ -27265,15 +27191,15 @@
      ],
      "fg3m": [
       0.0,
-      1.0
+      2.0
      ],
      "pra": [
-      10.0,
-      19.0
+      11.0,
+      20.3
      ],
      "pts": [
-      4.5,
-      11.0
+      4.9,
+      11.7
      ],
      "reb": [
       2.0,
@@ -27302,12 +27228,12 @@
       3.0
      ],
      "pra": [
-      6.0,
-      23.0
+      6.8,
+      24.4
      ],
      "pts": [
-      1.5,
-      14.0
+      1.9,
+      14.7
      ],
      "reb": [
       1.0,
@@ -27335,19 +27261,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 16.9,
+    "minutes": 18.2,
     "opp": "GSW",
     "pid": 4697268,
     "player": "Kam Jones",
     "proj": {
-     "ast": 3.61,
+     "ast": 3.87,
      "blk": 0.03,
-     "fg3m": 0.66,
-     "pra": 10.19,
-     "pts": 4.8,
-     "reb": 1.78,
-     "stl": 0.63,
-     "tov": 1.01
+     "fg3m": 0.71,
+     "pra": 10.9,
+     "pts": 5.13,
+     "reb": 1.9,
+     "stl": 0.68,
+     "tov": 1.08
     },
     "questionable": false,
     "range50": {
@@ -27364,12 +27290,12 @@
       1.0
      ],
      "pra": [
-      6.4,
-      13.9
+      7.0,
+      14.8
      ],
      "pts": [
-      2.2,
-      7.4
+      2.5,
+      7.8
      ],
      "reb": [
       1.0,
@@ -27398,12 +27324,12 @@
       2.0
      ],
      "pra": [
-      3.1,
-      17.3
+      3.5,
+      18.3
      ],
      "pts": [
-      0.0,
-      9.7
+      0.1,
+      10.2
      ],
      "reb": [
       0.0,
@@ -27422,19 +27348,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 15.6,
+    "minutes": 16.8,
     "opp": "GSW",
     "pid": 4397475,
     "player": "AJ Green",
     "proj": {
-     "ast": 1.31,
-     "blk": 0.1,
-     "fg3m": 1.8,
-     "pra": 9.43,
-     "pts": 6.55,
-     "reb": 1.57,
-     "stl": 0.4,
-     "tov": 0.54
+     "ast": 1.4,
+     "blk": 0.11,
+     "fg3m": 1.92,
+     "pra": 10.09,
+     "pts": 7.0,
+     "reb": 1.68,
+     "stl": 0.43,
+     "tov": 0.58
     },
     "questionable": false,
     "range50": {
@@ -27451,15 +27377,15 @@
       3.0
      ],
      "pra": [
-      5.8,
-      13.0
+      6.3,
+      13.8
      ],
      "pts": [
-      3.5,
-      9.5
+      3.9,
+      10.1
      ],
      "reb": [
-      0.0,
+      1.0,
       2.0
      ],
      "stl": [
@@ -27482,15 +27408,15 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      5.0
      ],
      "pra": [
-      2.6,
-      16.3
+      3.0,
+      17.2
      ],
      "pts": [
-      0.8,
-      12.3
+      1.1,
+      12.9
      ],
      "reb": [
       0.0,
@@ -27518,19 +27444,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 15.5,
+    "minutes": 16.5,
     "opp": "MIL",
     "pid": 2990969,
     "player": "Georges Niang",
     "proj": {
-     "ast": 1.22,
-     "blk": 0.11,
-     "fg3m": 1.32,
-     "pra": 9.8,
-     "pts": 6.28,
-     "reb": 2.3,
-     "stl": 0.46,
-     "tov": 0.77
+     "ast": 1.29,
+     "blk": 0.12,
+     "fg3m": 1.4,
+     "pra": 10.37,
+     "pts": 6.64,
+     "reb": 2.44,
+     "stl": 0.48,
+     "tov": 0.82
     },
     "questionable": false,
     "range50": {
@@ -27547,12 +27473,12 @@
       2.0
      ],
      "pra": [
-      6.1,
-      13.5
+      6.6,
+      14.2
      ],
      "pts": [
-      3.3,
-      9.2
+      3.6,
+      9.7
      ],
      "reb": [
       1.0,
@@ -27581,12 +27507,12 @@
       4.0
      ],
      "pra": [
-      2.8,
-      16.8
+      3.2,
+      17.6
      ],
      "pts": [
-      0.7,
-      11.9
+      0.9,
+      12.4
      ],
      "reb": [
       0.0,
@@ -27614,19 +27540,19 @@
     "team": "GSW"
    },
    {
-    "minutes": 15.2,
+    "minutes": 16.2,
     "opp": "MIL",
     "pid": 3134903,
     "player": "Gary Payton II",
     "proj": {
-     "ast": 1.24,
-     "blk": 0.18,
-     "fg3m": 0.51,
-     "pra": 10.32,
-     "pts": 6.33,
-     "reb": 2.74,
-     "stl": 0.77,
-     "tov": 0.79
+     "ast": 1.32,
+     "blk": 0.19,
+     "fg3m": 0.54,
+     "pra": 10.92,
+     "pts": 6.7,
+     "reb": 2.9,
+     "stl": 0.81,
+     "tov": 0.84
     },
     "questionable": false,
     "range50": {
@@ -27643,12 +27569,12 @@
       1.0
      ],
      "pra": [
-      6.5,
-      14.1
+      7.0,
+      14.8
      ],
      "pts": [
-      3.4,
-      9.3
+      3.7,
+      9.7
      ],
      "reb": [
       1.0,
@@ -27677,16 +27603,16 @@
       2.0
      ],
      "pra": [
-      3.1,
-      17.5
+      3.5,
+      18.3
      ],
      "pts": [
-      0.7,
-      11.9
+      0.9,
+      12.5
      ],
      "reb": [
       1.0,
-      5.0
+      6.0
      ],
      "stl": [
       0.0,
@@ -27710,19 +27636,19 @@
     "team": "GSW"
    },
    {
-    "minutes": 15.1,
+    "minutes": 16.1,
     "opp": "MIL",
     "pid": 4897262,
     "player": "Will Richard",
     "proj": {
-     "ast": 1.06,
-     "blk": 0.18,
-     "fg3m": 0.86,
-     "pra": 8.26,
-     "pts": 5.18,
-     "reb": 2.02,
-     "stl": 0.7,
-     "tov": 0.55
+     "ast": 1.12,
+     "blk": 0.19,
+     "fg3m": 0.91,
+     "pra": 8.74,
+     "pts": 5.48,
+     "reb": 2.14,
+     "stl": 0.74,
+     "tov": 0.58
     },
     "questionable": false,
     "range50": {
@@ -27739,12 +27665,12 @@
       1.0
      ],
      "pra": [
-      4.9,
-      11.6
+      5.3,
+      12.2
      ],
      "pts": [
-      2.5,
-      7.8
+      2.7,
+      8.2
      ],
      "reb": [
       1.0,
@@ -27773,12 +27699,12 @@
       3.0
      ],
      "pra": [
-      1.8,
-      14.7
+      2.1,
+      15.4
      ],
      "pts": [
-      0.1,
-      10.3
+      0.3,
+      10.7
      ],
      "reb": [
       0.0,
@@ -27806,19 +27732,19 @@
     "team": "GSW"
    },
    {
-    "minutes": 15.0,
+    "minutes": 16.0,
     "opp": "MIL",
     "pid": 3213,
     "player": "Al Horford",
     "proj": {
-     "ast": 1.94,
-     "blk": 0.88,
-     "fg3m": 1.11,
-     "pra": 10.36,
-     "pts": 4.85,
-     "reb": 3.57,
-     "stl": 0.48,
-     "tov": 0.5
+     "ast": 2.06,
+     "blk": 0.93,
+     "fg3m": 1.17,
+     "pra": 10.97,
+     "pts": 5.14,
+     "reb": 3.77,
+     "stl": 0.5,
+     "tov": 0.53
     },
     "questionable": false,
     "range50": {
@@ -27835,12 +27761,12 @@
       2.0
      ],
      "pra": [
-      6.6,
-      14.2
+      7.1,
+      14.9
      ],
      "pts": [
-      2.3,
-      7.4
+      2.5,
+      7.8
      ],
      "reb": [
       2.0,
@@ -27862,19 +27788,19 @@
      ],
      "blk": [
       0.0,
-      2.0
+      3.0
      ],
      "fg3m": [
       0.0,
       3.0
      ],
      "pra": [
-      3.2,
-      17.6
+      3.6,
+      18.4
      ],
      "pts": [
-      0.0,
-      9.8
+      0.1,
+      10.2
      ],
      "reb": [
       1.0,
@@ -27902,19 +27828,19 @@
     "team": "GSW"
    },
    {
-    "minutes": 14.8,
+    "minutes": 15.9,
     "opp": "MIL",
     "pid": 4397040,
     "player": "Brandon Williams",
     "proj": {
-     "ast": 2.27,
-     "blk": 0.36,
-     "fg3m": 0.62,
-     "pra": 14.85,
-     "pts": 10.58,
-     "reb": 2.0,
-     "stl": 0.61,
-     "tov": 1.13
+     "ast": 2.41,
+     "blk": 0.38,
+     "fg3m": 0.65,
+     "pra": 15.71,
+     "pts": 11.19,
+     "reb": 2.12,
+     "stl": 0.64,
+     "tov": 1.2
     },
     "questionable": false,
     "range50": {
@@ -27924,19 +27850,19 @@
      ],
      "blk": [
       0.0,
-      0.0
+      1.0
      ],
      "fg3m": [
       0.0,
       1.0
      ],
      "pra": [
-      10.3,
-      19.4
+      11.0,
+      20.4
      ],
      "pts": [
-      6.8,
-      14.4
+      7.3,
+      15.1
      ],
      "reb": [
       1.0,
@@ -27965,12 +27891,12 @@
       2.0
      ],
      "pra": [
-      6.2,
-      23.5
+      6.8,
+      24.6
      ],
      "pts": [
-      3.3,
-      17.8
+      3.7,
+      18.7
      ],
      "reb": [
       0.0,
@@ -27998,19 +27924,19 @@
     "team": "GSW"
    },
    {
-    "minutes": 13.8,
+    "minutes": 14.9,
     "opp": "GSW",
     "pid": 4277843,
     "player": "Gary Trent Jr.",
     "proj": {
-     "ast": 0.76,
+     "ast": 0.82,
      "blk": 0.02,
-     "fg3m": 1.35,
-     "pra": 7.8,
-     "pts": 6.23,
-     "reb": 0.81,
-     "stl": 0.56,
-     "tov": 0.42
+     "fg3m": 1.45,
+     "pra": 8.34,
+     "pts": 6.66,
+     "reb": 0.86,
+     "stl": 0.6,
+     "tov": 0.44
     },
     "questionable": false,
     "range50": {
@@ -28027,12 +27953,12 @@
       2.0
      ],
      "pra": [
-      4.5,
-      11.1
+      4.9,
+      11.7
      ],
      "pts": [
-      3.3,
-      9.2
+      3.6,
+      9.7
      ],
      "reb": [
       0.0,
@@ -28061,12 +27987,12 @@
       4.0
      ],
      "pra": [
-      1.6,
-      14.0
+      1.9,
+      14.8
      ],
      "pts": [
-      0.7,
-      11.8
+      0.9,
+      12.4
      ],
      "reb": [
       0.0,
@@ -28078,7 +28004,7 @@
      ],
      "tov": [
       0.0,
-      1.0
+      2.0
      ]
     },
     "season_avg": {
@@ -28094,19 +28020,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 12.2,
+    "minutes": 13.2,
     "opp": "GSW",
     "pid": 4397114,
     "player": "Cormac Ryan",
     "proj": {
-     "ast": 0.99,
-     "blk": 0.12,
-     "fg3m": 1.58,
-     "pra": 10.48,
-     "pts": 7.98,
-     "reb": 1.51,
-     "stl": 0.5,
-     "tov": 0.85
+     "ast": 1.06,
+     "blk": 0.13,
+     "fg3m": 1.69,
+     "pra": 11.21,
+     "pts": 8.53,
+     "reb": 1.62,
+     "stl": 0.54,
+     "tov": 0.9
     },
     "questionable": false,
     "range50": {
@@ -28120,18 +28046,18 @@
      ],
      "fg3m": [
       0.0,
-      2.0
+      3.0
      ],
      "pra": [
-      6.7,
-      14.3
+      7.3,
+      15.1
      ],
      "pts": [
-      4.7,
-      11.3
+      5.1,
+      12.0
      ],
      "reb": [
-      0.0,
+      1.0,
       2.0
      ],
      "stl": [
@@ -28157,16 +28083,16 @@
       4.0
      ],
      "pra": [
-      3.2,
-      17.7
+      3.7,
+      18.7
      ],
      "pts": [
-      1.7,
-      14.3
+      2.0,
+      15.0
      ],
      "reb": [
       0.0,
-      3.0
+      4.0
      ],
      "stl": [
       0.0,
@@ -28174,7 +28100,7 @@
      ],
      "tov": [
       0.0,
-      2.0
+      3.0
      ]
     },
     "season_avg": {
@@ -28190,19 +28116,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 12.1,
+    "minutes": 13.1,
     "opp": "GSW",
     "pid": 5214640,
     "player": "Kasparas Jakucionis",
     "proj": {
-     "ast": 2.2,
-     "blk": 0.05,
-     "fg3m": 0.75,
-     "pra": 9.81,
-     "pts": 5.83,
-     "reb": 1.79,
-     "stl": 0.5,
-     "tov": 0.94
+     "ast": 2.35,
+     "blk": 0.06,
+     "fg3m": 0.81,
+     "pra": 10.5,
+     "pts": 6.24,
+     "reb": 1.91,
+     "stl": 0.53,
+     "tov": 1.0
     },
     "questionable": false,
     "range50": {
@@ -28219,12 +28145,12 @@
       1.0
      ],
      "pra": [
-      6.1,
-      13.5
+      6.7,
+      14.3
      ],
      "pts": [
-      3.0,
-      8.7
+      3.3,
+      9.2
      ],
      "reb": [
       1.0,
@@ -28236,7 +28162,7 @@
      ],
      "tov": [
       0.0,
-      1.0
+      2.0
      ]
     },
     "range80": {
@@ -28253,12 +28179,12 @@
       2.0
      ],
      "pra": [
-      2.8,
-      16.8
+      3.3,
+      17.7
      ],
      "pts": [
-      0.4,
-      11.2
+      0.7,
+      11.8
      ],
      "reb": [
       0.0,
@@ -28286,19 +28212,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 10.6,
+    "minutes": 11.5,
     "opp": "GSW",
     "pid": 4277922,
     "player": "Jericho Sims",
     "proj": {
-     "ast": 0.9,
-     "blk": 0.1,
+     "ast": 0.96,
+     "blk": 0.11,
      "fg3m": 0.01,
-     "pra": 5.8,
-     "pts": 2.3,
-     "reb": 2.61,
-     "stl": 0.33,
-     "tov": 0.61
+     "pra": 6.21,
+     "pts": 2.46,
+     "reb": 2.79,
+     "stl": 0.35,
+     "tov": 0.66
     },
     "questionable": false,
     "range50": {
@@ -28315,12 +28241,12 @@
       0.0
      ],
      "pra": [
-      3.0,
-      8.6
+      3.3,
+      9.1
      ],
      "pts": [
-      0.5,
-      4.1
+      0.6,
+      4.3
      ],
      "reb": [
       1.0,
@@ -28338,7 +28264,7 @@
     "range80": {
      "ast": [
       0.0,
-      2.0
+      3.0
      ],
      "blk": [
       0.0,
@@ -28349,15 +28275,15 @@
       0.0
      ],
      "pra": [
-      0.4,
-      11.2
+      0.6,
+      11.8
      ],
      "pts": [
       0.0,
-      5.7
+      6.0
      ],
      "reb": [
-      0.0,
+      1.0,
       5.0
      ],
      "stl": [
@@ -28382,19 +28308,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 10.3,
+    "minutes": 11.0,
     "opp": "MIL",
     "pid": 4433149,
     "player": "LJ Cryer",
     "proj": {
-     "ast": 1.26,
+     "ast": 1.34,
      "blk": 0.01,
-     "fg3m": 1.56,
-     "pra": 8.36,
-     "pts": 6.31,
-     "reb": 0.79,
-     "stl": 0.33,
-     "tov": 0.33
+     "fg3m": 1.65,
+     "pra": 8.85,
+     "pts": 6.67,
+     "reb": 0.84,
+     "stl": 0.35,
+     "tov": 0.35
     },
     "questionable": false,
     "range50": {
@@ -28411,12 +28337,12 @@
       2.0
      ],
      "pra": [
-      5.0,
-      11.8
+      5.3,
+      12.3
      ],
      "pts": [
-      3.4,
-      9.3
+      3.6,
+      9.7
      ],
      "reb": [
       0.0,
@@ -28445,12 +28371,12 @@
       4.0
      ],
      "pra": [
-      1.9,
-      14.8
+      2.2,
+      15.5
      ],
      "pts": [
-      0.7,
-      11.9
+      0.9,
+      12.4
      ],
      "reb": [
       0.0,
@@ -28478,19 +28404,19 @@
     "team": "GSW"
    },
    {
-    "minutes": 9.8,
+    "minutes": 10.6,
     "opp": "GSW",
     "pid": 5214989,
     "player": "Bogoljub Markovic",
     "proj": {
-     "ast": 0.87,
-     "blk": 0.09,
-     "fg3m": 0.21,
-     "pra": 5.46,
-     "pts": 2.53,
-     "reb": 2.06,
-     "stl": 0.39,
-     "tov": 0.39
+     "ast": 0.93,
+     "blk": 0.1,
+     "fg3m": 0.23,
+     "pra": 5.84,
+     "pts": 2.71,
+     "reb": 2.2,
+     "stl": 0.41,
+     "tov": 0.42
     },
     "questionable": false,
     "range50": {
@@ -28507,12 +28433,12 @@
       0.0
      ],
      "pra": [
-      2.7,
-      8.2
+      3.0,
+      8.7
      ],
      "pts": [
-      0.7,
-      4.4
+      0.8,
+      4.6
      ],
      "reb": [
       1.0,
@@ -28520,7 +28446,7 @@
      ],
      "stl": [
       0.0,
-      0.0
+      1.0
      ],
      "tov": [
       0.0,
@@ -28541,16 +28467,16 @@
       1.0
      ],
      "pra": [
-      0.2,
-      10.7
+      0.4,
+      11.2
      ],
      "pts": [
       0.0,
-      6.1
+      6.4
      ],
      "reb": [
       0.0,
-      4.0
+      5.0
      ],
      "stl": [
       0.0,
@@ -28574,19 +28500,19 @@
     "team": "MIL"
    },
    {
-    "minutes": 5.7,
+    "minutes": 6.1,
     "opp": "MIL",
     "pid": 4703396,
     "player": "Graham Ike",
     "proj": {
-     "ast": 0.75,
-     "blk": 0.27,
-     "fg3m": 0.23,
-     "pra": 4.77,
-     "pts": 2.57,
-     "reb": 1.45,
-     "stl": 0.23,
-     "tov": 0.34
+     "ast": 0.79,
+     "blk": 0.29,
+     "fg3m": 0.25,
+     "pra": 5.05,
+     "pts": 2.72,
+     "reb": 1.53,
+     "stl": 0.24,
+     "tov": 0.36
     },
     "questionable": false,
     "range50": {
@@ -28603,12 +28529,12 @@
       0.0
      ],
      "pra": [
-      2.2,
-      7.3
+      2.4,
+      7.7
      ],
      "pts": [
-      0.7,
-      4.5
+      0.8,
+      4.7
      ],
      "reb": [
       0.0,
@@ -28638,11 +28564,11 @@
      ],
      "pra": [
       0.0,
-      9.7
+      10.1
      ],
      "pts": [
       0.0,
-      6.2
+      6.4
      ],
      "reb": [
       0.0,
@@ -28670,19 +28596,19 @@
     "team": "GSW"
    },
    {
-    "minutes": 5.1,
+    "minutes": 5.5,
     "opp": "MIL",
     "pid": 4897449,
     "player": "Malevy Leons",
     "proj": {
-     "ast": 0.4,
-     "blk": 0.23,
-     "fg3m": 0.13,
-     "pra": 2.96,
-     "pts": 1.51,
-     "reb": 1.04,
-     "stl": 0.22,
-     "tov": 0.17
+     "ast": 0.43,
+     "blk": 0.24,
+     "fg3m": 0.14,
+     "pra": 3.13,
+     "pts": 1.6,
+     "reb": 1.1,
+     "stl": 0.23,
+     "tov": 0.18
     },
     "questionable": false,
     "range50": {
@@ -28699,12 +28625,12 @@
       0.0
      ],
      "pra": [
-      0.9,
-      5.0
+      1.0,
+      5.2
      ],
      "pts": [
       0.1,
-      3.0
+      3.1
      ],
      "reb": [
       0.0,
@@ -28734,11 +28660,11 @@
      ],
      "pra": [
       0.0,
-      6.8
+      7.1
      ],
      "pts": [
       0.0,
-      4.2
+      4.4
      ],
      "reb": [
       0.0,
@@ -28771,7 +28697,7 @@
  "401910158": {
   "away": "IND",
   "date": "2026-12-20",
-  "frozen_at": "2026-12-20 19:58 UTC",
+  "frozen_at": "2026-12-21 00:21 UTC",
   "game_id": 401910158,
   "home": "LAC",
   "locked": false,
@@ -28779,62 +28705,62 @@
    {
     "market": {
      "ast": {
-      "line": 7.5,
-      "market_p_over": 0.395,
-      "teleios_p_over": 0.4635,
-      "teleios_p_over_raw": 0.3659
+      "line": 5.5,
+      "market_p_over": 0.615,
+      "teleios_p_over": 0.6446,
+      "teleios_p_over_raw": 0.5928
      },
      "fg3m": {
       "line": 2.5,
-      "market_p_over": 0.455,
-      "teleios_p_over": 0.5124,
-      "teleios_p_over_raw": 0.3759
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4999,
+      "teleios_p_over_raw": 0.3614
      },
      "pra": {
       "line": 29.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.5401,
-      "teleios_p_over_raw": 0.5254
+      "market_p_over": 0.43,
+      "teleios_p_over": 0.4792,
+      "teleios_p_over_raw": 0.4494
      },
      "pts": {
       "line": 19.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.5388,
-      "teleios_p_over_raw": 0.5391
+      "market_p_over": 0.445,
+      "teleios_p_over": 0.4821,
+      "teleios_p_over_raw": 0.4684
      },
      "reb": {
       "line": 1.5,
-      "market_p_over": 0.725,
-      "teleios_p_over": 0.6496,
-      "teleios_p_over_raw": 0.6351
+      "market_p_over": 0.715,
+      "teleios_p_over": 0.6429,
+      "teleios_p_over_raw": 0.6266
      }
     },
-    "minutes": 32.5,
+    "minutes": 33.0,
     "opp": "IND",
     "pid": 4396907,
     "player": "Darius Garland",
     "proj": {
-     "ast": 6.73,
+     "ast": 6.49,
      "blk": 0.22,
-     "fg3m": 2.37,
-     "pra": 30.11,
-     "pts": 20.27,
-     "reb": 2.36,
+     "fg3m": 2.29,
+     "pra": 28.32,
+     "pts": 18.9,
+     "reb": 2.32,
      "stl": 0.95,
-     "tov": 3.54
+     "tov": 3.55
     },
     "proj_raw": {
-     "ast": 7.14,
-     "fg3m": 2.69,
-     "pra": 30.18,
-     "pts": 20.66,
-     "reb": 2.38
+     "ast": 7.17,
+     "fg3m": 2.7,
+     "pra": 30.3,
+     "pts": 20.74,
+     "reb": 2.39
     },
     "questionable": false,
     "range50": {
      "ast": [
-      5.0,
-      9.0
+      4.0,
+      8.0
      ],
      "blk": [
       0.0,
@@ -28845,12 +28771,12 @@
       3.0
      ],
      "pra": [
-      23.7,
-      36.6
+      22.1,
+      34.6
      ],
      "pts": [
-      15.0,
-      25.6
+      13.8,
+      24.0
      ],
      "reb": [
       1.0,
@@ -28879,12 +28805,12 @@
       5.0
      ],
      "pra": [
-      17.8,
-      42.4
+      16.4,
+      40.2
      ],
      "pts": [
-      10.2,
-      30.3
+      9.2,
+      28.6
      ],
      "reb": [
       0.0,
@@ -28915,55 +28841,55 @@
     "market": {
      "ast": {
       "line": 7.5,
-      "market_p_over": 0.545,
-      "teleios_p_over": 0.5715,
-      "teleios_p_over_raw": 0.498
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5618,
+      "teleios_p_over_raw": 0.4858
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.525,
-      "teleios_p_over": 0.5403,
-      "teleios_p_over_raw": 0.4091
+      "teleios_p_over": 0.5384,
+      "teleios_p_over_raw": 0.4068
      },
      "pra": {
       "line": 24.5,
-      "market_p_over": 0.485,
-      "teleios_p_over": 0.5042,
-      "teleios_p_over_raw": 0.4804
+      "market_p_over": 0.48,
+      "teleios_p_over": 0.4973,
+      "teleios_p_over_raw": 0.472
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.41,
-      "teleios_p_over": 0.4355,
-      "teleios_p_over_raw": 0.4108
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.4291,
+      "teleios_p_over_raw": 0.4029
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.385,
-      "teleios_p_over": 0.394,
-      "teleios_p_over_raw": 0.3202
+      "teleios_p_over": 0.3924,
+      "teleios_p_over_raw": 0.3183
      }
     },
-    "minutes": 31.3,
+    "minutes": 31.0,
     "opp": "LAC",
     "pid": 4395712,
     "player": "Andrew Nembhard",
     "proj": {
-     "ast": 7.79,
+     "ast": 7.69,
      "blk": 0.16,
-     "fg3m": 1.67,
-     "pra": 24.08,
-     "pts": 13.08,
-     "reb": 2.84,
-     "stl": 0.99,
-     "tov": 2.43
+     "fg3m": 1.66,
+     "pra": 23.9,
+     "pts": 12.96,
+     "reb": 2.83,
+     "stl": 0.97,
+     "tov": 2.38
     },
     "proj_raw": {
-     "ast": 7.48,
-     "fg3m": 1.81,
-     "pra": 23.69,
-     "pts": 13.44,
-     "reb": 2.76
+     "ast": 7.33,
+     "fg3m": 1.77,
+     "pra": 23.21,
+     "pts": 13.17,
+     "reb": 2.71
     },
     "questionable": false,
     "range50": {
@@ -28980,12 +28906,12 @@
       2.0
      ],
      "pra": [
-      18.3,
-      29.9
+      18.1,
+      29.6
      ],
      "pts": [
-      8.8,
-      17.3
+      8.7,
+      17.2
      ],
      "reb": [
       1.0,
@@ -28997,7 +28923,7 @@
      ],
      "tov": [
       1.0,
-      4.0
+      3.0
      ]
     },
     "range80": {
@@ -29014,12 +28940,12 @@
       4.0
      ],
      "pra": [
-      13.1,
-      35.1
+      13.0,
+      34.8
      ],
      "pts": [
-      5.0,
-      21.1
+      4.9,
+      21.0
      ],
      "reb": [
       1.0,
@@ -29050,55 +28976,55 @@
     "market": {
      "ast": {
       "line": 3.5,
-      "market_p_over": 0.555,
-      "teleios_p_over": 0.5787,
-      "teleios_p_over_raw": 0.5072
+      "market_p_over": 0.565,
+      "teleios_p_over": 0.5842,
+      "teleios_p_over_raw": 0.5142
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.47,
-      "teleios_p_over": 0.4855,
-      "teleios_p_over_raw": 0.3449
+      "market_p_over": 0.465,
+      "teleios_p_over": 0.4811,
+      "teleios_p_over_raw": 0.34
      },
      "pra": {
       "line": 29.5,
-      "market_p_over": 0.505,
-      "teleios_p_over": 0.5069,
-      "teleios_p_over_raw": 0.4839
+      "market_p_over": 0.465,
+      "teleios_p_over": 0.4813,
+      "teleios_p_over_raw": 0.452
      },
      "pts": {
       "line": 19.5,
-      "market_p_over": 0.505,
-      "teleios_p_over": 0.4978,
-      "teleios_p_over_raw": 0.488
+      "market_p_over": 0.475,
+      "teleios_p_over": 0.4787,
+      "teleios_p_over_raw": 0.4641
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.465,
-      "teleios_p_over": 0.4755,
-      "teleios_p_over_raw": 0.4163
+      "teleios_p_over": 0.4767,
+      "teleios_p_over_raw": 0.4177
      }
     },
-    "minutes": 29.9,
+    "minutes": 30.3,
     "opp": "IND",
     "pid": 3913176,
     "player": "Brandon Ingram",
     "proj": {
-     "ast": 3.85,
+     "ast": 3.89,
      "blk": 0.69,
-     "fg3m": 1.4,
-     "pra": 29.12,
-     "pts": 19.27,
-     "reb": 5.23,
-     "stl": 0.83,
-     "tov": 2.46
+     "fg3m": 1.38,
+     "pra": 28.38,
+     "pts": 18.82,
+     "reb": 5.24,
+     "stl": 0.84,
+     "tov": 2.47
     },
     "proj_raw": {
-     "ast": 4.0,
-     "fg3m": 1.48,
-     "pra": 27.11,
-     "pts": 17.97,
-     "reb": 5.14
+     "ast": 4.01,
+     "fg3m": 1.49,
+     "pra": 27.22,
+     "pts": 18.05,
+     "reb": 5.16
     },
     "questionable": true,
     "range50": {
@@ -29115,12 +29041,12 @@
       2.0
      ],
      "pra": [
-      22.8,
-      35.5
+      22.1,
+      34.6
      ],
      "pts": [
-      14.1,
-      24.4
+      13.7,
+      23.9
      ],
      "reb": [
       3.0,
@@ -29149,12 +29075,12 @@
       4.0
      ],
      "pra": [
-      17.1,
-      41.2
+      16.5,
+      40.3
      ],
      "pts": [
-      9.5,
-      29.1
+      9.1,
+      28.5
      ],
      "reb": [
       2.0,
@@ -29185,55 +29111,55 @@
     "market": {
      "ast": {
       "line": 1.5,
-      "market_p_over": 0.67,
-      "teleios_p_over": 0.6443,
-      "teleios_p_over_raw": 0.5923
+      "market_p_over": 0.655,
+      "teleios_p_over": 0.6337,
+      "teleios_p_over_raw": 0.5785
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.615,
-      "teleios_p_over": 0.6035,
-      "teleios_p_over_raw": 0.4888
+      "market_p_over": 0.6,
+      "teleios_p_over": 0.5937,
+      "teleios_p_over_raw": 0.476
      },
      "pra": {
       "line": 19.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.5403,
-      "teleios_p_over_raw": 0.5255
+      "market_p_over": 0.515,
+      "teleios_p_over": 0.5305,
+      "teleios_p_over_raw": 0.5134
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.465,
-      "teleios_p_over": 0.4769,
-      "teleios_p_over_raw": 0.4619
+      "market_p_over": 0.445,
+      "teleios_p_over": 0.4601,
+      "teleios_p_over_raw": 0.4411
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.595,
-      "teleios_p_over": 0.5733,
-      "teleios_p_over_raw": 0.538
+      "teleios_p_over": 0.5706,
+      "teleios_p_over_raw": 0.5346
      }
     },
-    "minutes": 29.4,
+    "minutes": 29.1,
     "opp": "LAC",
     "pid": 4396909,
     "player": "Aaron Nesmith",
     "proj": {
-     "ast": 2.19,
-     "blk": 0.35,
-     "fg3m": 2.03,
-     "pra": 20.0,
-     "pts": 13.88,
-     "reb": 4.02,
-     "stl": 0.86,
-     "tov": 1.48
+     "ast": 2.13,
+     "blk": 0.34,
+     "fg3m": 1.97,
+     "pra": 19.76,
+     "pts": 13.55,
+     "reb": 4.0,
+     "stl": 0.84,
+     "tov": 1.45
     },
     "proj_raw": {
-     "ast": 2.39,
-     "fg3m": 2.02,
-     "pra": 20.06,
-     "pts": 13.71,
-     "reb": 3.96
+     "ast": 2.34,
+     "fg3m": 1.98,
+     "pra": 19.66,
+     "pts": 13.43,
+     "reb": 3.88
     },
     "questionable": false,
     "range50": {
@@ -29250,12 +29176,12 @@
       3.0
      ],
      "pra": [
-      14.7,
-      25.3
+      14.5,
+      25.0
      ],
      "pts": [
-      9.5,
-      18.2
+      9.2,
+      17.9
      ],
      "reb": [
       2.0,
@@ -29273,7 +29199,7 @@
     "range80": {
      "ast": [
       0.0,
-      5.0
+      4.0
      ],
      "blk": [
       0.0,
@@ -29284,12 +29210,12 @@
       5.0
      ],
      "pra": [
-      10.0,
-      30.0
+      9.8,
+      29.7
      ],
      "pts": [
-      5.6,
-      22.2
+      5.3,
+      21.8
      ],
      "reb": [
       1.0,
@@ -29321,54 +29247,54 @@
      "ast": {
       "line": 3.5,
       "market_p_over": 0.425,
-      "teleios_p_over": 0.4697,
-      "teleios_p_over_raw": 0.3732
+      "teleios_p_over": 0.4665,
+      "teleios_p_over_raw": 0.3694
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.52,
-      "teleios_p_over": 0.5287,
-      "teleios_p_over_raw": 0.3952
+      "market_p_over": 0.515,
+      "teleios_p_over": 0.5228,
+      "teleios_p_over_raw": 0.3881
      },
      "pra": {
       "line": 29.5,
-      "market_p_over": 0.57,
-      "teleios_p_over": 0.5628,
-      "teleios_p_over_raw": 0.5538
+      "market_p_over": 0.58,
+      "teleios_p_over": 0.565,
+      "teleios_p_over_raw": 0.5566
      },
      "pts": {
-      "line": 19.5,
-      "market_p_over": 0.63,
-      "teleios_p_over": 0.5978,
-      "teleios_p_over_raw": 0.6123
+      "line": 24.5,
+      "market_p_over": 0.375,
+      "teleios_p_over": 0.3897,
+      "teleios_p_over_raw": 0.355
      },
      "reb": {
       "line": 5.5,
       "market_p_over": 0.475,
-      "teleios_p_over": 0.484,
-      "teleios_p_over_raw": 0.4265
+      "teleios_p_over": 0.4803,
+      "teleios_p_over_raw": 0.4221
      }
     },
-    "minutes": 28.8,
+    "minutes": 28.5,
     "opp": "LAC",
     "pid": 3149673,
     "player": "Pascal Siakam",
     "proj": {
-     "ast": 3.12,
-     "blk": 0.33,
-     "fg3m": 1.61,
-     "pra": 30.81,
-     "pts": 21.82,
-     "reb": 5.3,
-     "stl": 0.91,
-     "tov": 1.7
+     "ast": 3.1,
+     "blk": 0.32,
+     "fg3m": 1.58,
+     "pra": 30.88,
+     "pts": 21.5,
+     "reb": 5.27,
+     "stl": 0.9,
+     "tov": 1.67
     },
     "proj_raw": {
-     "ast": 3.26,
-     "fg3m": 1.65,
-     "pra": 29.35,
-     "pts": 20.92,
-     "reb": 5.18
+     "ast": 3.19,
+     "fg3m": 1.62,
+     "pra": 28.76,
+     "pts": 20.5,
+     "reb": 5.07
     },
     "questionable": false,
     "range50": {
@@ -29386,11 +29312,11 @@
      ],
      "pra": [
       24.3,
-      37.3
+      37.4
      ],
      "pts": [
-      16.3,
-      27.3
+      16.1,
+      26.9
      ],
      "reb": [
       3.0,
@@ -29402,7 +29328,7 @@
      ],
      "tov": [
       0.0,
-      3.0
+      2.0
      ]
     },
     "range80": {
@@ -29419,12 +29345,12 @@
       4.0
      ],
      "pra": [
-      18.4,
-      43.2
+      18.5,
+      43.3
      ],
      "pts": [
-      11.4,
-      32.2
+      11.2,
+      31.8
      ],
      "reb": [
       2.0,
@@ -29455,55 +29381,55 @@
     "market": {
      "ast": {
       "line": 1.5,
-      "market_p_over": 0.36,
-      "teleios_p_over": 0.3708,
-      "teleios_p_over_raw": 0.2637
+      "market_p_over": 0.355,
+      "teleios_p_over": 0.3648,
+      "teleios_p_over_raw": 0.2575
      },
      "fg3m": {
       "line": 1.5,
       "market_p_over": 0.495,
-      "teleios_p_over": 0.5127,
-      "teleios_p_over_raw": 0.3763
+      "teleios_p_over": 0.5107,
+      "teleios_p_over_raw": 0.3739
      },
      "pra": {
       "line": 19.5,
-      "market_p_over": 0.46,
-      "teleios_p_over": 0.4937,
-      "teleios_p_over_raw": 0.4674
+      "market_p_over": 0.45,
+      "teleios_p_over": 0.4837,
+      "teleios_p_over_raw": 0.4551
      },
      "pts": {
       "line": 14.5,
-      "market_p_over": 0.395,
-      "teleios_p_over": 0.4318,
-      "teleios_p_over_raw": 0.4062
+      "market_p_over": 0.41,
+      "teleios_p_over": 0.4397,
+      "teleios_p_over_raw": 0.416
      },
      "reb": {
       "line": 3.5,
       "market_p_over": 0.605,
-      "teleios_p_over": 0.5865,
-      "teleios_p_over_raw": 0.5548
+      "teleios_p_over": 0.5839,
+      "teleios_p_over_raw": 0.5515
      }
     },
-    "minutes": 27.2,
+    "minutes": 26.9,
     "opp": "LAC",
     "pid": 3133603,
     "player": "Kelly Oubre Jr.",
     "proj": {
-     "ast": 1.01,
-     "blk": 0.72,
-     "fg3m": 1.53,
-     "pra": 18.88,
-     "pts": 13.01,
-     "reb": 4.12,
-     "stl": 1.02,
-     "tov": 1.03
+     "ast": 0.99,
+     "blk": 0.7,
+     "fg3m": 1.52,
+     "pra": 18.65,
+     "pts": 13.16,
+     "reb": 4.1,
+     "stl": 1.0,
+     "tov": 1.01
     },
     "proj_raw": {
-     "ast": 1.14,
-     "fg3m": 1.64,
-     "pra": 19.49,
-     "pts": 14.11,
-     "reb": 4.25
+     "ast": 1.12,
+     "fg3m": 1.61,
+     "pra": 19.1,
+     "pts": 13.82,
+     "reb": 4.16
     },
     "questionable": false,
     "range50": {
@@ -29520,12 +29446,12 @@
       2.0
      ],
      "pra": [
-      13.8,
-      24.0
+      13.6,
+      23.7
      ],
      "pts": [
-      8.8,
-      17.2
+      8.9,
+      17.4
      ],
      "reb": [
       2.0,
@@ -29554,12 +29480,12 @@
       4.0
      ],
      "pra": [
-      9.2,
-      28.6
+      9.0,
+      28.3
      ],
      "pts": [
-      5.0,
-      21.1
+      5.1,
+      21.2
      ],
      "reb": [
       1.0,
@@ -29589,184 +29515,56 @@
    {
     "market": {
      "ast": {
-      "line": 1.5,
-      "market_p_over": 0.67,
-      "teleios_p_over": 0.6337,
-      "teleios_p_over_raw": 0.5785
-     },
-     "pra": {
-      "line": 29.5,
-      "market_p_over": 0.435,
-      "teleios_p_over": 0.4503,
-      "teleios_p_over_raw": 0.4139
-     },
-     "pts": {
-      "line": 14.5,
-      "market_p_over": 0.475,
-      "teleios_p_over": 0.4744,
-      "teleios_p_over_raw": 0.4588
-     },
-     "reb": {
-      "line": 11.5,
-      "market_p_over": 0.485,
-      "teleios_p_over": 0.4976,
-      "teleios_p_over_raw": 0.4433
-     }
-    },
-    "minutes": 26.7,
-    "opp": "LAC",
-    "pid": 4017837,
-    "player": "Ivica Zubac",
-    "proj": {
-     "ast": 2.13,
-     "blk": 0.49,
-     "fg3m": 0.02,
-     "pra": 27.51,
-     "pts": 13.83,
-     "reb": 11.25,
-     "stl": 0.56,
-     "tov": 1.7
-    },
-    "proj_raw": {
-     "ast": 2.11,
-     "pra": 25.77,
-     "pts": 12.8,
-     "reb": 10.86
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      1.0,
-      3.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      21.3,
-      33.7
-     ],
-     "pts": [
-      9.5,
-      18.2
-     ],
-     "reb": [
-      8.0,
-      14.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      3.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      4.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      15.8,
-      39.2
-     ],
-     "pts": [
-      5.5,
-      22.1
-     ],
-     "reb": [
-      6.0,
-      17.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      4.0
-     ]
-    },
-    "season_avg": {
-     "ast": 2.0,
-     "blk": 0.5,
-     "fg3m": 0.0,
-     "pra": 24.0,
-     "pts": 11.82,
-     "reb": 10.18,
-     "stl": 0.14,
-     "tov": 1.73
-    },
-    "team": "IND"
-   },
-   {
-    "market": {
-     "ast": {
       "line": 3.5,
-      "market_p_over": 0.405,
-      "teleios_p_over": 0.4402,
-      "teleios_p_over_raw": 0.3392
+      "market_p_over": 0.315,
+      "teleios_p_over": 0.3678,
+      "teleios_p_over_raw": 0.2606
      },
      "fg3m": {
-      "line": 2.5,
-      "market_p_over": 0.405,
-      "teleios_p_over": 0.4521,
-      "teleios_p_over_raw": 0.3081
+      "line": 1.5,
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.6003,
+      "teleios_p_over_raw": 0.4845
      },
      "pra": {
-      "line": 19.5,
-      "market_p_over": 0.43,
-      "teleios_p_over": 0.4433,
-      "teleios_p_over_raw": 0.4054
+      "line": 14.5,
+      "market_p_over": 0.605,
+      "teleios_p_over": 0.5983,
+      "teleios_p_over_raw": 0.5982
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.5116,
-      "teleios_p_over_raw": 0.5052
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4518,
+      "teleios_p_over_raw": 0.4308
      },
      "reb": {
       "line": 5.5,
-      "market_p_over": 0.385,
-      "teleios_p_over": 0.4095,
-      "teleios_p_over_raw": 0.3379
+      "market_p_over": 0.345,
+      "teleios_p_over": 0.3785,
+      "teleios_p_over_raw": 0.3027
      }
     },
-    "minutes": 26.3,
+    "minutes": 26.6,
     "opp": "IND",
     "pid": 4065778,
     "player": "Max Strus",
     "proj": {
-     "ast": 2.94,
+     "ast": 2.52,
      "blk": 0.05,
-     "fg3m": 2.0,
-     "pra": 17.74,
-     "pts": 9.57,
-     "reb": 4.7,
+     "fg3m": 2.01,
+     "pra": 16.25,
+     "pts": 8.61,
+     "reb": 4.46,
      "stl": 0.79,
-     "tov": 1.2
+     "tov": 1.21
     },
     "proj_raw": {
-     "ast": 2.85,
-     "fg3m": 2.16,
-     "pra": 16.12,
-     "pts": 8.52,
-     "reb": 4.75
+     "ast": 2.86,
+     "fg3m": 2.17,
+     "pra": 16.18,
+     "pts": 8.56,
+     "reb": 4.77
     },
     "questionable": false,
     "range50": {
@@ -29783,12 +29581,12 @@
       3.0
      ],
      "pra": [
-      12.8,
-      22.7
+      11.5,
+      21.0
      ],
      "pts": [
-      5.9,
-      13.2
+      5.2,
+      12.1
      ],
      "reb": [
       3.0,
@@ -29805,8 +29603,8 @@
     },
     "range80": {
      "ast": [
-      1.0,
-      6.0
+      0.0,
+      5.0
      ],
      "blk": [
       0.0,
@@ -29817,12 +29615,12 @@
       5.0
      ],
      "pra": [
-      8.3,
-      27.2
+      7.2,
+      25.3
      ],
      "pts": [
-      2.7,
-      16.5
+      2.1,
+      15.2
      ],
      "reb": [
       2.0,
@@ -29851,43 +29649,171 @@
    },
    {
     "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.66,
+      "teleios_p_over": 0.6265,
+      "teleios_p_over_raw": 0.569
+     },
+     "pra": {
+      "line": 29.5,
+      "market_p_over": 0.435,
+      "teleios_p_over": 0.4467,
+      "teleios_p_over_raw": 0.4095
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.465,
+      "teleios_p_over": 0.4647,
+      "teleios_p_over_raw": 0.4468
+     },
+     "reb": {
+      "line": 11.5,
+      "market_p_over": 0.475,
+      "teleios_p_over": 0.4873,
+      "teleios_p_over_raw": 0.4307
+     }
+    },
+    "minutes": 26.4,
+    "opp": "LAC",
+    "pid": 4017837,
+    "player": "Ivica Zubac",
+    "proj": {
+     "ast": 2.09,
+     "blk": 0.48,
+     "fg3m": 0.02,
+     "pra": 27.41,
+     "pts": 13.64,
+     "reb": 11.12,
+     "stl": 0.55,
+     "tov": 1.67
+    },
+    "proj_raw": {
+     "ast": 2.07,
+     "pra": 25.25,
+     "pts": 12.54,
+     "reb": 10.64
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      1.0,
+      3.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      21.2,
+      33.6
+     ],
+     "pts": [
+      9.3,
+      18.0
+     ],
+     "reb": [
+      8.0,
+      14.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      4.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      15.7,
+      39.1
+     ],
+     "pts": [
+      5.4,
+      21.9
+     ],
+     "reb": [
+      6.0,
+      17.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      4.0
+     ]
+    },
+    "season_avg": {
+     "ast": 2.0,
+     "blk": 0.5,
+     "fg3m": 0.0,
+     "pra": 24.0,
+     "pts": 11.82,
+     "reb": 10.18,
+     "stl": 0.14,
+     "tov": 1.73
+    },
+    "team": "IND"
+   },
+   {
+    "market": {
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.435,
-      "teleios_p_over": 0.4767,
-      "teleios_p_over_raw": 0.3351
+      "market_p_over": 0.425,
+      "teleios_p_over": 0.4701,
+      "teleios_p_over_raw": 0.3277
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.61,
-      "teleios_p_over": 0.6057,
-      "teleios_p_over_raw": 0.622
+      "market_p_over": 0.555,
+      "teleios_p_over": 0.5755,
+      "teleios_p_over_raw": 0.5848
      },
      "reb": {
       "line": 5.5,
-      "market_p_over": 0.365,
-      "teleios_p_over": 0.4044,
-      "teleios_p_over_raw": 0.332
+      "market_p_over": 0.375,
+      "teleios_p_over": 0.412,
+      "teleios_p_over_raw": 0.3409
      }
     },
-    "minutes": 25.0,
+    "minutes": 25.4,
     "opp": "IND",
     "pid": 3448,
     "player": "Brook Lopez",
     "proj": {
      "ast": 1.79,
-     "blk": 1.09,
-     "fg3m": 1.36,
-     "pra": 19.53,
-     "pts": 11.32,
-     "reb": 4.66,
+     "blk": 1.1,
+     "fg3m": 1.33,
+     "pra": 19.61,
+     "pts": 10.72,
+     "reb": 4.72,
      "stl": 0.69,
      "tov": 1.08
     },
     "proj_raw": {
-     "fg3m": 1.73,
-     "pts": 12.6,
-     "reb": 5.14
+     "fg3m": 1.74,
+     "pts": 12.65,
+     "reb": 5.16
     },
     "questionable": false,
     "range50": {
@@ -29904,12 +29830,12 @@
       2.0
      ],
      "pra": [
-      14.3,
-      24.7
+      14.4,
+      24.8
      ],
      "pts": [
-      7.4,
-      15.3
+      6.9,
+      14.6
      ],
      "reb": [
       3.0,
@@ -29938,12 +29864,12 @@
       4.0
      ],
      "pra": [
-      9.6,
-      29.4
+      9.7,
+      29.5
      ],
      "pts": [
-      3.8,
-      18.8
+      3.4,
+      18.0
      ],
      "reb": [
       2.0,
@@ -29971,25 +29897,64 @@
     "team": "LAC"
    },
    {
-    "minutes": 22.7,
+    "market": {
+     "ast": {
+      "line": 3.5,
+      "market_p_over": 0.295,
+      "teleios_p_over": 0.3408,
+      "teleios_p_over_raw": 0.2333
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.415,
+      "teleios_p_over": 0.4471,
+      "teleios_p_over_raw": 0.3028
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.455,
+      "teleios_p_over_raw": 0.4197
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.365,
+      "teleios_p_over": 0.397,
+      "teleios_p_over_raw": 0.3639
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.4978,
+      "teleios_p_over_raw": 0.4435
+     }
+    },
+    "minutes": 23.0,
     "opp": "IND",
     "pid": 5254165,
     "player": "Keaton Wagler",
     "proj": {
-     "ast": 2.61,
+     "ast": 2.37,
      "blk": 0.08,
-     "fg3m": 1.51,
-     "pra": 19.32,
-     "pts": 12.93,
-     "reb": 3.78,
+     "fg3m": 1.23,
+     "pra": 18.0,
+     "pts": 12.37,
+     "reb": 3.49,
      "stl": 0.74,
-     "tov": 1.71
+     "tov": 1.72
+    },
+    "proj_raw": {
+     "ast": 2.62,
+     "fg3m": 1.51,
+     "pra": 19.4,
+     "pts": 12.98,
+     "reb": 3.8
     },
     "questionable": false,
     "range50": {
      "ast": [
       1.0,
-      4.0
+      3.0
      ],
      "blk": [
       0.0,
@@ -30000,12 +29965,12 @@
       2.0
      ],
      "pra": [
-      14.1,
-      24.5
+      13.0,
+      23.0
      ],
      "pts": [
-      8.7,
-      17.1
+      8.2,
+      16.5
      ],
      "reb": [
       2.0,
@@ -30031,19 +29996,19 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      3.0
      ],
      "pra": [
-      9.5,
-      29.2
+      8.5,
+      27.5
      ],
      "pts": [
-      4.9,
-      20.9
+      4.5,
+      20.2
      ],
      "reb": [
       1.0,
-      7.0
+      6.0
      ],
      "stl": [
       0.0,
@@ -30070,55 +30035,190 @@
     "market": {
      "ast": {
       "line": 1.5,
+      "market_p_over": 0.64,
+      "teleios_p_over": 0.6021,
+      "teleios_p_over_raw": 0.5373
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.525,
+      "teleios_p_over": 0.5127,
+      "teleios_p_over_raw": 0.3763
+     },
+     "pra": {
+      "line": 14.5,
+      "market_p_over": 0.525,
+      "teleios_p_over": 0.5043,
+      "teleios_p_over_raw": 0.4806
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.465,
+      "teleios_p_over": 0.4538,
+      "teleios_p_over_raw": 0.4332
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.3991,
+      "teleios_p_over_raw": 0.326
+     }
+    },
+    "minutes": 19.8,
+    "opp": "IND",
+    "pid": 4702352,
+    "player": "Kobe Sanders",
+    "proj": {
+     "ast": 1.96,
+     "blk": 0.16,
+     "fg3m": 1.53,
+     "pra": 14.18,
+     "pts": 8.64,
+     "reb": 2.87,
+     "stl": 0.71,
+     "tov": 1.07
+    },
+    "proj_raw": {
+     "ast": 1.7,
+     "fg3m": 1.33,
+     "pra": 11.24,
+     "pts": 7.09,
+     "reb": 2.46
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      1.0,
+      3.0
+     ],
+     "blk": [
+      0.0,
+      0.0
+     ],
+     "fg3m": [
+      0.0,
+      2.0
+     ],
+     "pra": [
+      9.7,
+      18.6
+     ],
+     "pts": [
+      5.2,
+      12.1
+     ],
+     "reb": [
+      1.0,
+      4.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      4.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      4.0
+     ],
+     "pra": [
+      5.8,
+      22.6
+     ],
+     "pts": [
+      2.1,
+      15.2
+     ],
+     "reb": [
+      1.0,
+      6.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      3.0
+     ]
+    },
+    "season_avg": {
+     "ast": 1.68,
+     "blk": 0.12,
+     "fg3m": 1.24,
+     "pra": 10.4,
+     "pts": 6.44,
+     "reb": 2.28,
+     "stl": 0.72,
+     "tov": 0.96
+    },
+    "team": "LAC"
+   },
+   {
+    "market": {
+     "ast": {
+      "line": 1.5,
       "market_p_over": 0.445,
       "teleios_p_over": 0.4707,
       "teleios_p_over_raw": 0.3744
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.455,
-      "teleios_p_over": 0.4767,
-      "teleios_p_over_raw": 0.3351
+      "market_p_over": 0.445,
+      "teleios_p_over": 0.4678,
+      "teleios_p_over_raw": 0.3253
      },
      "pra": {
       "line": 14.5,
       "market_p_over": 0.595,
-      "teleios_p_over": 0.5992,
-      "teleios_p_over_raw": 0.5993
+      "teleios_p_over": 0.5967,
+      "teleios_p_over_raw": 0.5962
      },
      "pts": {
       "line": 9.5,
       "market_p_over": 0.575,
-      "teleios_p_over": 0.5724,
-      "teleios_p_over_raw": 0.5809
+      "teleios_p_over": 0.5698,
+      "teleios_p_over_raw": 0.5776
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.56,
-      "teleios_p_over": 0.5542,
-      "teleios_p_over_raw": 0.5138
+      "market_p_over": 0.555,
+      "teleios_p_over": 0.5486,
+      "teleios_p_over_raw": 0.5068
      }
     },
-    "minutes": 19.7,
+    "minutes": 19.5,
     "opp": "LAC",
     "pid": 4278355,
     "player": "Obi Toppin",
     "proj": {
      "ast": 1.37,
      "blk": 0.19,
-     "fg3m": 1.36,
-     "pra": 16.27,
-     "pts": 10.66,
-     "reb": 3.88,
-     "stl": 0.59,
-     "tov": 1.07
+     "fg3m": 1.32,
+     "pra": 16.21,
+     "pts": 10.61,
+     "reb": 3.84,
+     "stl": 0.58,
+     "tov": 1.05
     },
     "proj_raw": {
-     "ast": 1.67,
-     "fg3m": 1.52,
-     "pra": 16.98,
-     "pts": 11.24,
-     "reb": 4.08
+     "ast": 1.64,
+     "fg3m": 1.49,
+     "pra": 16.64,
+     "pts": 11.01,
+     "reb": 3.99
     },
     "questionable": false,
     "range50": {
@@ -30136,11 +30236,11 @@
      ],
      "pra": [
       11.5,
-      21.0
+      20.9
      ],
      "pts": [
       6.8,
-      14.5
+      14.4
      ],
      "reb": [
       2.0,
@@ -30169,11 +30269,11 @@
       4.0
      ],
      "pra": [
-      7.3,
-      25.3
+      7.2,
+      25.2
      ],
      "pts": [
-      3.4,
+      3.3,
       17.9
      ],
      "reb": [
@@ -30202,152 +30302,17 @@
     "team": "IND"
    },
    {
-    "market": {
-     "ast": {
-      "line": 1.5,
-      "market_p_over": 0.695,
-      "teleios_p_over": 0.6337,
-      "teleios_p_over_raw": 0.5785
-     },
-     "fg3m": {
-      "line": 1.5,
-      "market_p_over": 0.575,
-      "teleios_p_over": 0.5441,
-      "teleios_p_over_raw": 0.4137
-     },
-     "pra": {
-      "line": 19.5,
-      "market_p_over": 0.375,
-      "teleios_p_over": 0.3555,
-      "teleios_p_over_raw": 0.3013
-     },
-     "pts": {
-      "line": 9.5,
-      "market_p_over": 0.57,
-      "teleios_p_over": 0.5233,
-      "teleios_p_over_raw": 0.5198
-     },
-     "reb": {
-      "line": 3.5,
-      "market_p_over": 0.475,
-      "teleios_p_over": 0.4498,
-      "teleios_p_over_raw": 0.3852
-     }
-    },
-    "minutes": 19.5,
-    "opp": "IND",
-    "pid": 4702352,
-    "player": "Kobe Sanders",
-    "proj": {
-     "ast": 2.13,
-     "blk": 0.16,
-     "fg3m": 1.69,
-     "pra": 15.88,
-     "pts": 9.77,
-     "reb": 3.18,
-     "stl": 0.7,
-     "tov": 1.07
-    },
-    "proj_raw": {
-     "ast": 1.69,
-     "fg3m": 1.32,
-     "pra": 11.2,
-     "pts": 7.06,
-     "reb": 2.45
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      1.0,
-      3.0
-     ],
-     "blk": [
-      0.0,
-      0.0
-     ],
-     "fg3m": [
-      0.0,
-      3.0
-     ],
-     "pra": [
-      11.2,
-      20.6
-     ],
-     "pts": [
-      6.1,
-      13.4
-     ],
-     "reb": [
-      2.0,
-      4.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      4.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      4.0
-     ],
-     "pra": [
-      7.0,
-      24.8
-     ],
-     "pts": [
-      2.8,
-      16.7
-     ],
-     "reb": [
-      1.0,
-      6.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      3.0
-     ]
-    },
-    "season_avg": {
-     "ast": 1.68,
-     "blk": 0.12,
-     "fg3m": 1.24,
-     "pra": 10.4,
-     "pts": 6.44,
-     "reb": 2.28,
-     "stl": 0.72,
-     "tov": 0.96
-    },
-    "team": "LAC"
-   },
-   {
-    "minutes": 16.8,
+    "minutes": 17.0,
     "opp": "IND",
     "pid": 5075626,
     "player": "Baba Miller",
     "proj": {
      "ast": 1.52,
-     "blk": 1.22,
+     "blk": 1.23,
      "fg3m": 0.46,
-     "pra": 12.38,
-     "pts": 7.38,
-     "reb": 3.48,
+     "pra": 12.43,
+     "pts": 7.41,
+     "reb": 3.49,
      "stl": 0.59,
      "tov": 1.37
     },
@@ -30366,8 +30331,8 @@
       1.0
      ],
      "pra": [
-      8.2,
-      16.5
+      8.3,
+      16.6
      ],
      "pts": [
       4.2,
@@ -30401,11 +30366,11 @@
      ],
      "pra": [
       4.5,
-      20.2
+      20.3
      ],
      "pts": [
       1.3,
-      13.4
+      13.5
      ],
      "reb": [
       1.0,
@@ -30433,19 +30398,19 @@
     "team": "LAC"
    },
    {
-    "minutes": 16.1,
+    "minutes": 15.9,
     "opp": "LAC",
     "pid": 4398207,
     "player": "Jalen Slawson",
     "proj": {
-     "ast": 1.8,
-     "blk": 0.77,
-     "fg3m": 0.58,
-     "pra": 11.29,
-     "pts": 5.35,
-     "reb": 4.14,
-     "stl": 0.74,
-     "tov": 0.83
+     "ast": 1.76,
+     "blk": 0.76,
+     "fg3m": 0.57,
+     "pra": 11.06,
+     "pts": 5.24,
+     "reb": 4.06,
+     "stl": 0.72,
+     "tov": 0.82
     },
     "questionable": false,
     "range50": {
@@ -30462,16 +30427,16 @@
       1.0
      ],
      "pra": [
-      7.3,
-      15.2
+      7.1,
+      15.0
      ],
      "pts": [
       2.6,
-      8.1
+      7.9
      ],
      "reb": [
       2.0,
-      6.0
+      5.0
      ],
      "stl": [
       0.0,
@@ -30496,12 +30461,12 @@
       2.0
      ],
      "pra": [
-      3.8,
-      18.8
+      3.6,
+      18.5
      ],
      "pts": [
-      0.2,
-      10.5
+      0.1,
+      10.4
      ],
      "reb": [
       1.0,
@@ -30529,7 +30494,7 @@
     "team": "IND"
    },
    {
-    "minutes": 15.3,
+    "minutes": 15.5,
     "opp": "IND",
     "pid": 4432170,
     "player": "Isaiah Jackson",
@@ -30537,9 +30502,9 @@
      "ast": 1.35,
      "blk": 0.84,
      "fg3m": 0.09,
-     "pra": 12.93,
-     "pts": 7.06,
-     "reb": 4.52,
+     "pra": 12.98,
+     "pts": 7.09,
+     "reb": 4.53,
      "stl": 0.66,
      "tov": 0.98
     },
@@ -30562,7 +30527,7 @@
       17.2
      ],
      "pts": [
-      3.9,
+      4.0,
       10.2
      ],
      "reb": [
@@ -30596,7 +30561,7 @@
       21.0
      ],
      "pts": [
-      1.1,
+      1.2,
       13.0
      ],
      "reb": [
@@ -30629,47 +30594,47 @@
      "ast": {
       "line": 5.5,
       "market_p_over": 0.405,
-      "teleios_p_over": 0.4482,
-      "teleios_p_over_raw": 0.3483
+      "teleios_p_over": 0.4456,
+      "teleios_p_over_raw": 0.3454
      },
      "pra": {
       "line": 14.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.5369,
-      "teleios_p_over_raw": 0.5213
+      "market_p_over": 0.52,
+      "teleios_p_over": 0.5308,
+      "teleios_p_over_raw": 0.5137
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.345,
-      "teleios_p_over": 0.3727,
-      "teleios_p_over_raw": 0.3348
+      "market_p_over": 0.355,
+      "teleios_p_over": 0.3785,
+      "teleios_p_over_raw": 0.3417
      },
      "reb": {
       "line": 1.5,
-      "market_p_over": 0.61,
+      "market_p_over": 0.615,
       "teleios_p_over": 0.5769,
       "teleios_p_over_raw": 0.5426
      }
     },
-    "minutes": 15.3,
+    "minutes": 15.1,
     "opp": "LAC",
     "pid": 2530530,
     "player": "T.J. McConnell",
     "proj": {
-     "ast": 4.77,
+     "ast": 4.75,
      "blk": 0.18,
      "fg3m": 0.18,
-     "pra": 14.86,
-     "pts": 7.47,
+     "pra": 14.73,
+     "pts": 7.55,
      "reb": 1.96,
-     "stl": 0.76,
-     "tov": 1.2
+     "stl": 0.75,
+     "tov": 1.17
     },
     "proj_raw": {
-     "ast": 4.52,
-     "pra": 14.63,
-     "pts": 7.9,
-     "reb": 2.2
+     "ast": 4.43,
+     "pra": 14.33,
+     "pts": 7.74,
+     "reb": 2.16
     },
     "questionable": false,
     "range50": {
@@ -30686,12 +30651,12 @@
       0.0
      ],
      "pra": [
-      10.3,
-      19.4
+      10.2,
+      19.3
      ],
      "pts": [
       4.3,
-      10.7
+      10.8
      ],
      "reb": [
       1.0,
@@ -30720,12 +30685,12 @@
       1.0
      ],
      "pra": [
-      6.2,
-      23.5
+      6.1,
+      23.3
      ],
      "pts": [
       1.4,
-      13.6
+      13.7
      ],
      "reb": [
       0.0,
@@ -30753,17 +30718,17 @@
     "team": "IND"
    },
    {
-    "minutes": 14.7,
+    "minutes": 14.9,
     "opp": "IND",
     "pid": 5106258,
     "player": "Gradey Dick",
     "proj": {
      "ast": 0.72,
      "blk": 0.11,
-     "fg3m": 0.79,
-     "pra": 9.82,
-     "pts": 6.64,
-     "reb": 2.46,
+     "fg3m": 0.8,
+     "pra": 9.86,
+     "pts": 6.67,
+     "reb": 2.47,
      "stl": 0.53,
      "tov": 0.67
     },
@@ -30782,8 +30747,8 @@
       1.0
      ],
      "pra": [
-      6.1,
-      13.5
+      6.2,
+      13.6
      ],
      "pts": [
       3.6,
@@ -30791,7 +30756,7 @@
      ],
      "reb": [
       1.0,
-      3.0
+      4.0
      ],
      "stl": [
       0.0,
@@ -30817,7 +30782,7 @@
      ],
      "pra": [
       2.8,
-      16.8
+      16.9
      ],
      "pts": [
       0.9,
@@ -30849,19 +30814,19 @@
     "team": "LAC"
    },
    {
-    "minutes": 12.5,
+    "minutes": 12.4,
     "opp": "LAC",
     "pid": 5105854,
     "player": "Braden Smith",
     "proj": {
-     "ast": 2.66,
+     "ast": 2.61,
      "blk": 0.19,
-     "fg3m": 0.43,
-     "pra": 7.71,
-     "pts": 3.57,
-     "reb": 1.48,
-     "stl": 0.52,
-     "tov": 0.87
+     "fg3m": 0.42,
+     "pra": 7.55,
+     "pts": 3.5,
+     "reb": 1.45,
+     "stl": 0.51,
+     "tov": 0.86
     },
     "questionable": true,
     "range50": {
@@ -30878,12 +30843,12 @@
       0.0
      ],
      "pra": [
-      4.4,
-      11.0
+      4.3,
+      10.8
      ],
      "pts": [
-      1.4,
-      5.8
+      1.3,
+      5.7
      ],
      "reb": [
       0.0,
@@ -30912,12 +30877,12 @@
       1.0
      ],
      "pra": [
-      1.5,
-      13.9
+      1.4,
+      13.7
      ],
      "pts": [
       0.0,
-      7.8
+      7.7
      ],
      "reb": [
       0.0,
@@ -30945,19 +30910,19 @@
     "team": "IND"
    },
    {
-    "minutes": 10.8,
+    "minutes": 10.7,
     "opp": "LAC",
     "pid": 2580365,
     "player": "Larry Nance Jr.",
     "proj": {
-     "ast": 0.65,
-     "blk": 0.14,
-     "fg3m": 0.62,
-     "pra": 6.92,
-     "pts": 3.94,
-     "reb": 2.33,
-     "stl": 0.44,
-     "tov": 0.46
+     "ast": 0.64,
+     "blk": 0.13,
+     "fg3m": 0.61,
+     "pra": 6.78,
+     "pts": 3.86,
+     "reb": 2.28,
+     "stl": 0.43,
+     "tov": 0.45
     },
     "questionable": false,
     "range50": {
@@ -30974,12 +30939,12 @@
       1.0
      ],
      "pra": [
-      3.8,
-      10.0
+      3.7,
+      9.8
      ],
      "pts": [
       1.6,
-      6.3
+      6.2
      ],
      "reb": [
       1.0,
@@ -31009,11 +30974,11 @@
      ],
      "pra": [
       1.0,
-      12.8
+      12.6
      ],
      "pts": [
       0.0,
-      8.4
+      8.2
      ],
      "reb": [
       0.0,
@@ -31021,7 +30986,7 @@
      ],
      "stl": [
       0.0,
-      2.0
+      1.0
      ],
      "tov": [
       0.0,
@@ -31041,19 +31006,19 @@
     "team": "IND"
    },
    {
-    "minutes": 9.9,
+    "minutes": 9.7,
     "opp": "LAC",
     "pid": 4065731,
     "player": "Jay Huff",
     "proj": {
-     "ast": 0.58,
+     "ast": 0.57,
      "blk": 0.46,
-     "fg3m": 0.67,
-     "pra": 7.44,
-     "pts": 4.87,
-     "reb": 1.99,
+     "fg3m": 0.66,
+     "pra": 7.29,
+     "pts": 4.77,
+     "reb": 1.95,
      "stl": 0.27,
-     "tov": 0.45
+     "tov": 0.44
     },
     "questionable": false,
     "range50": {
@@ -31070,12 +31035,12 @@
       1.0
      ],
      "pra": [
-      4.2,
-      10.6
+      4.1,
+      10.5
      ],
      "pts": [
-      2.3,
-      7.5
+      2.2,
+      7.3
      ],
      "reb": [
       1.0,
@@ -31105,11 +31070,11 @@
      ],
      "pra": [
       1.3,
-      13.5
+      13.3
      ],
      "pts": [
       0.0,
-      9.8
+      9.6
      ],
      "reb": [
       0.0,
@@ -31121,7 +31086,7 @@
      ],
      "tov": [
       0.0,
-      2.0
+      1.0
      ]
     },
     "season_avg": {
@@ -31137,19 +31102,19 @@
     "team": "IND"
    },
    {
-    "minutes": 8.9,
+    "minutes": 8.8,
     "opp": "LAC",
     "pid": 5106060,
     "player": "Jarace Walker",
     "proj": {
-     "ast": 0.95,
-     "blk": 0.16,
-     "fg3m": 0.51,
-     "pra": 6.66,
-     "pts": 3.47,
-     "reb": 2.23,
+     "ast": 0.93,
+     "blk": 0.15,
+     "fg3m": 0.5,
+     "pra": 6.52,
+     "pts": 3.4,
+     "reb": 2.19,
      "stl": 0.3,
-     "tov": 0.62
+     "tov": 0.61
     },
     "questionable": false,
     "range50": {
@@ -31166,12 +31131,12 @@
       1.0
      ],
      "pra": [
-      3.6,
-      9.7
+      3.5,
+      9.5
      ],
      "pts": [
-      1.3,
-      5.7
+      1.2,
+      5.6
      ],
      "reb": [
       1.0,
@@ -31200,16 +31165,16 @@
       2.0
      ],
      "pra": [
-      0.9,
-      12.4
+      0.8,
+      12.2
      ],
      "pts": [
       0.0,
-      7.6
+      7.5
      ],
      "reb": [
       0.0,
-      5.0
+      4.0
      ],
      "stl": [
       0.0,
@@ -31233,19 +31198,19 @@
     "team": "IND"
    },
    {
-    "minutes": 8.0,
+    "minutes": 7.9,
     "opp": "LAC",
     "pid": 4431752,
     "player": "Kobe Brown",
     "proj": {
-     "ast": 0.68,
-     "blk": 0.07,
-     "fg3m": 0.39,
-     "pra": 5.31,
-     "pts": 3.1,
-     "reb": 1.53,
-     "stl": 0.26,
-     "tov": 0.41
+     "ast": 0.66,
+     "blk": 0.06,
+     "fg3m": 0.38,
+     "pra": 5.2,
+     "pts": 3.04,
+     "reb": 1.5,
+     "stl": 0.25,
+     "tov": 0.4
     },
     "questionable": false,
     "range50": {
@@ -31262,12 +31227,12 @@
       0.0
      ],
      "pra": [
-      2.6,
-      8.0
+      2.5,
+      7.9
      ],
      "pts": [
       1.0,
-      5.2
+      5.1
      ],
      "reb": [
       0.0,
@@ -31296,12 +31261,12 @@
       1.0
      ],
      "pra": [
-      0.2,
-      10.5
+      0.1,
+      10.3
      ],
      "pts": [
       0.0,
-      7.0
+      6.9
      ],
      "reb": [
       0.0,
@@ -31329,7 +31294,7 @@
     "team": "IND"
    },
    {
-    "minutes": 7.3,
+    "minutes": 7.4,
     "opp": "IND",
     "pid": 4398390,
     "player": "Jalen Pickett",
@@ -31337,9 +31302,9 @@
      "ast": 1.15,
      "blk": 0.05,
      "fg3m": 0.51,
-     "pra": 4.86,
-     "pts": 2.7,
-     "reb": 1.02,
+     "pra": 4.88,
+     "pts": 2.71,
+     "reb": 1.03,
      "stl": 0.23,
      "tov": 0.33
     },
@@ -31425,7 +31390,7 @@
     "team": "LAC"
    },
    {
-    "minutes": 7.1,
+    "minutes": 7.2,
     "opp": "IND",
     "pid": 4845363,
     "player": "Cam Christie",
@@ -31433,8 +31398,8 @@
      "ast": 0.53,
      "blk": 0.1,
      "fg3m": 0.3,
-     "pra": 3.89,
-     "pts": 2.46,
+     "pra": 3.91,
+     "pts": 2.47,
      "reb": 0.91,
      "stl": 0.25,
      "tov": 0.38
@@ -31521,19 +31486,19 @@
     "team": "LAC"
    },
    {
-    "minutes": 6.1,
+    "minutes": 6.2,
     "opp": "IND",
     "pid": 5105832,
     "player": "Nick Martinelli",
     "proj": {
-     "ast": 0.75,
+     "ast": 0.76,
      "blk": 0.03,
      "fg3m": 0.32,
-     "pra": 5.91,
-     "pts": 3.12,
-     "reb": 2.04,
+     "pra": 5.94,
+     "pts": 3.13,
+     "reb": 2.05,
      "stl": 0.21,
-     "tov": 0.37
+     "tov": 0.38
     },
     "questionable": false,
     "range50": {
@@ -31554,7 +31519,7 @@
       8.8
      ],
      "pts": [
-      1.0,
+      1.1,
       5.2
      ],
      "reb": [
@@ -31617,7 +31582,7 @@
     "team": "LAC"
    },
    {
-    "minutes": 4.3,
+    "minutes": 4.4,
     "opp": "IND",
     "pid": 4431690,
     "player": "Zeke Nnaji",
@@ -31625,7 +31590,7 @@
      "ast": 0.23,
      "blk": 0.18,
      "fg3m": 0.12,
-     "pra": 2.74,
+     "pra": 2.75,
      "pts": 1.63,
      "reb": 0.88,
      "stl": 0.15,
@@ -31681,7 +31646,7 @@
      ],
      "pra": [
       0.0,
-      6.4
+      6.5
      ],
      "pts": [
       0.0,
@@ -31713,19 +31678,19 @@
     "team": "LAC"
    },
    {
-    "minutes": 4.3,
-    "opp": "IND",
+    "minutes": 3.8,
+    "opp": "LAC",
     "pid": 4683935,
     "player": "Blake Wesley",
     "proj": {
-     "ast": 0.61,
-     "blk": 0.07,
-     "fg3m": 0.12,
-     "pra": 2.93,
-     "pts": 1.68,
-     "reb": 0.65,
-     "stl": 0.16,
-     "tov": 0.31
+     "ast": 0.53,
+     "blk": 0.05,
+     "fg3m": 0.1,
+     "pra": 2.54,
+     "pts": 1.44,
+     "reb": 0.57,
+     "stl": 0.14,
+     "tov": 0.28
     },
     "questionable": false,
     "range50": {
@@ -31742,12 +31707,12 @@
       0.0
      ],
      "pra": [
-      0.9,
-      4.9
+      0.7,
+      4.4
      ],
      "pts": [
-      0.2,
-      3.2
+      0.0,
+      2.9
      ],
      "reb": [
       0.0,
@@ -31777,11 +31742,11 @@
      ],
      "pra": [
       0.0,
-      6.8
+      6.1
      ],
      "pts": [
       0.0,
-      4.6
+      4.1
      ],
      "reb": [
       0.0,
@@ -31806,7 +31771,7 @@
      "stl": 0.0,
      "tov": 0.0
     },
-    "team": "LAC"
+    "team": "IND"
    }
   ],
   "tip_utc": "2026-12-21 03:00:00+00:00"
