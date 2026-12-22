@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 03:51 UTC",
+ "updated": "2026-12-22 07:01 UTC",
  "season": "2026-27",
  "league": {
   "fga": 74771,
@@ -3481,13 +3481,13 @@
       "share": 0.061,
       "fg_pct": 0.849
      },
-     "tip": {
-      "share": 0.04,
-      "fg_pct": 0.457
-     },
      "stepback": {
       "share": 0.04,
       "fg_pct": 0.429
+     },
+     "tip": {
+      "share": 0.04,
+      "fg_pct": 0.457
      },
      "hook": {
       "share": 0.018,
@@ -8207,13 +8207,13 @@
       "share": 0.042,
       "fg_pct": 0.333
      },
-     "tip": {
-      "share": 0.04,
-      "fg_pct": 0.523
-     },
      "stepback": {
       "share": 0.04,
       "fg_pct": 0.449
+     },
+     "tip": {
+      "share": 0.04,
+      "fg_pct": 0.523
      },
      "hook": {
       "share": 0.031,
@@ -8662,13 +8662,13 @@
      "share": 0.079,
      "fg_pct": 0.386
     },
-    "dunk": {
-     "share": 0.023,
-     "fg_pct": 1.0
-    },
     "tip": {
      "share": 0.023,
      "fg_pct": 0.615
+    },
+    "dunk": {
+     "share": 0.023,
+     "fg_pct": 1.0
     }
    },
    "pid": 4065648,
@@ -9766,13 +9766,13 @@
      "share": 0.056,
      "fg_pct": 0.417
     },
-    "dunk": {
-     "share": 0.023,
-     "fg_pct": 0.9
-    },
     "tip": {
      "share": 0.023,
      "fg_pct": 0.7
+    },
+    "dunk": {
+     "share": 0.023,
+     "fg_pct": 0.9
     }
    },
    "pid": 4396971,
@@ -10918,66 +10918,6 @@
   },
   {
    "fga": 367,
-   "pts_per_shot": 0.962,
-   "xpts_per_shot": 0.951,
-   "shot_making": 0.011,
-   "assisted_share": 0.373,
-   "zones": {
-    "rim": {
-     "share": 0.068,
-     "fg_pct": 0.72,
-     "fga": 25
-    },
-    "paint": {
-     "share": 0.256,
-     "fg_pct": 0.404,
-     "fga": 94
-    },
-    "mid": {
-     "share": 0.136,
-     "fg_pct": 0.34,
-     "fga": 50
-    },
-    "corner3": {
-     "share": 0.087,
-     "fg_pct": 0.406,
-     "fga": 32
-    },
-    "arc3": {
-     "share": 0.452,
-     "fg_pct": 0.337,
-     "fga": 166
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.349,
-     "fg_pct": 0.469
-    },
-    "pullup": {
-     "share": 0.3,
-     "fg_pct": 0.4
-    },
-    "jumper": {
-     "share": 0.188,
-     "fg_pct": 0.275
-    },
-    "stepback": {
-     "share": 0.134,
-     "fg_pct": 0.327
-    },
-    "fadeaway": {
-     "share": 0.022,
-     "fg_pct": 0.25
-    }
-   },
-   "pid": 4277905,
-   "player": "Trae Young",
-   "team": "WAS",
-   "games": 29
-  },
-  {
-   "fga": 367,
    "pts_per_shot": 1.106,
    "xpts_per_shot": 1.009,
    "shot_making": 0.097,
@@ -11039,6 +10979,66 @@
    "player": "Paul George",
    "team": "BOS",
    "games": 24
+  },
+  {
+   "fga": 367,
+   "pts_per_shot": 0.962,
+   "xpts_per_shot": 0.951,
+   "shot_making": 0.011,
+   "assisted_share": 0.373,
+   "zones": {
+    "rim": {
+     "share": 0.068,
+     "fg_pct": 0.72,
+     "fga": 25
+    },
+    "paint": {
+     "share": 0.256,
+     "fg_pct": 0.404,
+     "fga": 94
+    },
+    "mid": {
+     "share": 0.136,
+     "fg_pct": 0.34,
+     "fga": 50
+    },
+    "corner3": {
+     "share": 0.087,
+     "fg_pct": 0.406,
+     "fga": 32
+    },
+    "arc3": {
+     "share": 0.452,
+     "fg_pct": 0.337,
+     "fga": 166
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.349,
+     "fg_pct": 0.469
+    },
+    "pullup": {
+     "share": 0.3,
+     "fg_pct": 0.4
+    },
+    "jumper": {
+     "share": 0.188,
+     "fg_pct": 0.275
+    },
+    "stepback": {
+     "share": 0.134,
+     "fg_pct": 0.327
+    },
+    "fadeaway": {
+     "share": 0.022,
+     "fg_pct": 0.25
+    }
+   },
+   "pid": 4277905,
+   "player": "Trae Young",
+   "team": "WAS",
+   "games": 29
   },
   {
    "fga": 366,
@@ -11250,74 +11250,6 @@
   },
   {
    "fga": 360,
-   "pts_per_shot": 1.231,
-   "xpts_per_shot": 1.112,
-   "shot_making": 0.119,
-   "assisted_share": 0.692,
-   "zones": {
-    "rim": {
-     "share": 0.425,
-     "fg_pct": 0.699,
-     "fga": 153
-    },
-    "paint": {
-     "share": 0.169,
-     "fg_pct": 0.525,
-     "fga": 61
-    },
-    "mid": {
-     "share": 0.069,
-     "fg_pct": 0.48,
-     "fga": 25
-    },
-    "corner3": {
-     "share": 0.014,
-     "fg_pct": 0.2,
-     "fga": 5
-    },
-    "arc3": {
-     "share": 0.322,
-     "fg_pct": 0.397,
-     "fga": 116
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.342,
-     "fg_pct": 0.618
-    },
-    "jumper": {
-     "share": 0.322,
-     "fg_pct": 0.457
-    },
-    "tip": {
-     "share": 0.117,
-     "fg_pct": 0.667
-    },
-    "stepback": {
-     "share": 0.067,
-     "fg_pct": 0.208
-    },
-    "fadeaway": {
-     "share": 0.05,
-     "fg_pct": 0.444
-    },
-    "dunk": {
-     "share": 0.05,
-     "fg_pct": 0.889
-    },
-    "hook": {
-     "share": 0.047,
-     "fg_pct": 0.647
-    }
-   },
-   "pid": 3136195,
-   "player": "Karl-Anthony Towns",
-   "team": "NYK",
-   "games": 26
-  },
-  {
-   "fga": 360,
    "pts_per_shot": 1.117,
    "xpts_per_shot": 1.072,
    "shot_making": 0.045,
@@ -11383,6 +11315,74 @@
    "player": "Ace Bailey",
    "team": "UTA",
    "games": 30
+  },
+  {
+   "fga": 360,
+   "pts_per_shot": 1.231,
+   "xpts_per_shot": 1.112,
+   "shot_making": 0.119,
+   "assisted_share": 0.692,
+   "zones": {
+    "rim": {
+     "share": 0.425,
+     "fg_pct": 0.699,
+     "fga": 153
+    },
+    "paint": {
+     "share": 0.169,
+     "fg_pct": 0.525,
+     "fga": 61
+    },
+    "mid": {
+     "share": 0.069,
+     "fg_pct": 0.48,
+     "fga": 25
+    },
+    "corner3": {
+     "share": 0.014,
+     "fg_pct": 0.2,
+     "fga": 5
+    },
+    "arc3": {
+     "share": 0.322,
+     "fg_pct": 0.397,
+     "fga": 116
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.342,
+     "fg_pct": 0.618
+    },
+    "jumper": {
+     "share": 0.322,
+     "fg_pct": 0.457
+    },
+    "tip": {
+     "share": 0.117,
+     "fg_pct": 0.667
+    },
+    "stepback": {
+     "share": 0.067,
+     "fg_pct": 0.208
+    },
+    "fadeaway": {
+     "share": 0.05,
+     "fg_pct": 0.444
+    },
+    "dunk": {
+     "share": 0.05,
+     "fg_pct": 0.889
+    },
+    "hook": {
+     "share": 0.047,
+     "fg_pct": 0.647
+    }
+   },
+   "pid": 3136195,
+   "player": "Karl-Anthony Towns",
+   "team": "NYK",
+   "games": 26
   },
   {
    "fga": 358,
@@ -11522,66 +11522,6 @@
   },
   {
    "fga": 353,
-   "pts_per_shot": 0.989,
-   "xpts_per_shot": 0.978,
-   "shot_making": 0.011,
-   "assisted_share": 0.566,
-   "zones": {
-    "rim": {
-     "share": 0.071,
-     "fg_pct": 0.56,
-     "fga": 25
-    },
-    "paint": {
-     "share": 0.312,
-     "fg_pct": 0.509,
-     "fga": 110
-    },
-    "mid": {
-     "share": 0.085,
-     "fg_pct": 0.333,
-     "fga": 30
-    },
-    "corner3": {
-     "share": 0.088,
-     "fg_pct": 0.323,
-     "fga": 31
-    },
-    "arc3": {
-     "share": 0.445,
-     "fg_pct": 0.338,
-     "fga": 157
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.317,
-     "fg_pct": 0.375
-    },
-    "pullup": {
-     "share": 0.278,
-     "fg_pct": 0.388
-    },
-    "layup": {
-     "share": 0.221,
-     "fg_pct": 0.449
-    },
-    "fadeaway": {
-     "share": 0.093,
-     "fg_pct": 0.545
-    },
-    "stepback": {
-     "share": 0.088,
-     "fg_pct": 0.323
-    }
-   },
-   "pid": 4395724,
-   "player": "Immanuel Quickley",
-   "team": "TOR",
-   "games": 25
-  },
-  {
-   "fga": 353,
    "pts_per_shot": 1.076,
    "xpts_per_shot": 1.079,
    "shot_making": -0.003,
@@ -11647,6 +11587,66 @@
    "player": "Dylan Harper",
    "team": "SAS",
    "games": 24
+  },
+  {
+   "fga": 353,
+   "pts_per_shot": 0.989,
+   "xpts_per_shot": 0.978,
+   "shot_making": 0.011,
+   "assisted_share": 0.566,
+   "zones": {
+    "rim": {
+     "share": 0.071,
+     "fg_pct": 0.56,
+     "fga": 25
+    },
+    "paint": {
+     "share": 0.312,
+     "fg_pct": 0.509,
+     "fga": 110
+    },
+    "mid": {
+     "share": 0.085,
+     "fg_pct": 0.333,
+     "fga": 30
+    },
+    "corner3": {
+     "share": 0.088,
+     "fg_pct": 0.323,
+     "fga": 31
+    },
+    "arc3": {
+     "share": 0.445,
+     "fg_pct": 0.338,
+     "fga": 157
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.317,
+     "fg_pct": 0.375
+    },
+    "pullup": {
+     "share": 0.278,
+     "fg_pct": 0.388
+    },
+    "layup": {
+     "share": 0.221,
+     "fg_pct": 0.449
+    },
+    "fadeaway": {
+     "share": 0.093,
+     "fg_pct": 0.545
+    },
+    "stepback": {
+     "share": 0.088,
+     "fg_pct": 0.323
+    }
+   },
+   "pid": 4395724,
+   "player": "Immanuel Quickley",
+   "team": "TOR",
+   "games": 25
   },
   {
    "fga": 353,
@@ -12862,13 +12862,13 @@
      "share": 0.019,
      "fg_pct": 0.5
     },
-    "tip": {
-     "share": 0.016,
-     "fg_pct": 0.6
-    },
     "hook": {
      "share": 0.016,
      "fg_pct": 0.4
+    },
+    "tip": {
+     "share": 0.016,
+     "fg_pct": 0.6
     }
    },
    "pid": 4709138,
@@ -12994,13 +12994,13 @@
      "share": 0.035,
      "fg_pct": 0.273
     },
-    "hook": {
-     "share": 0.022,
-     "fg_pct": 0.286
-    },
     "tip": {
      "share": 0.022,
      "fg_pct": 0.714
+    },
+    "hook": {
+     "share": 0.022,
+     "fg_pct": 0.286
     }
    },
    "pid": 4591725,
@@ -13766,13 +13766,13 @@
      "share": 0.161,
      "fg_pct": 0.478
     },
-    "fadeaway": {
-     "share": 0.045,
-     "fg_pct": 0.231
-    },
     "stepback": {
      "share": 0.045,
      "fg_pct": 0.154
+    },
+    "fadeaway": {
+     "share": 0.045,
+     "fg_pct": 0.231
     },
     "dunk": {
      "share": 0.031,
@@ -14614,70 +14614,6 @@
   },
   {
    "fga": 266,
-   "pts_per_shot": 1.004,
-   "xpts_per_shot": 1.091,
-   "shot_making": -0.087,
-   "assisted_share": 0.796,
-   "zones": {
-    "rim": {
-     "share": 0.158,
-     "fg_pct": 0.667,
-     "fga": 42
-    },
-    "paint": {
-     "share": 0.124,
-     "fg_pct": 0.273,
-     "fga": 33
-    },
-    "mid": {
-     "share": 0.045,
-     "fg_pct": 0.417,
-     "fga": 12
-    },
-    "corner3": {
-     "share": 0.308,
-     "fg_pct": 0.329,
-     "fga": 82
-    },
-    "arc3": {
-     "share": 0.365,
-     "fg_pct": 0.351,
-     "fga": 97
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.628,
-     "fg_pct": 0.335
-    },
-    "layup": {
-     "share": 0.169,
-     "fg_pct": 0.4
-    },
-    "pullup": {
-     "share": 0.068,
-     "fg_pct": 0.278
-    },
-    "dunk": {
-     "share": 0.053,
-     "fg_pct": 0.786
-    },
-    "tip": {
-     "share": 0.038,
-     "fg_pct": 0.7
-    },
-    "stepback": {
-     "share": 0.03,
-     "fg_pct": 0.375
-    }
-   },
-   "pid": 4684272,
-   "player": "Ja'Kobe Walter",
-   "team": "TOR",
-   "games": 28
-  },
-  {
-   "fga": 266,
    "pts_per_shot": 0.992,
    "xpts_per_shot": 1.137,
    "shot_making": -0.145,
@@ -14743,6 +14679,70 @@
    "player": "OG Anunoby",
    "team": "NYK",
    "games": 22
+  },
+  {
+   "fga": 266,
+   "pts_per_shot": 1.004,
+   "xpts_per_shot": 1.091,
+   "shot_making": -0.087,
+   "assisted_share": 0.796,
+   "zones": {
+    "rim": {
+     "share": 0.158,
+     "fg_pct": 0.667,
+     "fga": 42
+    },
+    "paint": {
+     "share": 0.124,
+     "fg_pct": 0.273,
+     "fga": 33
+    },
+    "mid": {
+     "share": 0.045,
+     "fg_pct": 0.417,
+     "fga": 12
+    },
+    "corner3": {
+     "share": 0.308,
+     "fg_pct": 0.329,
+     "fga": 82
+    },
+    "arc3": {
+     "share": 0.365,
+     "fg_pct": 0.351,
+     "fga": 97
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.628,
+     "fg_pct": 0.335
+    },
+    "layup": {
+     "share": 0.169,
+     "fg_pct": 0.4
+    },
+    "pullup": {
+     "share": 0.068,
+     "fg_pct": 0.278
+    },
+    "dunk": {
+     "share": 0.053,
+     "fg_pct": 0.786
+    },
+    "tip": {
+     "share": 0.038,
+     "fg_pct": 0.7
+    },
+    "stepback": {
+     "share": 0.03,
+     "fg_pct": 0.375
+    }
+   },
+   "pid": 4684272,
+   "player": "Ja'Kobe Walter",
+   "team": "TOR",
+   "games": 28
   },
   {
    "fga": 265,
@@ -14922,17 +14922,17 @@
      "share": 0.034,
      "fg_pct": 0.222
     },
-    "hook": {
+    "dunk": {
      "share": 0.023,
-     "fg_pct": 0.667
+     "fg_pct": 0.833
     },
     "tip": {
      "share": 0.023,
      "fg_pct": 0.333
     },
-    "dunk": {
+    "hook": {
      "share": 0.023,
-     "fg_pct": 0.833
+     "fg_pct": 0.667
     }
    },
    "pid": 4871145,
@@ -15678,13 +15678,13 @@
      "share": 0.305,
      "fg_pct": 0.373
     },
-    "pullup": {
-     "share": 0.138,
-     "fg_pct": 0.382
-    },
     "stepback": {
      "share": 0.138,
      "fg_pct": 0.5
+    },
+    "pullup": {
+     "share": 0.138,
+     "fg_pct": 0.382
     },
     "fadeaway": {
      "share": 0.045,
@@ -16446,66 +16446,6 @@
   },
   {
    "fga": 228,
-   "pts_per_shot": 1.075,
-   "xpts_per_shot": 1.024,
-   "shot_making": 0.051,
-   "assisted_share": 0.731,
-   "zones": {
-    "rim": {
-     "share": 0.079,
-     "fg_pct": 0.611,
-     "fga": 18
-    },
-    "paint": {
-     "share": 0.14,
-     "fg_pct": 0.406,
-     "fga": 32
-    },
-    "mid": {
-     "share": 0.083,
-     "fg_pct": 0.526,
-     "fga": 19
-    },
-    "corner3": {
-     "share": 0.162,
-     "fg_pct": 0.351,
-     "fga": 37
-    },
-    "arc3": {
-     "share": 0.535,
-     "fg_pct": 0.377,
-     "fga": 122
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.518,
-     "fg_pct": 0.381
-    },
-    "pullup": {
-     "share": 0.197,
-     "fg_pct": 0.422
-    },
-    "layup": {
-     "share": 0.158,
-     "fg_pct": 0.5
-    },
-    "stepback": {
-     "share": 0.079,
-     "fg_pct": 0.389
-    },
-    "fadeaway": {
-     "share": 0.044,
-     "fg_pct": 0.4
-    }
-   },
-   "pid": 4351851,
-   "player": "Anfernee Simons",
-   "team": "PHI",
-   "games": 28
-  },
-  {
-   "fga": 228,
    "pts_per_shot": 1.07,
    "xpts_per_shot": 1.083,
    "shot_making": -0.013,
@@ -16563,6 +16503,66 @@
    "player": "Cameron Johnson",
    "team": "DEN",
    "games": 23
+  },
+  {
+   "fga": 228,
+   "pts_per_shot": 1.075,
+   "xpts_per_shot": 1.024,
+   "shot_making": 0.051,
+   "assisted_share": 0.731,
+   "zones": {
+    "rim": {
+     "share": 0.079,
+     "fg_pct": 0.611,
+     "fga": 18
+    },
+    "paint": {
+     "share": 0.14,
+     "fg_pct": 0.406,
+     "fga": 32
+    },
+    "mid": {
+     "share": 0.083,
+     "fg_pct": 0.526,
+     "fga": 19
+    },
+    "corner3": {
+     "share": 0.162,
+     "fg_pct": 0.351,
+     "fga": 37
+    },
+    "arc3": {
+     "share": 0.535,
+     "fg_pct": 0.377,
+     "fga": 122
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.518,
+     "fg_pct": 0.381
+    },
+    "pullup": {
+     "share": 0.197,
+     "fg_pct": 0.422
+    },
+    "layup": {
+     "share": 0.158,
+     "fg_pct": 0.5
+    },
+    "stepback": {
+     "share": 0.079,
+     "fg_pct": 0.389
+    },
+    "fadeaway": {
+     "share": 0.044,
+     "fg_pct": 0.4
+    }
+   },
+   "pid": 4351851,
+   "player": "Anfernee Simons",
+   "team": "PHI",
+   "games": 28
   },
   {
    "fga": 228,
@@ -16990,11 +16990,11 @@
      "share": 0.124,
      "fg_pct": 0.704
     },
-    "stepback": {
+    "fadeaway": {
      "share": 0.06,
      "fg_pct": 0.308
     },
-    "fadeaway": {
+    "stepback": {
      "share": 0.06,
      "fg_pct": 0.308
     }
@@ -17054,13 +17054,13 @@
      "share": 0.046,
      "fg_pct": 0.3
     },
-    "fadeaway": {
-     "share": 0.032,
-     "fg_pct": 0.286
-    },
     "dunk": {
      "share": 0.032,
      "fg_pct": 0.857
+    },
+    "fadeaway": {
+     "share": 0.032,
+     "fg_pct": 0.286
     }
    },
    "pid": 4432165,
@@ -17578,6 +17578,62 @@
   },
   {
    "fga": 206,
+   "pts_per_shot": 1.107,
+   "xpts_per_shot": 1.063,
+   "shot_making": 0.044,
+   "assisted_share": 0.557,
+   "zones": {
+    "rim": {
+     "share": 0.286,
+     "fg_pct": 0.661,
+     "fga": 59
+    },
+    "paint": {
+     "share": 0.277,
+     "fg_pct": 0.404,
+     "fga": 57
+    },
+    "mid": {
+     "share": 0.024,
+     "fg_pct": 0.2,
+     "fga": 5
+    },
+    "corner3": {
+     "share": 0.165,
+     "fg_pct": 0.412,
+     "fga": 34
+    },
+    "arc3": {
+     "share": 0.248,
+     "fg_pct": 0.392,
+     "fga": 51
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.519,
+     "fg_pct": 0.533
+    },
+    "jumper": {
+     "share": 0.282,
+     "fg_pct": 0.466
+    },
+    "pullup": {
+     "share": 0.121,
+     "fg_pct": 0.24
+    },
+    "stepback": {
+     "share": 0.044,
+     "fg_pct": 0.333
+    }
+   },
+   "pid": 4432847,
+   "player": "Terrence Shannon Jr.",
+   "team": "MIN",
+   "games": 22
+  },
+  {
+   "fga": 206,
    "pts_per_shot": 0.932,
    "xpts_per_shot": 0.996,
    "shot_making": -0.064,
@@ -17635,62 +17691,6 @@
    "player": "Tre Johnson",
    "team": "WAS",
    "games": 25
-  },
-  {
-   "fga": 206,
-   "pts_per_shot": 1.107,
-   "xpts_per_shot": 1.063,
-   "shot_making": 0.044,
-   "assisted_share": 0.557,
-   "zones": {
-    "rim": {
-     "share": 0.286,
-     "fg_pct": 0.661,
-     "fga": 59
-    },
-    "paint": {
-     "share": 0.277,
-     "fg_pct": 0.404,
-     "fga": 57
-    },
-    "mid": {
-     "share": 0.024,
-     "fg_pct": 0.2,
-     "fga": 5
-    },
-    "corner3": {
-     "share": 0.165,
-     "fg_pct": 0.412,
-     "fga": 34
-    },
-    "arc3": {
-     "share": 0.248,
-     "fg_pct": 0.392,
-     "fga": 51
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.519,
-     "fg_pct": 0.533
-    },
-    "jumper": {
-     "share": 0.282,
-     "fg_pct": 0.466
-    },
-    "pullup": {
-     "share": 0.121,
-     "fg_pct": 0.24
-    },
-    "stepback": {
-     "share": 0.044,
-     "fg_pct": 0.333
-    }
-   },
-   "pid": 4432847,
-   "player": "Terrence Shannon Jr.",
-   "team": "MIN",
-   "games": 22
   },
   {
    "fga": 206,
@@ -17922,13 +17922,13 @@
      "share": 0.064,
      "fg_pct": 0.692
     },
-    "hook": {
-     "share": 0.059,
-     "fg_pct": 0.583
-    },
     "fadeaway": {
      "share": 0.059,
      "fg_pct": 0.083
+    },
+    "hook": {
+     "share": 0.059,
+     "fg_pct": 0.583
     }
    },
    "pid": 3064482,
@@ -18278,13 +18278,13 @@
      "share": 0.333,
      "fg_pct": 0.545
     },
-    "tip": {
-     "share": 0.04,
-     "fg_pct": 0.25
-    },
     "dunk": {
      "share": 0.04,
      "fg_pct": 0.875
+    },
+    "tip": {
+     "share": 0.04,
+     "fg_pct": 0.25
     },
     "hook": {
      "share": 0.04,
@@ -18994,66 +18994,6 @@
   },
   {
    "fga": 184,
-   "pts_per_shot": 1.223,
-   "xpts_per_shot": 1.053,
-   "shot_making": 0.17,
-   "assisted_share": 0.659,
-   "zones": {
-    "rim": {
-     "share": 0.141,
-     "fg_pct": 0.692,
-     "fga": 26
-    },
-    "paint": {
-     "share": 0.136,
-     "fg_pct": 0.32,
-     "fga": 25
-    },
-    "mid": {
-     "share": 0.043,
-     "fg_pct": 0.5,
-     "fga": 8
-    },
-    "corner3": {
-     "share": 0.196,
-     "fg_pct": 0.556,
-     "fga": 36
-    },
-    "arc3": {
-     "share": 0.484,
-     "fg_pct": 0.393,
-     "fga": 89
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.408,
-     "fg_pct": 0.467
-    },
-    "layup": {
-     "share": 0.207,
-     "fg_pct": 0.5
-    },
-    "pullup": {
-     "share": 0.185,
-     "fg_pct": 0.382
-    },
-    "stepback": {
-     "share": 0.114,
-     "fg_pct": 0.476
-    },
-    "fadeaway": {
-     "share": 0.054,
-     "fg_pct": 0.4
-    }
-   },
-   "pid": 5241364,
-   "player": "Bennett Stirtz",
-   "team": "OKC",
-   "games": 27
-  },
-  {
-   "fga": 184,
    "pts_per_shot": 0.87,
    "xpts_per_shot": 0.927,
    "shot_making": -0.057,
@@ -19111,6 +19051,66 @@
    "player": "DeMar DeRozan",
    "team": "DEN",
    "games": 24
+  },
+  {
+   "fga": 184,
+   "pts_per_shot": 1.223,
+   "xpts_per_shot": 1.053,
+   "shot_making": 0.17,
+   "assisted_share": 0.659,
+   "zones": {
+    "rim": {
+     "share": 0.141,
+     "fg_pct": 0.692,
+     "fga": 26
+    },
+    "paint": {
+     "share": 0.136,
+     "fg_pct": 0.32,
+     "fga": 25
+    },
+    "mid": {
+     "share": 0.043,
+     "fg_pct": 0.5,
+     "fga": 8
+    },
+    "corner3": {
+     "share": 0.196,
+     "fg_pct": 0.556,
+     "fga": 36
+    },
+    "arc3": {
+     "share": 0.484,
+     "fg_pct": 0.393,
+     "fga": 89
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.408,
+     "fg_pct": 0.467
+    },
+    "layup": {
+     "share": 0.207,
+     "fg_pct": 0.5
+    },
+    "pullup": {
+     "share": 0.185,
+     "fg_pct": 0.382
+    },
+    "stepback": {
+     "share": 0.114,
+     "fg_pct": 0.476
+    },
+    "fadeaway": {
+     "share": 0.054,
+     "fg_pct": 0.4
+    }
+   },
+   "pid": 5241364,
+   "player": "Bennett Stirtz",
+   "team": "OKC",
+   "games": 27
   },
   {
    "fga": 184,
@@ -19346,13 +19346,13 @@
      "share": 0.033,
      "fg_pct": 0.833
     },
-    "hook": {
-     "share": 0.033,
-     "fg_pct": 0.5
-    },
     "tip": {
      "share": 0.033,
      "fg_pct": 0.833
+    },
+    "hook": {
+     "share": 0.033,
+     "fg_pct": 0.5
     },
     "stepback": {
      "share": 0.033,
@@ -20190,66 +20190,6 @@
   },
   {
    "fga": 169,
-   "pts_per_shot": 1.095,
-   "xpts_per_shot": 1.092,
-   "shot_making": 0.003,
-   "assisted_share": 0.739,
-   "zones": {
-    "rim": {
-     "share": 0.467,
-     "fg_pct": 0.722,
-     "fga": 79
-    },
-    "paint": {
-     "share": 0.473,
-     "fg_pct": 0.425,
-     "fga": 80
-    },
-    "mid": {
-     "share": 0.024,
-     "fg_pct": 0.0,
-     "fga": 4
-    },
-    "corner3": {
-     "share": 0.024,
-     "fg_pct": 0.25,
-     "fga": 4
-    },
-    "arc3": {
-     "share": 0.012,
-     "fg_pct": 0.0,
-     "fga": 2
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.556,
-     "fg_pct": 0.521
-    },
-    "tip": {
-     "share": 0.154,
-     "fg_pct": 0.577
-    },
-    "dunk": {
-     "share": 0.124,
-     "fg_pct": 0.81
-    },
-    "hook": {
-     "share": 0.112,
-     "fg_pct": 0.474
-    },
-    "jumper": {
-     "share": 0.03,
-     "fg_pct": 0.4
-    }
-   },
-   "pid": 4222252,
-   "player": "Isaiah Hartenstein",
-   "team": "OKC",
-   "games": 26
-  },
-  {
-   "fga": 169,
    "pts_per_shot": 1.148,
    "xpts_per_shot": 1.099,
    "shot_making": 0.049,
@@ -20307,6 +20247,66 @@
    "player": "Pelle Larsson",
    "team": "MIA",
    "games": 24
+  },
+  {
+   "fga": 169,
+   "pts_per_shot": 1.095,
+   "xpts_per_shot": 1.092,
+   "shot_making": 0.003,
+   "assisted_share": 0.739,
+   "zones": {
+    "rim": {
+     "share": 0.467,
+     "fg_pct": 0.722,
+     "fga": 79
+    },
+    "paint": {
+     "share": 0.473,
+     "fg_pct": 0.425,
+     "fga": 80
+    },
+    "mid": {
+     "share": 0.024,
+     "fg_pct": 0.0,
+     "fga": 4
+    },
+    "corner3": {
+     "share": 0.024,
+     "fg_pct": 0.25,
+     "fga": 4
+    },
+    "arc3": {
+     "share": 0.012,
+     "fg_pct": 0.0,
+     "fga": 2
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.556,
+     "fg_pct": 0.521
+    },
+    "tip": {
+     "share": 0.154,
+     "fg_pct": 0.577
+    },
+    "dunk": {
+     "share": 0.124,
+     "fg_pct": 0.81
+    },
+    "hook": {
+     "share": 0.112,
+     "fg_pct": 0.474
+    },
+    "jumper": {
+     "share": 0.03,
+     "fg_pct": 0.4
+    }
+   },
+   "pid": 4222252,
+   "player": "Isaiah Hartenstein",
+   "team": "OKC",
+   "games": 26
   },
   {
    "fga": 167,
@@ -20922,6 +20922,70 @@
   },
   {
    "fga": 160,
+   "pts_per_shot": 0.906,
+   "xpts_per_shot": 1.112,
+   "shot_making": -0.206,
+   "assisted_share": 0.643,
+   "zones": {
+    "rim": {
+     "share": 0.444,
+     "fg_pct": 0.676,
+     "fga": 71
+    },
+    "paint": {
+     "share": 0.356,
+     "fg_pct": 0.281,
+     "fga": 57
+    },
+    "mid": {
+     "share": 0.025,
+     "fg_pct": 0.25,
+     "fga": 4
+    },
+    "corner3": {
+     "share": 0.013,
+     "fg_pct": 0.0,
+     "fga": 2
+    },
+    "arc3": {
+     "share": 0.163,
+     "fg_pct": 0.192,
+     "fga": 26
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.356,
+     "fg_pct": 0.509
+    },
+    "jumper": {
+     "share": 0.256,
+     "fg_pct": 0.195
+    },
+    "tip": {
+     "share": 0.138,
+     "fg_pct": 0.682
+    },
+    "dunk": {
+     "share": 0.094,
+     "fg_pct": 0.667
+    },
+    "hook": {
+     "share": 0.081,
+     "fg_pct": 0.231
+    },
+    "fadeaway": {
+     "share": 0.056,
+     "fg_pct": 0.444
+    }
+   },
+   "pid": 4873153,
+   "player": "Morez Johnson Jr.",
+   "team": "DAL",
+   "games": 26
+  },
+  {
+   "fga": 160,
    "pts_per_shot": 0.931,
    "xpts_per_shot": 1.021,
    "shot_making": -0.09,
@@ -21033,70 +21097,6 @@
    "games": 21
   },
   {
-   "fga": 160,
-   "pts_per_shot": 0.906,
-   "xpts_per_shot": 1.112,
-   "shot_making": -0.206,
-   "assisted_share": 0.643,
-   "zones": {
-    "rim": {
-     "share": 0.444,
-     "fg_pct": 0.676,
-     "fga": 71
-    },
-    "paint": {
-     "share": 0.356,
-     "fg_pct": 0.281,
-     "fga": 57
-    },
-    "mid": {
-     "share": 0.025,
-     "fg_pct": 0.25,
-     "fga": 4
-    },
-    "corner3": {
-     "share": 0.013,
-     "fg_pct": 0.0,
-     "fga": 2
-    },
-    "arc3": {
-     "share": 0.163,
-     "fg_pct": 0.192,
-     "fga": 26
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.356,
-     "fg_pct": 0.509
-    },
-    "jumper": {
-     "share": 0.256,
-     "fg_pct": 0.195
-    },
-    "tip": {
-     "share": 0.138,
-     "fg_pct": 0.682
-    },
-    "dunk": {
-     "share": 0.094,
-     "fg_pct": 0.667
-    },
-    "hook": {
-     "share": 0.081,
-     "fg_pct": 0.231
-    },
-    "fadeaway": {
-     "share": 0.056,
-     "fg_pct": 0.444
-    }
-   },
-   "pid": 4873153,
-   "player": "Morez Johnson Jr.",
-   "team": "DAL",
-   "games": 26
-  },
-  {
    "fga": 159,
    "pts_per_shot": 1.113,
    "xpts_per_shot": 1.078,
@@ -21150,13 +21150,13 @@
      "share": 0.038,
      "fg_pct": 0.0
     },
-    "stepback": {
-     "share": 0.038,
-     "fg_pct": 0.5
-    },
     "dunk": {
      "share": 0.038,
      "fg_pct": 0.833
+    },
+    "stepback": {
+     "share": 0.038,
+     "fg_pct": 0.5
     }
    },
    "pid": 2991070,
@@ -21226,66 +21226,6 @@
   },
   {
    "fga": 157,
-   "pts_per_shot": 1.006,
-   "xpts_per_shot": 1.011,
-   "shot_making": -0.005,
-   "assisted_share": 0.415,
-   "zones": {
-    "rim": {
-     "share": 0.166,
-     "fg_pct": 0.654,
-     "fga": 26
-    },
-    "paint": {
-     "share": 0.35,
-     "fg_pct": 0.327,
-     "fga": 55
-    },
-    "mid": {
-     "share": 0.032,
-     "fg_pct": 0.4,
-     "fga": 5
-    },
-    "corner3": {
-     "share": 0.076,
-     "fg_pct": 0.583,
-     "fga": 12
-    },
-    "arc3": {
-     "share": 0.376,
-     "fg_pct": 0.356,
-     "fga": 59
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.433,
-     "fg_pct": 0.426
-    },
-    "pullup": {
-     "share": 0.178,
-     "fg_pct": 0.393
-    },
-    "jumper": {
-     "share": 0.172,
-     "fg_pct": 0.481
-    },
-    "stepback": {
-     "share": 0.121,
-     "fg_pct": 0.316
-    },
-    "fadeaway": {
-     "share": 0.045,
-     "fg_pct": 0.143
-    }
-   },
-   "pid": 4781746,
-   "player": "Javon Small",
-   "team": "MEM",
-   "games": 22
-  },
-  {
-   "fga": 157,
    "pts_per_shot": 0.949,
    "xpts_per_shot": 0.945,
    "shot_making": 0.004,
@@ -21343,6 +21283,66 @@
    "player": "Brandon Ingram",
    "team": "LAC",
    "games": 11
+  },
+  {
+   "fga": 157,
+   "pts_per_shot": 1.006,
+   "xpts_per_shot": 1.011,
+   "shot_making": -0.005,
+   "assisted_share": 0.415,
+   "zones": {
+    "rim": {
+     "share": 0.166,
+     "fg_pct": 0.654,
+     "fga": 26
+    },
+    "paint": {
+     "share": 0.35,
+     "fg_pct": 0.327,
+     "fga": 55
+    },
+    "mid": {
+     "share": 0.032,
+     "fg_pct": 0.4,
+     "fga": 5
+    },
+    "corner3": {
+     "share": 0.076,
+     "fg_pct": 0.583,
+     "fga": 12
+    },
+    "arc3": {
+     "share": 0.376,
+     "fg_pct": 0.356,
+     "fga": 59
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.433,
+     "fg_pct": 0.426
+    },
+    "pullup": {
+     "share": 0.178,
+     "fg_pct": 0.393
+    },
+    "jumper": {
+     "share": 0.172,
+     "fg_pct": 0.481
+    },
+    "stepback": {
+     "share": 0.121,
+     "fg_pct": 0.316
+    },
+    "fadeaway": {
+     "share": 0.045,
+     "fg_pct": 0.143
+    }
+   },
+   "pid": 4781746,
+   "player": "Javon Small",
+   "team": "MEM",
+   "games": 22
   },
   {
    "fga": 153,
@@ -21506,13 +21506,13 @@
      "share": 0.053,
      "fg_pct": 0.375
     },
-    "stepback": {
-     "share": 0.046,
-     "fg_pct": 0.429
-    },
     "fadeaway": {
      "share": 0.046,
      "fg_pct": 0.143
+    },
+    "stepback": {
+     "share": 0.046,
+     "fg_pct": 0.429
     },
     "pullup": {
      "share": 0.033,
@@ -21754,74 +21754,18 @@
      "share": 0.04,
      "fg_pct": 0.667
     },
-    "stepback": {
-     "share": 0.033,
-     "fg_pct": 0.6
-    },
     "fadeaway": {
      "share": 0.033,
      "fg_pct": 0.4
+    },
+    "stepback": {
+     "share": 0.033,
+     "fg_pct": 0.6
     }
    },
    "pid": 4997536,
    "player": "Gui Santos",
    "team": "GSW",
-   "games": 25
-  },
-  {
-   "fga": 150,
-   "pts_per_shot": 1.093,
-   "xpts_per_shot": 1.021,
-   "shot_making": 0.072,
-   "assisted_share": 0.585,
-   "zones": {
-    "rim": {
-     "share": 0.147,
-     "fg_pct": 0.773,
-     "fga": 22
-    },
-    "paint": {
-     "share": 0.187,
-     "fg_pct": 0.393,
-     "fga": 28
-    },
-    "mid": {
-     "share": 0.06,
-     "fg_pct": 0.333,
-     "fga": 9
-    },
-    "corner3": {
-     "share": 0.127,
-     "fg_pct": 0.421,
-     "fga": 19
-    },
-    "arc3": {
-     "share": 0.48,
-     "fg_pct": 0.361,
-     "fga": 72
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.38,
-     "fg_pct": 0.368
-    },
-    "layup": {
-     "share": 0.28,
-     "fg_pct": 0.571
-    },
-    "pullup": {
-     "share": 0.247,
-     "fg_pct": 0.405
-    },
-    "stepback": {
-     "share": 0.08,
-     "fg_pct": 0.417
-    }
-   },
-   "pid": 4896372,
-   "player": "Walter Clayton Jr.",
-   "team": "DAL",
    "games": 25
   },
   {
@@ -21882,6 +21826,62 @@
    "pid": 4684806,
    "player": "Taylor Hendricks",
    "team": "MEM",
+   "games": 25
+  },
+  {
+   "fga": 150,
+   "pts_per_shot": 1.093,
+   "xpts_per_shot": 1.021,
+   "shot_making": 0.072,
+   "assisted_share": 0.585,
+   "zones": {
+    "rim": {
+     "share": 0.147,
+     "fg_pct": 0.773,
+     "fga": 22
+    },
+    "paint": {
+     "share": 0.187,
+     "fg_pct": 0.393,
+     "fga": 28
+    },
+    "mid": {
+     "share": 0.06,
+     "fg_pct": 0.333,
+     "fga": 9
+    },
+    "corner3": {
+     "share": 0.127,
+     "fg_pct": 0.421,
+     "fga": 19
+    },
+    "arc3": {
+     "share": 0.48,
+     "fg_pct": 0.361,
+     "fga": 72
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.38,
+     "fg_pct": 0.368
+    },
+    "layup": {
+     "share": 0.28,
+     "fg_pct": 0.571
+    },
+    "pullup": {
+     "share": 0.247,
+     "fg_pct": 0.405
+    },
+    "stepback": {
+     "share": 0.08,
+     "fg_pct": 0.417
+    }
+   },
+   "pid": 4896372,
+   "player": "Walter Clayton Jr.",
+   "team": "DAL",
    "games": 25
   },
   {
@@ -22058,6 +22058,62 @@
   },
   {
    "fga": 147,
+   "pts_per_shot": 1.027,
+   "xpts_per_shot": 1.233,
+   "shot_making": -0.206,
+   "assisted_share": 0.773,
+   "zones": {
+    "rim": {
+     "share": 0.374,
+     "fg_pct": 0.764,
+     "fga": 55
+    },
+    "paint": {
+     "share": 0.095,
+     "fg_pct": 0.286,
+     "fga": 14
+    },
+    "mid": {
+     "share": 0.027,
+     "fg_pct": 0.25,
+     "fga": 4
+    },
+    "corner3": {
+     "share": 0.381,
+     "fg_pct": 0.232,
+     "fga": 56
+    },
+    "arc3": {
+     "share": 0.122,
+     "fg_pct": 0.333,
+     "fga": 18
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.517,
+     "fg_pct": 0.263
+    },
+    "dunk": {
+     "share": 0.218,
+     "fg_pct": 0.906
+    },
+    "layup": {
+     "share": 0.184,
+     "fg_pct": 0.37
+    },
+    "tip": {
+     "share": 0.048,
+     "fg_pct": 0.714
+    }
+   },
+   "pid": 5104155,
+   "player": "Bilal Coulibaly",
+   "team": "WAS",
+   "games": 28
+  },
+  {
+   "fga": 147,
    "pts_per_shot": 1.02,
    "xpts_per_shot": 1.101,
    "shot_making": -0.081,
@@ -22119,114 +22175,6 @@
    "player": "Allen Graves",
    "team": "TOR",
    "games": 27
-  },
-  {
-   "fga": 147,
-   "pts_per_shot": 1.027,
-   "xpts_per_shot": 1.233,
-   "shot_making": -0.206,
-   "assisted_share": 0.773,
-   "zones": {
-    "rim": {
-     "share": 0.374,
-     "fg_pct": 0.764,
-     "fga": 55
-    },
-    "paint": {
-     "share": 0.095,
-     "fg_pct": 0.286,
-     "fga": 14
-    },
-    "mid": {
-     "share": 0.027,
-     "fg_pct": 0.25,
-     "fga": 4
-    },
-    "corner3": {
-     "share": 0.381,
-     "fg_pct": 0.232,
-     "fga": 56
-    },
-    "arc3": {
-     "share": 0.122,
-     "fg_pct": 0.333,
-     "fga": 18
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.517,
-     "fg_pct": 0.263
-    },
-    "dunk": {
-     "share": 0.218,
-     "fg_pct": 0.906
-    },
-    "layup": {
-     "share": 0.184,
-     "fg_pct": 0.37
-    },
-    "tip": {
-     "share": 0.048,
-     "fg_pct": 0.714
-    }
-   },
-   "pid": 5104155,
-   "player": "Bilal Coulibaly",
-   "team": "WAS",
-   "games": 28
-  },
-  {
-   "fga": 146,
-   "pts_per_shot": 1.151,
-   "xpts_per_shot": 1.094,
-   "shot_making": 0.057,
-   "assisted_share": 0.831,
-   "zones": {
-    "rim": {
-     "share": 0.137,
-     "fg_pct": 0.85,
-     "fga": 20
-    },
-    "paint": {
-     "share": 0.137,
-     "fg_pct": 0.5,
-     "fga": 20
-    },
-    "mid": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    },
-    "corner3": {
-     "share": 0.404,
-     "fg_pct": 0.356,
-     "fga": 59
-    },
-    "arc3": {
-     "share": 0.322,
-     "fg_pct": 0.362,
-     "fga": 47
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.685,
-     "fg_pct": 0.37
-    },
-    "layup": {
-     "share": 0.178,
-     "fg_pct": 0.5
-    },
-    "dunk": {
-     "share": 0.048,
-     "fg_pct": 1.0
-    }
-   },
-   "pid": 3907498,
-   "player": "Matisse Thybulle",
-   "team": "LAL",
-   "games": 26
   },
   {
    "fga": 146,
@@ -22294,6 +22242,58 @@
   },
   {
    "fga": 146,
+   "pts_per_shot": 1.151,
+   "xpts_per_shot": 1.094,
+   "shot_making": 0.057,
+   "assisted_share": 0.831,
+   "zones": {
+    "rim": {
+     "share": 0.137,
+     "fg_pct": 0.85,
+     "fga": 20
+    },
+    "paint": {
+     "share": 0.137,
+     "fg_pct": 0.5,
+     "fga": 20
+    },
+    "mid": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    },
+    "corner3": {
+     "share": 0.404,
+     "fg_pct": 0.356,
+     "fga": 59
+    },
+    "arc3": {
+     "share": 0.322,
+     "fg_pct": 0.362,
+     "fga": 47
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.685,
+     "fg_pct": 0.37
+    },
+    "layup": {
+     "share": 0.178,
+     "fg_pct": 0.5
+    },
+    "dunk": {
+     "share": 0.048,
+     "fg_pct": 1.0
+    }
+   },
+   "pid": 3907498,
+   "player": "Matisse Thybulle",
+   "team": "LAL",
+   "games": 26
+  },
+  {
+   "fga": 146,
    "pts_per_shot": 1.137,
    "xpts_per_shot": 1.065,
    "shot_making": 0.072,
@@ -22330,13 +22330,13 @@
      "share": 0.568,
      "fg_pct": 0.373
     },
-    "pullup": {
-     "share": 0.158,
-     "fg_pct": 0.391
-    },
     "layup": {
      "share": 0.158,
      "fg_pct": 0.609
+    },
+    "pullup": {
+     "share": 0.158,
+     "fg_pct": 0.391
     },
     "stepback": {
      "share": 0.062,
@@ -23182,17 +23182,17 @@
      "share": 0.22,
      "fg_pct": 0.63
     },
-    "stepback": {
+    "layup": {
      "share": 0.049,
-     "fg_pct": 0.5
+     "fg_pct": 0.667
     },
     "fadeaway": {
      "share": 0.049,
      "fg_pct": 0.667
     },
-    "layup": {
+    "stepback": {
      "share": 0.049,
-     "fg_pct": 0.667
+     "fg_pct": 0.5
     }
    },
    "pid": 3913174,
@@ -23862,6 +23862,62 @@
   },
   {
    "fga": 115,
+   "pts_per_shot": 1.104,
+   "xpts_per_shot": 1.134,
+   "shot_making": -0.03,
+   "assisted_share": 0.897,
+   "zones": {
+    "rim": {
+     "share": 0.383,
+     "fg_pct": 0.727,
+     "fga": 44
+    },
+    "paint": {
+     "share": 0.226,
+     "fg_pct": 0.577,
+     "fga": 26
+    },
+    "mid": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    },
+    "corner3": {
+     "share": 0.217,
+     "fg_pct": 0.28,
+     "fga": 25
+    },
+    "arc3": {
+     "share": 0.174,
+     "fg_pct": 0.2,
+     "fga": 20
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.426,
+     "fg_pct": 0.612
+    },
+    "jumper": {
+     "share": 0.348,
+     "fg_pct": 0.25
+    },
+    "dunk": {
+     "share": 0.078,
+     "fg_pct": 1.0
+    },
+    "tip": {
+     "share": 0.078,
+     "fg_pct": 0.556
+    }
+   },
+   "pid": 3134903,
+   "player": "Gary Payton II",
+   "team": "GSW",
+   "games": 25
+  },
+  {
+   "fga": 115,
    "pts_per_shot": 1.087,
    "xpts_per_shot": 1.112,
    "shot_making": -0.025,
@@ -23923,62 +23979,6 @@
    "player": "Patrick Williams",
    "team": "CHI",
    "games": 21
-  },
-  {
-   "fga": 115,
-   "pts_per_shot": 1.104,
-   "xpts_per_shot": 1.134,
-   "shot_making": -0.03,
-   "assisted_share": 0.897,
-   "zones": {
-    "rim": {
-     "share": 0.383,
-     "fg_pct": 0.727,
-     "fga": 44
-    },
-    "paint": {
-     "share": 0.226,
-     "fg_pct": 0.577,
-     "fga": 26
-    },
-    "mid": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    },
-    "corner3": {
-     "share": 0.217,
-     "fg_pct": 0.28,
-     "fga": 25
-    },
-    "arc3": {
-     "share": 0.174,
-     "fg_pct": 0.2,
-     "fga": 20
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.426,
-     "fg_pct": 0.612
-    },
-    "jumper": {
-     "share": 0.348,
-     "fg_pct": 0.25
-    },
-    "tip": {
-     "share": 0.078,
-     "fg_pct": 0.556
-    },
-    "dunk": {
-     "share": 0.078,
-     "fg_pct": 1.0
-    }
-   },
-   "pid": 3134903,
-   "player": "Gary Payton II",
-   "team": "GSW",
-   "games": 25
   },
   {
    "fga": 115,
@@ -24430,13 +24430,13 @@
      "share": 0.14,
      "fg_pct": 0.533
     },
-    "tip": {
-     "share": 0.121,
-     "fg_pct": 0.538
-    },
     "layup": {
      "share": 0.121,
      "fg_pct": 0.462
+    },
+    "tip": {
+     "share": 0.121,
+     "fg_pct": 0.538
     }
    },
    "pid": 6478,
@@ -24710,13 +24710,13 @@
      "share": 0.269,
      "fg_pct": 0.321
     },
-    "jumper": {
-     "share": 0.154,
-     "fg_pct": 0.562
-    },
     "stepback": {
      "share": 0.154,
      "fg_pct": 0.625
+    },
+    "jumper": {
+     "share": 0.154,
+     "fg_pct": 0.562
     },
     "fadeaway": {
      "share": 0.087,
@@ -24890,11 +24890,11 @@
      "share": 0.186,
      "fg_pct": 0.421
     },
-    "pullup": {
+    "tip": {
      "share": 0.059,
      "fg_pct": 0.333
     },
-    "tip": {
+    "pullup": {
      "share": 0.059,
      "fg_pct": 0.333
     }
@@ -25022,62 +25022,6 @@
   },
   {
    "fga": 99,
-   "pts_per_shot": 1.162,
-   "xpts_per_shot": 1.129,
-   "shot_making": 0.033,
-   "assisted_share": 0.851,
-   "zones": {
-    "rim": {
-     "share": 0.293,
-     "fg_pct": 0.724,
-     "fga": 29
-    },
-    "paint": {
-     "share": 0.101,
-     "fg_pct": 0.4,
-     "fga": 10
-    },
-    "mid": {
-     "share": 0.02,
-     "fg_pct": 0.5,
-     "fga": 2
-    },
-    "corner3": {
-     "share": 0.192,
-     "fg_pct": 0.421,
-     "fga": 19
-    },
-    "arc3": {
-     "share": 0.394,
-     "fg_pct": 0.333,
-     "fga": 39
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.596,
-     "fg_pct": 0.356
-    },
-    "layup": {
-     "share": 0.222,
-     "fg_pct": 0.636
-    },
-    "tip": {
-     "share": 0.071,
-     "fg_pct": 0.857
-    },
-    "dunk": {
-     "share": 0.061,
-     "fg_pct": 0.667
-    }
-   },
-   "pid": 3934723,
-   "player": "Thomas Bryant",
-   "team": "CLE",
-   "games": 20
-  },
-  {
-   "fga": 99,
    "pts_per_shot": 1.01,
    "xpts_per_shot": 0.933,
    "shot_making": 0.077,
@@ -25131,6 +25075,62 @@
    "player": "Isaiah Collier",
    "team": "UTA",
    "games": 19
+  },
+  {
+   "fga": 99,
+   "pts_per_shot": 1.162,
+   "xpts_per_shot": 1.129,
+   "shot_making": 0.033,
+   "assisted_share": 0.851,
+   "zones": {
+    "rim": {
+     "share": 0.293,
+     "fg_pct": 0.724,
+     "fga": 29
+    },
+    "paint": {
+     "share": 0.101,
+     "fg_pct": 0.4,
+     "fga": 10
+    },
+    "mid": {
+     "share": 0.02,
+     "fg_pct": 0.5,
+     "fga": 2
+    },
+    "corner3": {
+     "share": 0.192,
+     "fg_pct": 0.421,
+     "fga": 19
+    },
+    "arc3": {
+     "share": 0.394,
+     "fg_pct": 0.333,
+     "fga": 39
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.596,
+     "fg_pct": 0.356
+    },
+    "layup": {
+     "share": 0.222,
+     "fg_pct": 0.636
+    },
+    "tip": {
+     "share": 0.071,
+     "fg_pct": 0.857
+    },
+    "dunk": {
+     "share": 0.061,
+     "fg_pct": 0.667
+    }
+   },
+   "pid": 3934723,
+   "player": "Thomas Bryant",
+   "team": "CLE",
+   "games": 20
   },
   {
    "fga": 99,
@@ -25702,6 +25702,58 @@
   },
   {
    "fga": 90,
+   "pts_per_shot": 1.022,
+   "xpts_per_shot": 0.969,
+   "shot_making": 0.053,
+   "assisted_share": 0.69,
+   "zones": {
+    "rim": {
+     "share": 0.122,
+     "fg_pct": 0.727,
+     "fga": 11
+    },
+    "paint": {
+     "share": 0.589,
+     "fg_pct": 0.472,
+     "fga": 53
+    },
+    "mid": {
+     "share": 0.033,
+     "fg_pct": 0.333,
+     "fga": 3
+    },
+    "corner3": {
+     "share": 0.078,
+     "fg_pct": 0.571,
+     "fga": 7
+    },
+    "arc3": {
+     "share": 0.178,
+     "fg_pct": 0.25,
+     "fga": 16
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.533,
+     "fg_pct": 0.5
+    },
+    "jumper": {
+     "share": 0.256,
+     "fg_pct": 0.304
+    },
+    "hook": {
+     "share": 0.122,
+     "fg_pct": 0.455
+    }
+   },
+   "pid": 4277961,
+   "player": "Jaren Jackson Jr.",
+   "team": "UTA",
+   "games": 8
+  },
+  {
+   "fga": 90,
    "pts_per_shot": 1.156,
    "xpts_per_shot": 1.175,
    "shot_making": -0.019,
@@ -25811,58 +25863,6 @@
    "player": "Yves Missi",
    "team": "NOP",
    "games": 18
-  },
-  {
-   "fga": 90,
-   "pts_per_shot": 1.022,
-   "xpts_per_shot": 0.969,
-   "shot_making": 0.053,
-   "assisted_share": 0.69,
-   "zones": {
-    "rim": {
-     "share": 0.122,
-     "fg_pct": 0.727,
-     "fga": 11
-    },
-    "paint": {
-     "share": 0.589,
-     "fg_pct": 0.472,
-     "fga": 53
-    },
-    "mid": {
-     "share": 0.033,
-     "fg_pct": 0.333,
-     "fga": 3
-    },
-    "corner3": {
-     "share": 0.078,
-     "fg_pct": 0.571,
-     "fga": 7
-    },
-    "arc3": {
-     "share": 0.178,
-     "fg_pct": 0.25,
-     "fga": 16
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.533,
-     "fg_pct": 0.5
-    },
-    "jumper": {
-     "share": 0.256,
-     "fg_pct": 0.304
-    },
-    "hook": {
-     "share": 0.122,
-     "fg_pct": 0.455
-    }
-   },
-   "pid": 4277961,
-   "player": "Jaren Jackson Jr.",
-   "team": "UTA",
-   "games": 8
   },
   {
    "fga": 88,
@@ -26182,11 +26182,11 @@
      "share": 0.094,
      "fg_pct": 0.5
     },
-    "layup": {
+    "fadeaway": {
      "share": 0.059,
      "fg_pct": 0.2
     },
-    "fadeaway": {
+    "layup": {
      "share": 0.059,
      "fg_pct": 0.2
     }
@@ -26298,6 +26298,54 @@
   },
   {
    "fga": 84,
+   "pts_per_shot": 0.976,
+   "xpts_per_shot": 1.09,
+   "shot_making": -0.114,
+   "assisted_share": 0.897,
+   "zones": {
+    "rim": {
+     "share": 0.083,
+     "fg_pct": 0.714,
+     "fga": 7
+    },
+    "paint": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    },
+    "mid": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    },
+    "corner3": {
+     "share": 0.298,
+     "fg_pct": 0.4,
+     "fga": 25
+    },
+    "arc3": {
+     "share": 0.619,
+     "fg_pct": 0.269,
+     "fga": 52
+    }
+   },
+   "shot_types": {
+    "jumper": {
+     "share": 0.75,
+     "fg_pct": 0.333
+    },
+    "pullup": {
+     "share": 0.131,
+     "fg_pct": 0.273
+    }
+   },
+   "pid": 2583632,
+   "player": "Royce O'Neale",
+   "team": "CHA",
+   "games": 17
+  },
+  {
+   "fga": 84,
    "pts_per_shot": 1.095,
    "xpts_per_shot": 1.033,
    "shot_making": 0.062,
@@ -26353,54 +26401,6 @@
    "games": 19
   },
   {
-   "fga": 84,
-   "pts_per_shot": 0.976,
-   "xpts_per_shot": 1.09,
-   "shot_making": -0.114,
-   "assisted_share": 0.897,
-   "zones": {
-    "rim": {
-     "share": 0.083,
-     "fg_pct": 0.714,
-     "fga": 7
-    },
-    "paint": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    },
-    "mid": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    },
-    "corner3": {
-     "share": 0.298,
-     "fg_pct": 0.4,
-     "fga": 25
-    },
-    "arc3": {
-     "share": 0.619,
-     "fg_pct": 0.269,
-     "fga": 52
-    }
-   },
-   "shot_types": {
-    "jumper": {
-     "share": 0.75,
-     "fg_pct": 0.333
-    },
-    "pullup": {
-     "share": 0.131,
-     "fg_pct": 0.273
-    }
-   },
-   "pid": 2583632,
-   "player": "Royce O'Neale",
-   "team": "CHA",
-   "games": 17
-  },
-  {
    "fga": 83,
    "pts_per_shot": 0.928,
    "xpts_per_shot": 1.084,
@@ -26442,13 +26442,13 @@
      "share": 0.277,
      "fg_pct": 0.304
     },
-    "stepback": {
-     "share": 0.096,
-     "fg_pct": 0.375
-    },
     "pullup": {
      "share": 0.096,
      "fg_pct": 0.25
+    },
+    "stepback": {
+     "share": 0.096,
+     "fg_pct": 0.375
     },
     "dunk": {
      "share": 0.072,
@@ -27066,6 +27066,62 @@
   },
   {
    "fga": 76,
+   "pts_per_shot": 1.263,
+   "xpts_per_shot": 1.257,
+   "shot_making": 0.006,
+   "assisted_share": 0.542,
+   "zones": {
+    "rim": {
+     "share": 0.789,
+     "fg_pct": 0.7,
+     "fga": 60
+    },
+    "paint": {
+     "share": 0.211,
+     "fg_pct": 0.375,
+     "fga": 16
+    },
+    "mid": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    },
+    "corner3": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    },
+    "arc3": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    }
+   },
+   "shot_types": {
+    "tip": {
+     "share": 0.395,
+     "fg_pct": 0.567
+    },
+    "layup": {
+     "share": 0.276,
+     "fg_pct": 0.619
+    },
+    "dunk": {
+     "share": 0.237,
+     "fg_pct": 0.889
+    },
+    "hook": {
+     "share": 0.092,
+     "fg_pct": 0.286
+    }
+   },
+   "pid": 5279133,
+   "player": "Joan Beringer",
+   "team": "MIN",
+   "games": 21
+  },
+  {
+   "fga": 76,
    "pts_per_shot": 0.868,
    "xpts_per_shot": 1.243,
    "shot_making": -0.375,
@@ -27127,62 +27183,6 @@
    "player": "Andre Drummond",
    "team": "NYK",
    "games": 20
-  },
-  {
-   "fga": 76,
-   "pts_per_shot": 1.263,
-   "xpts_per_shot": 1.257,
-   "shot_making": 0.006,
-   "assisted_share": 0.542,
-   "zones": {
-    "rim": {
-     "share": 0.789,
-     "fg_pct": 0.7,
-     "fga": 60
-    },
-    "paint": {
-     "share": 0.211,
-     "fg_pct": 0.375,
-     "fga": 16
-    },
-    "mid": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    },
-    "corner3": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    },
-    "arc3": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    }
-   },
-   "shot_types": {
-    "tip": {
-     "share": 0.395,
-     "fg_pct": 0.567
-    },
-    "layup": {
-     "share": 0.276,
-     "fg_pct": 0.619
-    },
-    "dunk": {
-     "share": 0.237,
-     "fg_pct": 0.889
-    },
-    "hook": {
-     "share": 0.092,
-     "fg_pct": 0.286
-    }
-   },
-   "pid": 5279133,
-   "player": "Joan Beringer",
-   "team": "MIN",
-   "games": 21
   },
   {
    "fga": 76,
@@ -27786,6 +27786,58 @@
   },
   {
    "fga": 64,
+   "pts_per_shot": 1.125,
+   "xpts_per_shot": 1.363,
+   "shot_making": -0.238,
+   "assisted_share": 0.667,
+   "zones": {
+    "rim": {
+     "share": 0.828,
+     "fg_pct": 0.623,
+     "fga": 53
+    },
+    "paint": {
+     "share": 0.156,
+     "fg_pct": 0.3,
+     "fga": 10
+    },
+    "mid": {
+     "share": 0.016,
+     "fg_pct": 0.0,
+     "fga": 1
+    },
+    "corner3": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    },
+    "arc3": {
+     "share": 0.0,
+     "fg_pct": null,
+     "fga": 0
+    }
+   },
+   "shot_types": {
+    "dunk": {
+     "share": 0.391,
+     "fg_pct": 0.72
+    },
+    "tip": {
+     "share": 0.344,
+     "fg_pct": 0.5
+    },
+    "layup": {
+     "share": 0.188,
+     "fg_pct": 0.583
+    }
+   },
+   "pid": 3064560,
+   "player": "Luke Kornet",
+   "team": "SAS",
+   "games": 24
+  },
+  {
+   "fga": 64,
    "pts_per_shot": 0.953,
    "xpts_per_shot": 0.981,
    "shot_making": -0.028,
@@ -27839,58 +27891,6 @@
    "player": "Kevin Porter Jr.",
    "team": "ORL",
    "games": 8
-  },
-  {
-   "fga": 64,
-   "pts_per_shot": 1.125,
-   "xpts_per_shot": 1.363,
-   "shot_making": -0.238,
-   "assisted_share": 0.667,
-   "zones": {
-    "rim": {
-     "share": 0.828,
-     "fg_pct": 0.623,
-     "fga": 53
-    },
-    "paint": {
-     "share": 0.156,
-     "fg_pct": 0.3,
-     "fga": 10
-    },
-    "mid": {
-     "share": 0.016,
-     "fg_pct": 0.0,
-     "fga": 1
-    },
-    "corner3": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    },
-    "arc3": {
-     "share": 0.0,
-     "fg_pct": null,
-     "fga": 0
-    }
-   },
-   "shot_types": {
-    "dunk": {
-     "share": 0.391,
-     "fg_pct": 0.72
-    },
-    "tip": {
-     "share": 0.344,
-     "fg_pct": 0.5
-    },
-    "layup": {
-     "share": 0.188,
-     "fg_pct": 0.583
-    }
-   },
-   "pid": 3064560,
-   "player": "Luke Kornet",
-   "team": "SAS",
-   "games": 24
   },
   {
    "fga": 64,
@@ -28046,13 +28046,13 @@
      "share": 0.19,
      "fg_pct": 0.333
     },
-    "layup": {
-     "share": 0.079,
-     "fg_pct": 0.4
-    },
     "stepback": {
      "share": 0.079,
      "fg_pct": 0.6
+    },
+    "layup": {
+     "share": 0.079,
+     "fg_pct": 0.4
     }
    },
    "pid": 6609,
@@ -28282,58 +28282,6 @@
   },
   {
    "fga": 60,
-   "pts_per_shot": 1.05,
-   "xpts_per_shot": 1.007,
-   "shot_making": 0.043,
-   "assisted_share": 0.593,
-   "zones": {
-    "rim": {
-     "share": 0.217,
-     "fg_pct": 0.769,
-     "fga": 13
-    },
-    "paint": {
-     "share": 0.333,
-     "fg_pct": 0.4,
-     "fga": 20
-    },
-    "mid": {
-     "share": 0.017,
-     "fg_pct": 0.0,
-     "fga": 1
-    },
-    "corner3": {
-     "share": 0.1,
-     "fg_pct": 0.5,
-     "fga": 6
-    },
-    "arc3": {
-     "share": 0.333,
-     "fg_pct": 0.3,
-     "fga": 20
-    }
-   },
-   "shot_types": {
-    "layup": {
-     "share": 0.45,
-     "fg_pct": 0.63
-    },
-    "jumper": {
-     "share": 0.267,
-     "fg_pct": 0.312
-    },
-    "pullup": {
-     "share": 0.2,
-     "fg_pct": 0.333
-    }
-   },
-   "pid": 4431785,
-   "player": "Scotty Pippen Jr.",
-   "team": "MEM",
-   "games": 11
-  },
-  {
-   "fga": 60,
    "pts_per_shot": 1.217,
    "xpts_per_shot": 1.234,
    "shot_making": -0.017,
@@ -28383,6 +28331,58 @@
    "player": "Baba Miller",
    "team": "LAC",
    "games": 16
+  },
+  {
+   "fga": 60,
+   "pts_per_shot": 1.05,
+   "xpts_per_shot": 1.007,
+   "shot_making": 0.043,
+   "assisted_share": 0.593,
+   "zones": {
+    "rim": {
+     "share": 0.217,
+     "fg_pct": 0.769,
+     "fga": 13
+    },
+    "paint": {
+     "share": 0.333,
+     "fg_pct": 0.4,
+     "fga": 20
+    },
+    "mid": {
+     "share": 0.017,
+     "fg_pct": 0.0,
+     "fga": 1
+    },
+    "corner3": {
+     "share": 0.1,
+     "fg_pct": 0.5,
+     "fga": 6
+    },
+    "arc3": {
+     "share": 0.333,
+     "fg_pct": 0.3,
+     "fga": 20
+    }
+   },
+   "shot_types": {
+    "layup": {
+     "share": 0.45,
+     "fg_pct": 0.63
+    },
+    "jumper": {
+     "share": 0.267,
+     "fg_pct": 0.312
+    },
+    "pullup": {
+     "share": 0.2,
+     "fg_pct": 0.333
+    }
+   },
+   "pid": 4431785,
+   "player": "Scotty Pippen Jr.",
+   "team": "MEM",
+   "games": 11
   },
   {
    "fga": 60,
