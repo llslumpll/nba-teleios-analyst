@@ -3,25 +3,25 @@
   "away": "TOR",
   "chance": 0.6411,
   "date": "2026-12-22",
-  "edge_vs_market": -0.1461,
+  "edge_vs_market": -0.1512,
   "first": {
    "at": "2026-12-21 06:16 UTC",
    "market_p_home": 0.4853,
    "p_home": 0.3841,
    "spread": null
   },
-  "frozen_at": "2026-12-22 20:01 UTC",
+  "frozen_at": "2026-12-22 21:24 UTC",
   "game_id": 401910169,
   "home": "WAS",
   "locked": false,
   "margin": -4.61,
-  "market_p_home": 0.505,
+  "market_p_home": 0.5101,
   "neutral": false,
   "p_home": 0.3589,
   "pick": "TOR",
   "spread": {
    "home_line": -1.5,
-   "market_p_home_cover": 0.485,
+   "market_p_home_cover": 0.495,
    "pick": "TOR",
    "pick_line": 1.5,
    "source": "Kalshi",
@@ -218,7 +218,7 @@
    "p_home": 0.3988,
    "spread": null
   },
-  "frozen_at": "2026-12-22 20:01 UTC",
+  "frozen_at": "2026-12-22 21:24 UTC",
   "game_id": 401910170,
   "home": "OKC",
   "locked": false,
@@ -429,31 +429,31 @@
  },
  "401910171": {
   "away": "DAL",
-  "chance": 0.5078,
+  "chance": 0.5826,
   "date": "2026-12-22",
-  "edge_vs_market": -0.087,
+  "edge_vs_market": -0.0154,
   "first": {
    "at": "2026-12-21 06:16 UTC",
    "market_p_home": 0.5369,
    "p_home": 0.4979,
    "spread": null
   },
-  "frozen_at": "2026-12-22 20:01 UTC",
+  "frozen_at": "2026-12-22 21:24 UTC",
   "game_id": 401910171,
   "home": "GSW",
   "locked": false,
-  "margin": -0.25,
-  "market_p_home": 0.5792,
+  "margin": -2.66,
+  "market_p_home": 0.4328,
   "neutral": false,
-  "p_home": 0.4922,
+  "p_home": 0.4174,
   "pick": "DAL",
   "spread": {
-   "home_line": -2.5,
-   "market_p_home_cover": 0.505,
+   "home_line": 2.5,
+   "market_p_home_cover": 0.485,
    "pick": "DAL",
-   "pick_line": 2.5,
+   "pick_line": -2.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.4146
+   "teleios_p_home_cover": 0.495
   },
   "tip_utc": "2026-12-23 03:30:00+00:00",
   "why": {
@@ -503,6 +503,24 @@
       "status": "Out"
      },
      {
+      "minutes": 29.1,
+      "pid": 3975,
+      "player": "Stephen Curry",
+      "status": "Out"
+     },
+     {
+      "minutes": 26.2,
+      "pid": 6589,
+      "player": "Draymond Green",
+      "status": "Out"
+     },
+     {
+      "minutes": 16.3,
+      "pid": 3213,
+      "player": "Al Horford",
+      "status": "Out"
+     },
+     {
       "minutes": 24.4,
       "pid": 4066436,
       "player": "De'Anthony Melton",
@@ -532,18 +550,8 @@
     ],
     "GSW": [
      {
-      "pid": 3975,
-      "player": "Stephen Curry",
-      "status": "Day-To-Day"
-     },
-     {
-      "pid": 6589,
-      "player": "Draymond Green",
-      "status": "Day-To-Day"
-     },
-     {
-      "pid": 3213,
-      "player": "Al Horford",
+      "pid": 4397886,
+      "player": "Charles Bassey",
       "status": "Day-To-Day"
      },
      {
@@ -559,7 +567,7 @@
    },
    "strength": {
     "DAL": 2.9,
-    "GSW": 2.2
+    "GSW": -0.21
    },
    "team_term": {
     "DAL": -1.21,
@@ -618,52 +626,52 @@
     ],
     "GSW": [
      {
-      "impact": 2.59,
-      "minutes": 18.7,
-      "player": "Stephen Curry",
-      "rating": 6.64
-     },
-     {
-      "impact": 1.25,
-      "minutes": 33.4,
+      "impact": 1.58,
+      "minutes": 42.0,
       "player": "Brandin Podziemski",
       "rating": 1.8
      },
      {
-      "impact": 0.59,
-      "minutes": 10.5,
-      "player": "Al Horford",
-      "rating": 2.73
-     },
-     {
-      "impact": 0.3,
-      "minutes": 31.6,
+      "impact": 0.39,
+      "minutes": 40.9,
       "player": "Yaxel Lendeborg",
       "rating": 0.46
      },
      {
-      "impact": 0.27,
-      "minutes": 16.7,
+      "impact": 0.35,
+      "minutes": 21.7,
       "player": "Georges Niang",
       "rating": 0.79
      },
      {
-      "impact": 0.07,
-      "minutes": 16.0,
+      "impact": 0.1,
+      "minutes": 20.7,
       "player": "Brandon Williams",
       "rating": 0.22
      },
      {
-      "impact": -0.13,
-      "minutes": 6.8,
+      "impact": -0.17,
+      "minutes": 8.8,
       "player": "Graham Ike",
       "rating": -0.93
      },
      {
-      "impact": -0.15,
-      "minutes": 6.7,
+      "impact": -0.19,
+      "minutes": 8.7,
       "player": "Malevy Leons",
       "rating": -1.04
+     },
+     {
+      "impact": -0.26,
+      "minutes": 13.5,
+      "player": "Gary Payton II",
+      "rating": -0.92
+     },
+     {
+      "impact": -0.3,
+      "minutes": 18.2,
+      "player": "Charles Bassey",
+      "rating": -0.78
      }
     ]
    }
