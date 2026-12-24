@@ -2271,7 +2271,7 @@
   "frozen_at": "2026-12-24 01:22 UTC",
   "game_id": 401910183,
   "home": "PHX",
-  "locked": false,
+  "locked": true,
   "margin": 3.82,
   "market_p_home": 0.5396,
   "neutral": false,
@@ -2479,7 +2479,7 @@
   "frozen_at": "2026-12-24 01:22 UTC",
   "game_id": 401910184,
   "home": "LAL",
-  "locked": false,
+  "locked": true,
   "margin": 3.07,
   "market_p_home": 0.585,
   "neutral": false,
@@ -2650,7 +2650,7 @@
   "frozen_at": "2026-12-24 01:22 UTC",
   "game_id": 401910185,
   "home": "SAC",
-  "locked": false,
+  "locked": true,
   "margin": -9.28,
   "market_p_home": 0.2921,
   "neutral": false,
@@ -2853,31 +2853,31 @@
  },
  "401910186": {
   "away": "GSW",
-  "chance": 0.5686,
+  "chance": 0.5588,
   "date": "2026-12-23",
-  "edge_vs_market": 0.0601,
+  "edge_vs_market": 0.0996,
   "first": {
    "at": "2026-12-22 07:00 UTC",
    "market_p_home": 0.4627,
    "p_home": 0.4902,
    "spread": null
   },
-  "frozen_at": "2026-12-24 01:22 UTC",
+  "frozen_at": "2026-12-24 03:10 UTC",
   "game_id": 401910186,
   "home": "LAC",
   "locked": false,
-  "margin": -2.2,
-  "market_p_home": 0.3713,
+  "margin": -1.89,
+  "market_p_home": 0.3416,
   "neutral": false,
-  "p_home": 0.4314,
+  "p_home": 0.4412,
   "pick": "GSW",
   "spread": {
-   "home_line": 4.5,
+   "home_line": 5.5,
    "market_p_home_cover": 0.485,
    "pick": "LAC",
-   "pick_line": 4.5,
+   "pick_line": 5.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.5714
+   "teleios_p_home_cover": 0.6116
   },
   "tip_utc": "2026-12-24 03:30:00+00:00",
   "why": {
@@ -2892,12 +2892,6 @@
       "minutes": 29.2,
       "pid": 6430,
       "player": "Jimmy Butler III",
-      "status": "Out"
-     },
-     {
-      "minutes": 26.2,
-      "pid": 6589,
-      "player": "Draymond Green",
       "status": "Out"
      },
      {
@@ -2947,18 +2941,7 @@
     ]
    },
    "questionable": {
-    "GSW": [
-     {
-      "pid": 4397886,
-      "player": "Charles Bassey",
-      "status": "Day-To-Day"
-     },
-     {
-      "pid": 3975,
-      "player": "Stephen Curry",
-      "status": "Day-To-Day"
-     }
-    ],
+    "GSW": [],
     "LAC": []
    },
    "rest_days": {
@@ -2966,7 +2949,7 @@
     "LAC": 2
    },
    "strength": {
-    "GSW": 2.96,
+    "GSW": 2.65,
     "LAC": -2.42
    },
    "team_term": {
@@ -2976,50 +2959,50 @@
    "top_players": {
     "GSW": [
      {
-      "impact": 2.72,
-      "minutes": 19.4,
+      "impact": 3.51,
+      "minutes": 25.1,
       "player": "Stephen Curry",
       "rating": 6.72
      },
      {
-      "impact": 1.29,
-      "minutes": 34.5,
+      "impact": 1.08,
+      "minutes": 29.0,
       "player": "Brandin Podziemski",
       "rating": 1.79
      },
      {
-      "impact": 0.96,
-      "minutes": 16.6,
+      "impact": 0.81,
+      "minutes": 14.0,
       "player": "Al Horford",
       "rating": 2.77
      },
      {
-      "impact": 0.28,
-      "minutes": 32.9,
+      "impact": 0.24,
+      "minutes": 27.6,
       "player": "Yaxel Lendeborg",
       "rating": 0.41
      },
      {
-      "impact": 0.24,
-      "minutes": 17.0,
+      "impact": 0.2,
+      "minutes": 14.3,
       "player": "Georges Niang",
       "rating": 0.68
      },
      {
       "impact": 0.03,
-      "minutes": 16.6,
+      "minutes": 14.0,
       "player": "Brandon Williams",
       "rating": 0.1
      },
      {
-      "impact": -0.16,
-      "minutes": 8.6,
+      "impact": -0.13,
+      "minutes": 7.3,
       "player": "Graham Ike",
       "rating": -0.87
      },
      {
-      "impact": -0.19,
-      "minutes": 8.0,
+      "impact": -0.16,
+      "minutes": 6.7,
       "player": "Malevy Leons",
       "rating": -1.12
      }
