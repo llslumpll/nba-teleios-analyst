@@ -44,50 +44,6 @@
   }
  },
  {
-  "run_at": "2026-11-23 21:35 UTC",
-  "sources": {
-   "rosters": {
-    "fetched_at": "2026-11-23 19:38 UTC",
-    "error": null,
-    "players": 528
-   },
-   "injuries": {
-    "fetched_at": "2026-11-23 19:38 UTC",
-    "error": null,
-    "players": 103
-   },
-   "kalshi": {
-    "fetched_at": "2026-11-23 19:38 UTC",
-    "error": null,
-    "games": 31
-   }
-  },
-  "graded": 0,
-  "predicted": 13,
-  "players_graded": 0,
-  "player_projections": 375,
-  "scorecard": {
-   "games": 0,
-   "accuracy": null,
-   "brier": null
-  },
-  "notebook_entries": 34,
-  "unmatched_team_names": {
-   "espn": [
-    "CAN",
-    "CHK",
-    "EAST",
-    "KEN",
-    "SHQ",
-    "STARS",
-    "STRIPES",
-    "TBD",
-    "WEST",
-    "WORLD"
-   ]
-  }
- },
- {
   "run_at": "2026-11-23 21:38 UTC",
   "sources": {
    "rosters": {
@@ -14246,6 +14202,78 @@
   "line_blend": "adopted: average miss 1.9% lower on held-out nights",
   "ou_calibration": "adopted B_per_stat: held-out Brier 0.2475 -> 0.2420",
   "player_projections": 346,
+  "scorecard": {
+   "games": 205,
+   "accuracy": 0.6146,
+   "brier": 0.2376
+  },
+  "notebook_entries": 34,
+  "unmatched_team_names": {
+   "espn": [
+    "CAN",
+    "CHK",
+    "EAST",
+    "KEN",
+    "SHQ",
+    "STARS",
+    "STRIPES",
+    "WEST",
+    "WORLD"
+   ]
+  }
+ },
+ {
+  "run_at": "2026-12-25 19:27 UTC",
+  "box_scores": [
+   "nba_schedule_2027.parquet: ok",
+   "player_box_2027.parquet: ok"
+  ],
+  "play_by_play": [
+   "2027: ok"
+  ],
+  "spreads": {
+   "error": null,
+   "games": 5,
+   "diagnostics": {
+    "kalshi": "5 events, 5 main lines",
+    "espn": "4 lines"
+   }
+  },
+  "kalshi_props": {
+   "error": null,
+   "ladders": 319,
+   "with_main_line": 268,
+   "diagnostics": {
+    "KXNBAPTS": "5 events, 273 rungs",
+    "KXNBAREB": "5 events, 297 rungs",
+    "KXNBAAST": "5 events, 215 rungs",
+    "KXNBA3PT": "5 events, 295 rungs",
+    "KXNBAPRA": "5 events, 175 rungs"
+   }
+  },
+  "sources": {
+   "rosters": {
+    "fetched_at": "2026-12-25 19:28 UTC",
+    "error": null,
+    "players": 530
+   },
+   "injuries": {
+    "fetched_at": "2026-12-25 19:28 UTC",
+    "error": null,
+    "players": 114
+   },
+   "kalshi": {
+    "fetched_at": "2026-12-25 19:28 UTC",
+    "error": null,
+    "games": 31
+   }
+  },
+  "graded": 0,
+  "predicted": 12,
+  "players_graded": 0,
+  "line_blend": "adopted: average miss 1.9% lower on held-out nights",
+  "ou_calibration": "adopted B_per_stat: held-out Brier 0.2475 -> 0.2420",
+  "player_projections": 345,
   "scorecard": {
    "games": 205,
    "accuracy": 0.6146,
