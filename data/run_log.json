@@ -1,68 +1,5 @@
 [
  {
-  "run_at": "2026-11-23 23:24 UTC",
-  "box_scores": [
-   "nba_schedule_2027.parquet: ok",
-   "player_box_2027.parquet: ok"
-  ],
-  "play_by_play": [
-   "2027: ok"
-  ],
-  "kalshi_props": {
-   "error": null,
-   "ladders": 626,
-   "with_main_line": 597,
-   "diagnostics": {
-    "KXNBAPTS": "10 events, 516 rungs",
-    "KXNBAREB": "10 events, 556 rungs",
-    "KXNBAAST": "10 events, 401 rungs",
-    "KXNBA3PT": "10 events, 591 rungs",
-    "KXNBAPRA": "10 events, 363 rungs"
-   }
-  },
-  "sources": {
-   "rosters": {
-    "fetched_at": "2026-11-23 23:24 UTC",
-    "error": null,
-    "players": 529
-   },
-   "injuries": {
-    "fetched_at": "2026-11-23 23:24 UTC",
-    "error": null,
-    "players": 95
-   },
-   "kalshi": {
-    "fetched_at": "2026-11-23 23:24 UTC",
-    "error": null,
-    "games": 32
-   }
-  },
-  "graded": 0,
-  "predicted": 13,
-  "players_graded": 0,
-  "player_projections": 374,
-  "scorecard": {
-   "games": 0,
-   "accuracy": null,
-   "brier": null
-  },
-  "notebook_entries": 34,
-  "unmatched_team_names": {
-   "espn": [
-    "CAN",
-    "CHK",
-    "EAST",
-    "KEN",
-    "SHQ",
-    "STARS",
-    "STRIPES",
-    "TBD",
-    "WEST",
-    "WORLD"
-   ]
-  }
- },
- {
   "run_at": "2026-11-24 05:16 UTC",
   "box_scores": [
    "nba_schedule_2027.parquet: ok",
@@ -14456,6 +14393,78 @@
    "games": 210,
    "accuracy": 0.6143,
    "brier": 0.2392
+  },
+  "notebook_entries": 34,
+  "unmatched_team_names": {
+   "espn": [
+    "CAN",
+    "CHK",
+    "EAST",
+    "KEN",
+    "SHQ",
+    "STARS",
+    "STRIPES",
+    "WEST",
+    "WORLD"
+   ]
+  }
+ },
+ {
+  "run_at": "2026-12-27 17:07 UTC",
+  "box_scores": [
+   "nba_schedule_2027.parquet: ok",
+   "player_box_2027.parquet: ok"
+  ],
+  "play_by_play": [
+   "2027: ok"
+  ],
+  "spreads": {
+   "error": null,
+   "games": 12,
+   "diagnostics": {
+    "kalshi": "12 events, 12 main lines",
+    "espn": "12 lines"
+   }
+  },
+  "kalshi_props": {
+   "error": null,
+   "ladders": 583,
+   "with_main_line": 578,
+   "diagnostics": {
+    "KXNBAPTS": "12 events, 488 rungs",
+    "KXNBAREB": "12 events, 529 rungs",
+    "KXNBAAST": "12 events, 401 rungs",
+    "KXNBA3PT": "12 events, 501 rungs",
+    "KXNBAPRA": "12 events, 349 rungs"
+   }
+  },
+  "sources": {
+   "rosters": {
+    "fetched_at": "2026-12-27 17:07 UTC",
+    "error": null,
+    "players": 530
+   },
+   "injuries": {
+    "fetched_at": "2026-12-27 17:07 UTC",
+    "error": null,
+    "players": 110
+   },
+   "kalshi": {
+    "fetched_at": "2026-12-27 17:07 UTC",
+    "error": null,
+    "games": 33
+   }
+  },
+  "graded": 8,
+  "predicted": 16,
+  "players_graded": 169,
+  "line_blend": "adopted: average miss 2.4% lower on held-out nights",
+  "ou_calibration": "adopted B_per_stat: held-out Brier 0.2466 -> 0.2415",
+  "player_projections": 459,
+  "scorecard": {
+   "games": 218,
+   "accuracy": 0.6147,
+   "brier": 0.238
   },
   "notebook_entries": 34,
   "unmatched_team_names": {
