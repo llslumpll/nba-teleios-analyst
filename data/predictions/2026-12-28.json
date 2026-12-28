@@ -3,23 +3,30 @@
   "away": "NOP",
   "chance": 0.6379,
   "date": "2026-12-28",
-  "edge_vs_market": 0.0061,
+  "edge_vs_market": -0.0221,
   "first": {
    "at": "2026-12-27 06:31 UTC",
    "market_p_home": 0.6318,
    "p_home": 0.6454,
    "spread": null
   },
-  "frozen_at": "2026-12-28 00:56 UTC",
+  "frozen_at": "2026-12-28 02:47 UTC",
   "game_id": 401910207,
   "home": "TOR",
   "locked": false,
   "margin": 4.5,
-  "market_p_home": 0.6318,
+  "market_p_home": 0.66,
   "neutral": false,
   "p_home": 0.6379,
   "pick": "TOR",
-  "spread": null,
+  "spread": {
+   "home_line": -5.5,
+   "market_p_home_cover": 0.515,
+   "pick": "NOP",
+   "pick_line": 5.5,
+   "source": "Kalshi",
+   "teleios_p_home_cover": 0.4687
+  },
   "tip_utc": "2026-12-29 00:30:00+00:00",
   "why": {
    "home_court_and_situation": {
@@ -179,19 +186,19 @@
   "away": "CLE",
   "chance": 0.7759,
   "date": "2026-12-28",
-  "edge_vs_market": -0.0391,
+  "edge_vs_market": -0.0191,
   "first": {
    "at": "2026-12-27 06:31 UTC",
    "market_p_home": 0.7662,
    "p_home": 0.7766,
    "spread": null
   },
-  "frozen_at": "2026-12-28 00:56 UTC",
+  "frozen_at": "2026-12-28 02:47 UTC",
   "game_id": 401910208,
   "home": "BOS",
   "locked": false,
   "margin": 9.67,
-  "market_p_home": 0.815,
+  "market_p_home": 0.795,
   "neutral": false,
   "p_home": 0.7759,
   "pick": "BOS",
@@ -345,19 +352,19 @@
   "away": "GSW",
   "chance": 0.6172,
   "date": "2026-12-28",
-  "edge_vs_market": -0.0843,
+  "edge_vs_market": -0.0478,
   "first": {
    "at": "2026-12-27 06:31 UTC",
    "market_p_home": 0.7,
    "p_home": 0.6602,
    "spread": null
   },
-  "frozen_at": "2026-12-28 00:56 UTC",
+  "frozen_at": "2026-12-28 02:47 UTC",
   "game_id": 401910209,
   "home": "PHX",
   "locked": false,
   "margin": 3.8,
-  "market_p_home": 0.7015,
+  "market_p_home": 0.665,
   "neutral": false,
   "p_home": 0.6172,
   "pick": "PHX",
@@ -539,23 +546,23 @@
  },
  "401910210": {
   "away": "MIN",
-  "chance": 0.5138,
+  "chance": 0.5126,
   "date": "2026-12-28",
-  "edge_vs_market": -0.0712,
+  "edge_vs_market": -0.0824,
   "first": {
    "at": "2026-12-27 06:31 UTC",
    "market_p_home": 0.5821,
    "p_home": 0.513,
    "spread": null
   },
-  "frozen_at": "2026-12-28 00:56 UTC",
+  "frozen_at": "2026-12-28 02:47 UTC",
   "game_id": 401910210,
   "home": "DEN",
   "locked": false,
-  "margin": 0.44,
-  "market_p_home": 0.585,
+  "margin": 0.4,
+  "market_p_home": 0.595,
   "neutral": false,
-  "p_home": 0.5138,
+  "p_home": 0.5126,
   "pick": "DEN",
   "spread": null,
   "tip_utc": "2026-12-29 03:30:00+00:00",
@@ -633,13 +640,7 @@
    },
    "questionable": {
     "DEN": [],
-    "MIN": [
-     {
-      "pid": 4433247,
-      "player": "Jonathan Kuminga",
-      "status": "Day-To-Day"
-     }
-    ]
+    "MIN": []
    },
    "rest_days": {
     "DEN": 1,
@@ -647,7 +648,7 @@
    },
    "strength": {
     "DEN": 6.11,
-    "MIN": 6.97
+    "MIN": 7.01
    },
    "team_term": {
     "DEN": 2.43,
@@ -706,50 +707,50 @@
     ],
     "MIN": [
      {
-      "impact": 1.98,
-      "minutes": 36.5,
+      "impact": 1.87,
+      "minutes": 34.6,
       "player": "LaMelo Ball",
       "rating": 2.6
      },
      {
-      "impact": 1.45,
-      "minutes": 37.7,
+      "impact": 1.37,
+      "minutes": 35.7,
       "player": "Rudy Gobert",
       "rating": 1.85
      },
      {
-      "impact": 1.1,
-      "minutes": 40.1,
+      "impact": 1.04,
+      "minutes": 38.0,
       "player": "Jaden McDaniels",
       "rating": 1.31
      },
      {
-      "impact": 0.52,
-      "minutes": 24.6,
+      "impact": 0.76,
+      "minutes": 35.9,
       "player": "Jonathan Kuminga",
       "rating": 1.02
      },
      {
-      "impact": 0.32,
-      "minutes": 26.1,
+      "impact": 0.31,
+      "minutes": 24.7,
       "player": "Trey Lyles",
       "rating": 0.59
      },
      {
       "impact": 0.01,
-      "minutes": 1.8,
+      "minutes": 1.7,
       "player": "Isaiah Evans",
       "rating": 0.29
      },
      {
-      "impact": -0.09,
-      "minutes": 6.8,
+      "impact": -0.08,
+      "minutes": 6.5,
       "player": "Rocco Zikarsky",
       "rating": -0.61
      },
      {
-      "impact": -0.15,
-      "minutes": 15.8,
+      "impact": -0.14,
+      "minutes": 15.0,
       "player": "Zyon Pullin",
       "rating": -0.46
      }
