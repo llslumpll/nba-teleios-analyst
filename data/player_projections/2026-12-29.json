@@ -18797,7 +18797,7 @@
   "frozen_at": "2026-12-30 01:50 UTC",
   "game_id": 401910217,
   "home": "POR",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -22455,7 +22455,7 @@
   "frozen_at": "2026-12-30 01:50 UTC",
   "game_id": 401910218,
   "home": "SAC",
-  "locked": false,
+  "locked": true,
   "players": [
    {
     "market": {
@@ -25707,7 +25707,7 @@
  "401910219": {
   "away": "HOU",
   "date": "2026-12-29",
-  "frozen_at": "2026-12-30 01:50 UTC",
+  "frozen_at": "2026-12-30 03:27 UTC",
   "game_id": 401910219,
   "home": "LAL",
   "locked": false,
@@ -25716,33 +25716,168 @@
     "market": {
      "ast": {
       "line": 5.5,
+      "market_p_over": 0.62,
+      "teleios_p_over": 0.6398,
+      "teleios_p_over_raw": 0.5863
+     },
+     "fg3m": {
+      "line": 0.5,
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.4369,
+      "teleios_p_over_raw": 0.294
+     },
+     "pra": {
+      "line": 39.5,
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.4471,
+      "teleios_p_over_raw": 0.416
+     },
+     "pts": {
+      "line": 19.5,
+      "market_p_over": 0.615,
+      "teleios_p_over": 0.5961,
+      "teleios_p_over_raw": 0.6078
+     },
+     "reb": {
+      "line": 9.5,
       "market_p_over": 0.455,
-      "teleios_p_over": 0.483,
-      "teleios_p_over_raw": 0.3926
+      "teleios_p_over": 0.4639,
+      "teleios_p_over_raw": 0.4098
+     }
+    },
+    "minutes": 31.7,
+    "opp": "LAL",
+    "pid": 4871144,
+    "player": "Alperen Sengun",
+    "proj": {
+     "ast": 6.44,
+     "blk": 0.81,
+     "fg3m": 0.54,
+     "pra": 37.24,
+     "pts": 21.72,
+     "reb": 8.99,
+     "stl": 1.09,
+     "tov": 2.92
+    },
+    "proj_raw": {
+     "ast": 6.77,
+     "fg3m": 0.73,
+     "pra": 37.07,
+     "pts": 21.63,
+     "reb": 8.66
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      4.0,
+      8.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      1.0
+     ],
+     "pra": [
+      30.1,
+      44.4
+     ],
+     "pts": [
+      16.3,
+      27.2
+     ],
+     "reb": [
+      6.0,
+      11.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      1.0,
+      4.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      3.0,
+      10.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      2.0
+     ],
+     "pra": [
+      23.6,
+      50.9
+     ],
+     "pts": [
+      11.3,
+      32.1
+     ],
+     "reb": [
+      5.0,
+      14.0
+     ],
+     "stl": [
+      0.0,
+      3.0
+     ],
+     "tov": [
+      0.0,
+      6.0
+     ]
+    },
+    "season_avg": {
+     "ast": 7.25,
+     "blk": 0.82,
+     "fg3m": 0.93,
+     "pra": 39.46,
+     "pts": 23.0,
+     "reb": 9.21,
+     "stl": 0.93,
+     "tov": 2.86
+    },
+    "team": "HOU"
+   },
+   {
+    "market": {
+     "ast": {
+      "line": 5.5,
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.4573,
+      "teleios_p_over_raw": 0.3631
      },
      "fg3m": {
       "line": 2.5,
-      "market_p_over": 0.44,
-      "teleios_p_over": 0.4695,
-      "teleios_p_over_raw": 0.3284
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.4434,
+      "teleios_p_over_raw": 0.3007
      },
      "pra": {
       "line": 34.5,
-      "market_p_over": 0.485,
-      "teleios_p_over": 0.4757,
-      "teleios_p_over_raw": 0.4506
+      "market_p_over": 0.445,
+      "teleios_p_over": 0.4477,
+      "teleios_p_over_raw": 0.4167
      },
      "pts": {
       "line": 24.5,
-      "market_p_over": 0.515,
-      "teleios_p_over": 0.4958,
-      "teleios_p_over_raw": 0.4856
+      "market_p_over": 0.475,
+      "teleios_p_over": 0.4685,
+      "teleios_p_over_raw": 0.4523
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.555,
-      "teleios_p_over": 0.531,
-      "teleios_p_over_raw": 0.4909
+      "market_p_over": 0.54,
+      "teleios_p_over": 0.5207,
+      "teleios_p_over_raw": 0.4783
      }
     },
     "minutes": 30.9,
@@ -25750,27 +25885,27 @@
     "pid": 4066457,
     "player": "Austin Reaves",
     "proj": {
-     "ast": 5.07,
+     "ast": 4.87,
      "blk": 0.23,
-     "fg3m": 2.11,
-     "pra": 33.25,
-     "pts": 24.19,
-     "reb": 3.75,
+     "fg3m": 1.96,
+     "pra": 32.41,
+     "pts": 23.49,
+     "reb": 3.68,
      "stl": 0.94,
      "tov": 2.7
     },
     "proj_raw": {
-     "ast": 4.59,
-     "fg3m": 2.04,
-     "pra": 29.78,
-     "pts": 21.67,
-     "reb": 3.52
+     "ast": 4.58,
+     "fg3m": 2.03,
+     "pra": 29.71,
+     "pts": 21.62,
+     "reb": 3.51
     },
     "questionable": false,
     "range50": {
      "ast": [
       3.0,
-      7.0
+      6.0
      ],
      "blk": [
       0.0,
@@ -25781,12 +25916,12 @@
       3.0
      ],
      "pra": [
-      26.5,
-      40.0
+      25.7,
+      39.1
      ],
      "pts": [
-      18.4,
-      30.0
+      17.8,
+      29.2
      ],
      "reb": [
       2.0,
@@ -25804,7 +25939,7 @@
     "range80": {
      "ast": [
       2.0,
-      9.0
+      8.0
      ],
      "blk": [
       0.0,
@@ -25815,12 +25950,12 @@
       5.0
      ],
      "pra": [
-      20.4,
-      46.1
+      19.7,
+      45.1
      ],
      "pts": [
-      13.2,
-      35.2
+      12.7,
+      34.3
      ],
      "reb": [
       1.0,
@@ -25850,28 +25985,163 @@
    {
     "market": {
      "ast": {
+      "line": 3.5,
+      "market_p_over": 0.485,
+      "teleios_p_over": 0.5233,
+      "teleios_p_over_raw": 0.4405
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5386,
+      "teleios_p_over_raw": 0.4068
+     },
+     "pra": {
+      "line": 29.5,
+      "market_p_over": 0.505,
+      "teleios_p_over": 0.5115,
+      "teleios_p_over_raw": 0.4941
+     },
+     "pts": {
+      "line": 19.5,
+      "market_p_over": 0.615,
+      "teleios_p_over": 0.5864,
+      "teleios_p_over_raw": 0.596
+     },
+     "reb": {
+      "line": 3.5,
+      "market_p_over": 0.655,
+      "teleios_p_over": 0.6129,
+      "teleios_p_over_raw": 0.5922
+     }
+    },
+    "minutes": 30.6,
+    "opp": "LAL",
+    "pid": 3202,
+    "player": "Kevin Durant",
+    "proj": {
+     "ast": 3.48,
+     "blk": 0.61,
+     "fg3m": 1.66,
+     "pra": 29.36,
+     "pts": 21.46,
+     "reb": 4.35,
+     "stl": 0.77,
+     "tov": 2.59
+    },
+    "proj_raw": {
+     "ast": 3.75,
+     "fg3m": 1.64,
+     "pra": 28.34,
+     "pts": 20.33,
+     "reb": 4.26
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      2.0,
+      5.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      2.0
+     ],
+     "pra": [
+      23.0,
+      35.7
+     ],
+     "pts": [
+      16.0,
+      26.9
+     ],
+     "reb": [
+      3.0,
+      6.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      1.0,
+      4.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      1.0,
+      6.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      4.0
+     ],
+     "pra": [
+      17.2,
+      41.5
+     ],
+     "pts": [
+      11.1,
+      31.8
+     ],
+     "reb": [
+      1.0,
+      8.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      5.0
+     ]
+    },
+    "season_avg": {
+     "ast": 3.77,
+     "blk": 0.71,
+     "fg3m": 1.58,
+     "pra": 30.03,
+     "pts": 21.48,
+     "reb": 4.77,
+     "stl": 0.58,
+     "tov": 2.48
+    },
+    "team": "HOU"
+   },
+   {
+    "market": {
+     "ast": {
       "line": 7.5,
-      "market_p_over": 0.405,
-      "teleios_p_over": 0.4499,
-      "teleios_p_over_raw": 0.3547
+      "market_p_over": 0.415,
+      "teleios_p_over": 0.4577,
+      "teleios_p_over_raw": 0.3634
      },
      "fg3m": {
       "line": 4.5,
-      "market_p_over": 0.415,
-      "teleios_p_over": 0.4696,
-      "teleios_p_over_raw": 0.3285
+      "market_p_over": 0.425,
+      "teleios_p_over": 0.4769,
+      "teleios_p_over_raw": 0.3364
      },
      "pra": {
       "line": 44.5,
-      "market_p_over": 0.515,
-      "teleios_p_over": 0.5056,
-      "teleios_p_over_raw": 0.4869
+      "market_p_over": 0.51,
+      "teleios_p_over": 0.5017,
+      "teleios_p_over_raw": 0.4821
      },
      "pts": {
       "line": 29.5,
-      "market_p_over": 0.605,
-      "teleios_p_over": 0.5728,
-      "teleios_p_over_raw": 0.5796
+      "market_p_over": 0.625,
+      "teleios_p_over": 0.5848,
+      "teleios_p_over_raw": 0.5942
      },
      "reb": {
       "line": 5.5,
@@ -25885,23 +26155,23 @@
     "pid": 3945274,
     "player": "Luka Doncic",
     "proj": {
-     "ast": 6.64,
+     "ast": 6.71,
      "blk": 0.39,
-     "fg3m": 3.76,
-     "pra": 44.12,
-     "pts": 31.46,
+     "fg3m": 3.82,
+     "pra": 43.98,
+     "pts": 31.84,
      "reb": 5.62,
      "stl": 1.31,
-     "tov": 3.58
+     "tov": 3.57
     },
     "proj_raw": {
-     "ast": 6.34,
-     "fg3m": 3.65,
-     "pra": 40.85,
-     "pts": 29.24,
-     "reb": 5.26
+     "ast": 6.33,
+     "fg3m": 3.64,
+     "pra": 40.75,
+     "pts": 29.17,
+     "reb": 5.25
     },
-    "questionable": true,
+    "questionable": false,
     "range50": {
      "ast": [
       4.0,
@@ -25916,12 +26186,12 @@
       5.0
      ],
      "pra": [
-      36.3,
-      51.9
+      36.2,
+      51.8
      ],
      "pts": [
-      24.9,
-      38.0
+      25.2,
+      38.5
      ],
      "reb": [
       4.0,
@@ -25950,12 +26220,12 @@
       8.0
      ],
      "pra": [
-      29.3,
-      59.0
+      29.2,
+      58.8
      ],
      "pts": [
-      19.0,
-      44.0
+      19.3,
+      44.4
      ],
      "reb": [
       2.0,
@@ -25985,62 +26255,62 @@
    {
     "market": {
      "ast": {
-      "line": 5.5,
-      "market_p_over": 0.635,
-      "teleios_p_over": 0.6408,
-      "teleios_p_over_raw": 0.5876
+      "line": 3.5,
+      "market_p_over": 0.445,
+      "teleios_p_over": 0.476,
+      "teleios_p_over_raw": 0.3845
      },
      "fg3m": {
       "line": 0.5,
-      "market_p_over": 0.505,
-      "teleios_p_over": 0.4499,
-      "teleios_p_over_raw": 0.3075
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.3285,
+      "teleios_p_over_raw": 0.1916
      },
      "pra": {
-      "line": 39.5,
-      "market_p_over": 0.4,
-      "teleios_p_over": 0.4198,
-      "teleios_p_over_raw": 0.3834
+      "line": 24.5,
+      "market_p_over": 0.62,
+      "teleios_p_over": 0.59,
+      "teleios_p_over_raw": 0.5902
      },
      "pts": {
-      "line": 19.5,
-      "market_p_over": 0.6,
-      "teleios_p_over": 0.578,
-      "teleios_p_over_raw": 0.5859
+      "line": 14.5,
+      "market_p_over": 0.59,
+      "teleios_p_over": 0.5678,
+      "teleios_p_over_raw": 0.5734
      },
      "reb": {
-      "line": 9.5,
-      "market_p_over": 0.425,
-      "teleios_p_over": 0.4344,
-      "teleios_p_over_raw": 0.3751
+      "line": 7.5,
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.4234,
+      "teleios_p_over_raw": 0.3624
      }
     },
-    "minutes": 29.9,
+    "minutes": 29.0,
     "opp": "LAL",
-    "pid": 4871144,
-    "player": "Alperen Sengun",
+    "pid": 4684740,
+    "player": "Amen Thompson",
     "proj": {
-     "ast": 6.45,
-     "blk": 0.76,
-     "fg3m": 0.57,
-     "pra": 36.38,
-     "pts": 21.24,
-     "reb": 8.67,
-     "stl": 1.03,
-     "tov": 2.76
+     "ast": 3.18,
+     "blk": 0.53,
+     "fg3m": 0.33,
+     "pra": 26.55,
+     "pts": 15.78,
+     "reb": 6.7,
+     "stl": 1.04,
+     "tov": 1.75
     },
     "proj_raw": {
-     "ast": 6.39,
-     "fg3m": 0.69,
-     "pra": 34.99,
-     "pts": 20.42,
-     "reb": 8.18
+     "ast": 3.14,
+     "fg3m": 0.45,
+     "pra": 24.19,
+     "pts": 14.88,
+     "reb": 6.17
     },
     "questionable": false,
     "range50": {
      "ast": [
-      4.0,
-      8.0
+      2.0,
+      4.0
      ],
      "blk": [
       0.0,
@@ -26048,33 +26318,33 @@
      ],
      "fg3m": [
       0.0,
-      1.0
+      0.0
      ],
      "pra": [
-      29.3,
-      43.5
+      20.5,
+      32.6
      ],
      "pts": [
-      15.8,
-      26.7
+      11.1,
+      20.4
      ],
      "reb": [
-      6.0,
-      11.0
+      4.0,
+      9.0
      ],
      "stl": [
       0.0,
       2.0
      ],
      "tov": [
-      1.0,
-      4.0
+      0.0,
+      3.0
      ]
     },
     "range80": {
      "ast": [
-      3.0,
-      10.0
+      1.0,
+      6.0
      ],
      "blk": [
       0.0,
@@ -26082,19 +26352,19 @@
      ],
      "fg3m": [
       0.0,
-      2.0
+      1.0
      ],
      "pra": [
-      22.9,
-      49.9
+      15.0,
+      38.1
      ],
      "pts": [
-      11.0,
-      31.5
+      6.9,
+      24.6
      ],
      "reb": [
-      4.0,
-      13.0
+      3.0,
+      11.0
      ],
      "stl": [
       0.0,
@@ -26102,153 +26372,18 @@
      ],
      "tov": [
       0.0,
-      6.0
-     ]
-    },
-    "season_avg": {
-     "ast": 7.25,
-     "blk": 0.82,
-     "fg3m": 0.93,
-     "pra": 39.46,
-     "pts": 23.0,
-     "reb": 9.21,
-     "stl": 0.93,
-     "tov": 2.86
-    },
-    "team": "HOU"
-   },
-   {
-    "market": {
-     "ast": {
-      "line": 3.5,
-      "market_p_over": 0.485,
-      "teleios_p_over": 0.5172,
-      "teleios_p_over_raw": 0.4331
-     },
-     "fg3m": {
-      "line": 1.5,
-      "market_p_over": 0.525,
-      "teleios_p_over": 0.5268,
-      "teleios_p_over_raw": 0.3928
-     },
-     "pra": {
-      "line": 29.5,
-      "market_p_over": 0.485,
-      "teleios_p_over": 0.487,
-      "teleios_p_over_raw": 0.4642
-     },
-     "pts": {
-      "line": 19.5,
-      "market_p_over": 0.6,
-      "teleios_p_over": 0.5687,
-      "teleios_p_over_raw": 0.5746
-     },
-     "reb": {
-      "line": 3.5,
-      "market_p_over": 0.63,
-      "teleios_p_over": 0.5922,
-      "teleios_p_over_raw": 0.5664
-     }
-    },
-    "minutes": 28.8,
-    "opp": "LAL",
-    "pid": 3202,
-    "player": "Kevin Durant",
-    "proj": {
-     "ast": 3.44,
-     "blk": 0.58,
-     "fg3m": 1.6,
-     "pra": 28.66,
-     "pts": 21.0,
-     "reb": 4.19,
-     "stl": 0.73,
-     "tov": 2.44
-    },
-    "proj_raw": {
-     "ast": 3.54,
-     "fg3m": 1.55,
-     "pra": 26.75,
-     "pts": 19.19,
-     "reb": 4.03
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      2.0,
-      5.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      2.0
-     ],
-     "pra": [
-      22.4,
-      35.0
-     ],
-     "pts": [
-      15.6,
-      26.4
-     ],
-     "reb": [
-      2.0,
-      6.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      1.0,
       4.0
      ]
     },
-    "range80": {
-     "ast": [
-      1.0,
-      6.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      4.0
-     ],
-     "pra": [
-      16.7,
-      40.6
-     ],
-     "pts": [
-      10.8,
-      31.2
-     ],
-     "reb": [
-      1.0,
-      7.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      5.0
-     ]
-    },
     "season_avg": {
-     "ast": 3.77,
-     "blk": 0.71,
-     "fg3m": 1.58,
-     "pra": 30.03,
-     "pts": 21.48,
-     "reb": 4.77,
-     "stl": 0.58,
-     "tov": 2.48
+     "ast": 3.13,
+     "blk": 0.6,
+     "fg3m": 0.6,
+     "pra": 26.7,
+     "pts": 16.57,
+     "reb": 7.0,
+     "stl": 0.83,
+     "tov": 1.67
     },
     "team": "HOU"
    },
@@ -26256,27 +26391,27 @@
     "market": {
      "ast": {
       "line": 1.5,
-      "market_p_over": 0.535,
-      "teleios_p_over": 0.5378,
-      "teleios_p_over_raw": 0.4581
+      "market_p_over": 0.52,
+      "teleios_p_over": 0.5263,
+      "teleios_p_over_raw": 0.4441
      },
      "pra": {
       "line": 24.5,
-      "market_p_over": 0.435,
-      "teleios_p_over": 0.4477,
-      "teleios_p_over_raw": 0.4167
+      "market_p_over": 0.42,
+      "teleios_p_over": 0.4367,
+      "teleios_p_over_raw": 0.4036
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.58,
-      "teleios_p_over": 0.5647,
-      "teleios_p_over_raw": 0.5697
+      "market_p_over": 0.575,
+      "teleios_p_over": 0.5614,
+      "teleios_p_over_raw": 0.5657
      },
      "reb": {
       "line": 11.5,
-      "market_p_over": 0.4,
-      "teleios_p_over": 0.4095,
-      "teleios_p_over_raw": 0.3463
+      "market_p_over": 0.405,
+      "teleios_p_over": 0.4128,
+      "teleios_p_over_raw": 0.3501
      }
     },
     "minutes": 27.8,
@@ -26284,25 +26419,25 @@
     "pid": 4433136,
     "player": "Walker Kessler",
     "proj": {
-     "ast": 1.66,
+     "ast": 1.61,
      "blk": 1.95,
-     "fg3m": 0.09,
-     "pra": 22.75,
-     "pts": 10.49,
-     "reb": 10.25,
+     "fg3m": 0.08,
+     "pra": 22.48,
+     "pts": 10.43,
+     "reb": 10.29,
      "stl": 0.87,
-     "tov": 1.47
+     "tov": 1.46
     },
     "proj_raw": {
-     "ast": 1.79,
-     "pra": 21.41,
-     "pts": 10.12,
-     "reb": 9.51
+     "ast": 1.78,
+     "pra": 21.36,
+     "pts": 10.09,
+     "reb": 9.49
     },
     "questionable": false,
     "range50": {
      "ast": [
-      1.0,
+      0.0,
       2.0
      ],
      "blk": [
@@ -26314,12 +26449,12 @@
       0.0
      ],
      "pra": [
-      17.1,
-      28.4
+      16.9,
+      28.1
      ],
      "pts": [
-      6.7,
-      14.3
+      6.6,
+      14.2
      ],
      "reb": [
       7.0,
@@ -26348,15 +26483,15 @@
       0.0
      ],
      "pra": [
-      12.1,
-      33.4
+      11.9,
+      33.1
      ],
      "pts": [
-      3.3,
-      17.7
+      3.2,
+      17.6
      ],
      "reb": [
-      5.0,
+      6.0,
       15.0
      ],
      "stl": [
@@ -26382,140 +26517,25 @@
    },
    {
     "market": {
-     "ast": {
-      "line": 3.5,
-      "market_p_over": 0.425,
-      "teleios_p_over": 0.4563,
-      "teleios_p_over_raw": 0.3619
-     },
      "fg3m": {
-      "line": 0.5,
-      "market_p_over": 0.41,
-      "teleios_p_over": 0.3161,
-      "teleios_p_over_raw": 0.1811
-     },
-     "pra": {
-      "line": 24.5,
-      "market_p_over": 0.575,
-      "teleios_p_over": 0.5522,
-      "teleios_p_over_raw": 0.5439
+      "line": 1.5,
+      "market_p_over": 0.415,
+      "teleios_p_over": 0.4573,
+      "teleios_p_over_raw": 0.3153
      },
      "pts": {
-      "line": 14.5,
-      "market_p_over": 0.575,
-      "teleios_p_over": 0.551,
-      "teleios_p_over_raw": 0.553
+      "line": 9.5,
+      "market_p_over": 0.47,
+      "teleios_p_over": 0.5185,
+      "teleios_p_over_raw": 0.5133
      },
      "reb": {
-      "line": 7.5,
-      "market_p_over": 0.385,
-      "teleios_p_over": 0.3899,
-      "teleios_p_over_raw": 0.3241
+      "line": 1.5,
+      "market_p_over": 0.7,
+      "teleios_p_over": 0.6441,
+      "teleios_p_over_raw": 0.6309
      }
     },
-    "minutes": 27.3,
-    "opp": "LAL",
-    "pid": 4684740,
-    "player": "Amen Thompson",
-    "proj": {
-     "ast": 3.06,
-     "blk": 0.5,
-     "fg3m": 0.31,
-     "pra": 25.47,
-     "pts": 15.41,
-     "reb": 6.39,
-     "stl": 0.98,
-     "tov": 1.66
-    },
-    "proj_raw": {
-     "ast": 2.97,
-     "fg3m": 0.43,
-     "pra": 22.83,
-     "pts": 14.05,
-     "reb": 5.82
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      2.0,
-      4.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      19.5,
-      31.4
-     ],
-     "pts": [
-      10.8,
-      20.0
-     ],
-     "reb": [
-      4.0,
-      8.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      1.0,
-      6.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      1.0
-     ],
-     "pra": [
-      14.2,
-      36.8
-     ],
-     "pts": [
-      6.7,
-      24.2
-     ],
-     "reb": [
-      3.0,
-      10.0
-     ],
-     "stl": [
-      0.0,
-      3.0
-     ],
-     "tov": [
-      0.0,
-      4.0
-     ]
-    },
-    "season_avg": {
-     "ast": 3.13,
-     "blk": 0.6,
-     "fg3m": 0.6,
-     "pra": 26.7,
-     "pts": 16.57,
-     "reb": 7.0,
-     "stl": 0.83,
-     "tov": 1.67
-    },
-    "team": "HOU"
-   },
-   {
     "minutes": 27.0,
     "opp": "HOU",
     "pid": 4397014,
@@ -26523,12 +26543,17 @@
     "proj": {
      "ast": 2.79,
      "blk": 0.23,
-     "fg3m": 1.69,
-     "pra": 17.61,
-     "pts": 12.07,
-     "reb": 2.75,
-     "stl": 0.8,
-     "tov": 1.58
+     "fg3m": 1.28,
+     "pra": 17.57,
+     "pts": 9.68,
+     "reb": 2.34,
+     "stl": 0.79,
+     "tov": 1.57
+    },
+    "proj_raw": {
+     "fg3m": 1.68,
+     "pts": 12.04,
+     "reb": 2.74
     },
     "questionable": false,
     "range50": {
@@ -26542,19 +26567,19 @@
      ],
      "fg3m": [
       0.0,
-      3.0
+      2.0
      ],
      "pra": [
-      12.7,
+      12.6,
       22.5
      ],
      "pts": [
-      8.0,
-      16.1
+      6.0,
+      13.3
      ],
      "reb": [
       1.0,
-      4.0
+      3.0
      ],
      "stl": [
       0.0,
@@ -26576,18 +26601,18 @@
      ],
      "fg3m": [
       0.0,
-      4.0
+      3.0
      ],
      "pra": [
       8.2,
-      27.0
+      26.9
      ],
      "pts": [
-      4.3,
-      19.8
+      2.7,
+      16.6
      ],
      "reb": [
-      1.0,
+      0.0,
       5.0
      ],
      "stl": [
@@ -26615,55 +26640,55 @@
     "market": {
      "ast": {
       "line": 5.5,
-      "market_p_over": 0.435,
+      "market_p_over": 0.425,
       "teleios_p_over": 0.469,
       "teleios_p_over_raw": 0.3764
      },
      "fg3m": {
       "line": 2.5,
-      "market_p_over": 0.445,
-      "teleios_p_over": 0.4746,
-      "teleios_p_over_raw": 0.3339
+      "market_p_over": 0.46,
+      "teleios_p_over": 0.4912,
+      "teleios_p_over_raw": 0.3522
      },
      "pra": {
       "line": 19.5,
-      "market_p_over": 0.495,
-      "teleios_p_over": 0.4922,
-      "teleios_p_over_raw": 0.4706
+      "market_p_over": 0.505,
+      "teleios_p_over": 0.5078,
+      "teleios_p_over_raw": 0.4896
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.61,
-      "teleios_p_over": 0.584,
-      "teleios_p_over_raw": 0.5931
+      "market_p_over": 0.62,
+      "teleios_p_over": 0.5958,
+      "teleios_p_over_raw": 0.6075
      },
      "reb": {
       "line": 3.5,
-      "market_p_over": 0.305,
-      "teleios_p_over": 0.3008,
-      "teleios_p_over_raw": 0.2282
+      "market_p_over": 0.295,
+      "teleios_p_over": 0.2954,
+      "teleios_p_over_raw": 0.2228
      }
     },
-    "minutes": 25.1,
+    "minutes": 26.6,
     "opp": "LAL",
     "pid": 2991230,
     "player": "Fred VanVleet",
     "proj": {
      "ast": 4.96,
-     "blk": 0.32,
-     "fg3m": 2.14,
-     "pra": 18.94,
-     "pts": 10.85,
-     "reb": 2.35,
-     "stl": 1.1,
-     "tov": 1.06
+     "blk": 0.34,
+     "fg3m": 2.24,
+     "pra": 19.3,
+     "pts": 11.08,
+     "reb": 2.32,
+     "stl": 1.17,
+     "tov": 1.13
     },
     "proj_raw": {
-     "ast": 4.62,
-     "fg3m": 2.08,
-     "pra": 17.1,
-     "pts": 10.26,
-     "reb": 2.22
+     "ast": 4.89,
+     "fg3m": 2.2,
+     "pra": 18.12,
+     "pts": 10.87,
+     "reb": 2.36
     },
     "questionable": false,
     "range50": {
@@ -26676,16 +26701,16 @@
       0.0
      ],
      "fg3m": [
-      0.0,
+      1.0,
       3.0
      ],
      "pra": [
-      13.8,
-      24.1
+      14.1,
+      24.5
      ],
      "pts": [
-      7.0,
-      14.7
+      7.2,
+      15.0
      ],
      "reb": [
       1.0,
@@ -26714,12 +26739,12 @@
       5.0
      ],
      "pra": [
-      9.2,
-      28.7
+      9.5,
+      29.1
      ],
      "pts": [
-      3.5,
-      18.2
+      3.7,
+      18.5
      ],
      "reb": [
       0.0,
@@ -26750,27 +26775,162 @@
     "market": {
      "ast": {
       "line": 1.5,
-      "market_p_over": 0.485,
-      "teleios_p_over": 0.4976,
-      "teleios_p_over_raw": 0.4098
+      "market_p_over": 0.455,
+      "teleios_p_over": 0.4646,
+      "teleios_p_over_raw": 0.3714
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.58,
+      "teleios_p_over": 0.5651,
+      "teleios_p_over_raw": 0.4387
+     },
+     "pra": {
+      "line": 19.5,
+      "market_p_over": 0.615,
+      "teleios_p_over": 0.5802,
+      "teleios_p_over_raw": 0.5782
+     },
+     "pts": {
+      "line": 14.5,
+      "market_p_over": 0.47,
+      "teleios_p_over": 0.4608,
+      "teleios_p_over_raw": 0.443
+     },
+     "reb": {
+      "line": 5.5,
+      "market_p_over": 0.58,
+      "teleios_p_over": 0.5441,
+      "teleios_p_over_raw": 0.5069
+     }
+    },
+    "minutes": 25.1,
+    "opp": "LAL",
+    "pid": 4432639,
+    "player": "Jabari Smith Jr.",
+    "proj": {
+     "ast": 1.36,
+     "blk": 0.61,
+     "fg3m": 1.8,
+     "pra": 21.08,
+     "pts": 13.58,
+     "reb": 5.86,
+     "stl": 0.64,
+     "tov": 0.87
+    },
+    "proj_raw": {
+     "ast": 1.48,
+     "fg3m": 1.62,
+     "pra": 18.39,
+     "pts": 11.89,
+     "reb": 5.02
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      3.0
+     ],
+     "pra": [
+      15.7,
+      26.5
+     ],
+     "pts": [
+      9.3,
+      17.9
+     ],
+     "reb": [
+      4.0,
+      8.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      1.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      3.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      4.0
+     ],
+     "pra": [
+      10.8,
+      31.3
+     ],
+     "pts": [
+      5.4,
+      21.8
+     ],
+     "reb": [
+      2.0,
+      10.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "season_avg": {
+     "ast": 1.87,
+     "blk": 0.8,
+     "fg3m": 2.07,
+     "pra": 23.13,
+     "pts": 15.0,
+     "reb": 6.27,
+     "stl": 0.57,
+     "tov": 0.87
+    },
+    "team": "HOU"
+   },
+   {
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.46,
+      "teleios_p_over": 0.4801,
+      "teleios_p_over_raw": 0.3893
      },
      "fg3m": {
       "line": 0.5,
-      "market_p_over": 0.58,
-      "teleios_p_over": 0.5254,
-      "teleios_p_over_raw": 0.3913
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.5354,
+      "teleios_p_over_raw": 0.4029
      },
      "pra": {
       "line": 14.5,
-      "market_p_over": 0.365,
-      "teleios_p_over": 0.3899,
-      "teleios_p_over_raw": 0.3483
+      "market_p_over": 0.37,
+      "teleios_p_over": 0.3933,
+      "teleios_p_over_raw": 0.3523
      },
      "pts": {
       "line": 4.5,
-      "market_p_over": 0.69,
-      "teleios_p_over": 0.6431,
-      "teleios_p_over_raw": 0.6641
+      "market_p_over": 0.685,
+      "teleios_p_over": 0.6401,
+      "teleios_p_over_raw": 0.6606
      },
      "reb": {
       "line": 3.5,
@@ -26784,21 +26944,21 @@
     "pid": 4592691,
     "player": "Jake LaRavia",
     "proj": {
-     "ast": 1.49,
+     "ast": 1.42,
      "blk": 0.45,
-     "fg3m": 0.77,
-     "pra": 12.13,
-     "pts": 6.36,
+     "fg3m": 0.8,
+     "pra": 12.19,
+     "pts": 6.31,
      "reb": 3.78,
-     "stl": 1.07,
-     "tov": 0.97
+     "stl": 1.06,
+     "tov": 0.96
     },
     "proj_raw": {
      "ast": 1.66,
      "fg3m": 0.89,
-     "pra": 11.82,
-     "pts": 6.46,
-     "reb": 3.7
+     "pra": 11.79,
+     "pts": 6.44,
+     "reb": 3.69
     },
     "questionable": false,
     "range50": {
@@ -26815,8 +26975,8 @@
       1.0
      ],
      "pra": [
-      8.0,
-      16.2
+      8.1,
+      16.3
      ],
      "pts": [
       3.4,
@@ -26842,19 +27002,19 @@
      ],
      "blk": [
       0.0,
-      2.0
+      1.0
      ],
      "fg3m": [
       0.0,
       2.0
      ],
      "pra": [
-      4.3,
-      19.9
+      4.4,
+      20.0
      ],
      "pts": [
       0.7,
-      12.0
+      11.9
      ],
      "reb": [
       1.0,
@@ -26884,439 +27044,62 @@
    {
     "market": {
      "ast": {
-      "line": 1.5,
-      "market_p_over": 0.465,
-      "teleios_p_over": 0.4698,
-      "teleios_p_over_raw": 0.3774
+      "line": 3.5,
+      "market_p_over": 0.325,
+      "teleios_p_over": 0.366,
+      "teleios_p_over_raw": 0.2643
      },
      "fg3m": {
       "line": 1.5,
-      "market_p_over": 0.565,
-      "teleios_p_over": 0.5502,
-      "teleios_p_over_raw": 0.4206
+      "market_p_over": 0.415,
+      "teleios_p_over": 0.4183,
+      "teleios_p_over_raw": 0.2751
      },
      "pra": {
-      "line": 19.5,
-      "market_p_over": 0.595,
-      "teleios_p_over": 0.5595,
-      "teleios_p_over_raw": 0.5528
-     },
-     "pts": {
       "line": 14.5,
-      "market_p_over": 0.435,
-      "teleios_p_over": 0.4287,
-      "teleios_p_over_raw": 0.4042
-     },
-     "reb": {
-      "line": 5.5,
-      "market_p_over": 0.54,
-      "teleios_p_over": 0.5104,
-      "teleios_p_over_raw": 0.4658
-     }
-    },
-    "minutes": 23.6,
-    "opp": "LAL",
-    "pid": 4432639,
-    "player": "Jabari Smith Jr.",
-    "proj": {
-     "ast": 1.38,
-     "blk": 0.58,
-     "fg3m": 1.72,
-     "pra": 20.55,
-     "pts": 12.98,
-     "reb": 5.57,
-     "stl": 0.6,
-     "tov": 0.82
-    },
-    "proj_raw": {
-     "ast": 1.4,
-     "fg3m": 1.53,
-     "pra": 17.36,
-     "pts": 11.23,
-     "reb": 4.74
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      3.0
-     ],
-     "pra": [
-      15.2,
-      25.9
-     ],
-     "pts": [
-      8.7,
-      17.2
-     ],
-     "reb": [
-      4.0,
-      7.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      1.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      3.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      4.0
-     ],
-     "pra": [
-      10.4,
-      30.7
-     ],
-     "pts": [
-      4.9,
-      21.0
-     ],
-     "reb": [
-      2.0,
-      9.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "season_avg": {
-     "ast": 1.87,
-     "blk": 0.8,
-     "fg3m": 2.07,
-     "pra": 23.13,
-     "pts": 15.0,
-     "reb": 6.27,
-     "stl": 0.57,
-     "tov": 0.87
-    },
-    "team": "HOU"
-   },
-   {
-    "market": {
-     "fg3m": {
-      "line": 1.5,
-      "market_p_over": 0.365,
-      "teleios_p_over": 0.376,
-      "teleios_p_over_raw": 0.2342
+      "market_p_over": 0.375,
+      "teleios_p_over": 0.4002,
+      "teleios_p_over_raw": 0.3603
      },
      "pts": {
       "line": 9.5,
-      "market_p_over": 0.505,
-      "teleios_p_over": 0.5161,
-      "teleios_p_over_raw": 0.5103
-     },
-     "reb": {
-      "line": 5.5,
-      "market_p_over": 0.45,
-      "teleios_p_over": 0.4619,
-      "teleios_p_over_raw": 0.4074
-     }
-    },
-    "minutes": 22.2,
-    "opp": "LAL",
-    "pid": 4433192,
-    "player": "Tari Eason",
-    "proj": {
-     "ast": 1.55,
-     "blk": 0.82,
-     "fg3m": 0.96,
-     "pra": 16.72,
-     "pts": 9.64,
-     "reb": 5.17,
-     "stl": 1.02,
-     "tov": 1.3
-    },
-    "proj_raw": {
-     "fg3m": 1.18,
-     "pts": 9.92,
-     "reb": 5.25
-    },
-    "questionable": true,
-    "range50": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      1.0
-     ],
-     "pra": [
-      11.9,
-      21.5
-     ],
-     "pts": [
-      6.0,
-      13.3
-     ],
-     "reb": [
-      3.0,
-      7.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      4.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      3.0
-     ],
-     "pra": [
-      7.6,
-      25.9
-     ],
-     "pts": [
-      2.7,
-      16.6
-     ],
-     "reb": [
-      2.0,
-      9.0
-     ],
-     "stl": [
-      0.0,
-      3.0
-     ],
-     "tov": [
-      0.0,
-      3.0
-     ]
-    },
-    "season_avg": {
-     "ast": 1.65,
-     "blk": 1.0,
-     "fg3m": 1.26,
-     "pra": 18.26,
-     "pts": 10.77,
-     "reb": 5.84,
-     "stl": 1.1,
-     "tov": 1.45
-    },
-    "team": "HOU"
-   },
-   {
-    "market": {
-     "fg3m": {
-      "line": 1.5,
-      "market_p_over": 0.375,
-      "teleios_p_over": 0.3842,
-      "teleios_p_over_raw": 0.2419
-     },
-     "pts": {
-      "line": 4.5,
-      "market_p_over": 0.58,
-      "teleios_p_over": 0.5725,
-      "teleios_p_over_raw": 0.5791
+      "market_p_over": 0.335,
+      "teleios_p_over": 0.3459,
+      "teleios_p_over_raw": 0.3068
      },
      "reb": {
       "line": 1.5,
-      "market_p_over": 0.655,
-      "teleios_p_over": 0.5948,
-      "teleios_p_over_raw": 0.5696
+      "market_p_over": 0.67,
+      "teleios_p_over": 0.6156,
+      "teleios_p_over_raw": 0.5955
      }
     },
-    "minutes": 20.2,
-    "opp": "HOU",
-    "pid": 3907498,
-    "player": "Matisse Thybulle",
-    "proj": {
-     "ast": 0.92,
-     "blk": 0.6,
-     "fg3m": 0.99,
-     "pra": 8.52,
-     "pts": 5.3,
-     "reb": 2.07,
-     "stl": 1.45,
-     "tov": 0.87
-    },
-    "proj_raw": {
-     "fg3m": 1.17,
-     "pts": 5.54,
-     "reb": 2.06
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      0.0,
-      1.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      1.0
-     ],
-     "pra": [
-      5.1,
-      12.0
-     ],
-     "pts": [
-      2.6,
-      8.0
-     ],
-     "reb": [
-      1.0,
-      3.0
-     ],
-     "stl": [
-      0.0,
-      2.0
-     ],
-     "tov": [
-      0.0,
-      1.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      3.0
-     ],
-     "pra": [
-      2.0,
-      15.1
-     ],
-     "pts": [
-      0.2,
-      10.4
-     ],
-     "reb": [
-      0.0,
-      4.0
-     ],
-     "stl": [
-      0.0,
-      4.0
-     ],
-     "tov": [
-      0.0,
-      2.0
-     ]
-    },
-    "season_avg": {
-     "ast": 1.03,
-     "blk": 0.77,
-     "fg3m": 1.39,
-     "pra": 9.94,
-     "pts": 6.52,
-     "reb": 2.39,
-     "stl": 2.32,
-     "tov": 1.0
-    },
-    "team": "LAL"
-   },
-   {
-    "market": {
-     "ast": {
-      "line": 3.5,
-      "market_p_over": 0.31,
-      "teleios_p_over": 0.3479,
-      "teleios_p_over_raw": 0.246
-     },
-     "fg3m": {
-      "line": 1.5,
-      "market_p_over": 0.37,
-      "teleios_p_over": 0.3705,
-      "teleios_p_over_raw": 0.2291
-     },
-     "pra": {
-      "line": 14.5,
-      "market_p_over": 0.35,
-      "teleios_p_over": 0.372,
-      "teleios_p_over_raw": 0.3275
-     },
-     "pts": {
-      "line": 4.5,
-      "market_p_over": 0.695,
-      "teleios_p_over": 0.6461,
-      "teleios_p_over_raw": 0.6677
-     },
-     "reb": {
-      "line": 1.5,
-      "market_p_over": 0.66,
-      "teleios_p_over": 0.6044,
-      "teleios_p_over_raw": 0.5815
-     }
-    },
-    "minutes": 19.5,
+    "minutes": 20.7,
     "opp": "LAL",
     "pid": 2990992,
     "player": "Marcus Smart",
     "proj": {
-     "ast": 2.44,
-     "blk": 0.39,
-     "fg3m": 0.94,
-     "pra": 11.82,
-     "pts": 6.41,
-     "reb": 2.12,
-     "stl": 0.82,
-     "tov": 1.47
+     "ast": 2.54,
+     "blk": 0.41,
+     "fg3m": 1.12,
+     "pra": 12.31,
+     "pts": 7.15,
+     "reb": 2.18,
+     "stl": 0.87,
+     "tov": 1.55
     },
     "proj_raw": {
-     "ast": 2.59,
-     "fg3m": 1.08,
-     "pra": 11.35,
-     "pts": 6.51,
-     "reb": 2.25
+     "ast": 2.75,
+     "fg3m": 1.15,
+     "pra": 12.03,
+     "pts": 6.9,
+     "reb": 2.38
     },
     "questionable": false,
     "range50": {
      "ast": [
       1.0,
-      3.0
+      4.0
      ],
      "blk": [
       0.0,
@@ -27324,15 +27107,15 @@
      ],
      "fg3m": [
       0.0,
-      1.0
+      2.0
      ],
      "pra": [
-      7.8,
-      15.9
+      8.2,
+      16.4
      ],
      "pts": [
-      3.4,
-      9.4
+      4.0,
+      10.3
      ],
      "reb": [
       1.0,
@@ -27361,12 +27144,12 @@
       3.0
      ],
      "pra": [
-      4.1,
-      19.5
+      4.5,
+      20.2
      ],
      "pts": [
-      0.8,
-      12.1
+      1.2,
+      13.1
      ],
      "reb": [
       0.0,
@@ -27374,7 +27157,7 @@
      ],
      "stl": [
       0.0,
-      2.0
+      3.0
      ],
      "tov": [
       0.0,
@@ -27394,18 +27177,139 @@
     "team": "HOU"
    },
    {
+    "market": {
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.345,
+      "teleios_p_over": 0.3564,
+      "teleios_p_over_raw": 0.2162
+     },
+     "pts": {
+      "line": 4.5,
+      "market_p_over": 0.56,
+      "teleios_p_over": 0.5612,
+      "teleios_p_over_raw": 0.5654
+     },
+     "reb": {
+      "line": 1.5,
+      "market_p_over": 0.625,
+      "teleios_p_over": 0.575,
+      "teleios_p_over_raw": 0.5451
+     }
+    },
+    "minutes": 20.2,
+    "opp": "HOU",
+    "pid": 3907498,
+    "player": "Matisse Thybulle",
+    "proj": {
+     "ast": 0.91,
+     "blk": 0.6,
+     "fg3m": 0.89,
+     "pra": 8.5,
+     "pts": 5.15,
+     "reb": 1.97,
+     "stl": 1.45,
+     "tov": 0.87
+    },
+    "proj_raw": {
+     "fg3m": 1.17,
+     "pts": 5.53,
+     "reb": 2.06
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      1.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      1.0
+     ],
+     "pra": [
+      5.1,
+      11.9
+     ],
+     "pts": [
+      2.5,
+      7.8
+     ],
+     "reb": [
+      1.0,
+      3.0
+     ],
+     "stl": [
+      0.0,
+      2.0
+     ],
+     "tov": [
+      0.0,
+      1.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      3.0
+     ],
+     "pra": [
+      2.0,
+      15.0
+     ],
+     "pts": [
+      0.1,
+      10.2
+     ],
+     "reb": [
+      0.0,
+      4.0
+     ],
+     "stl": [
+      0.0,
+      4.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "season_avg": {
+     "ast": 1.03,
+     "blk": 0.77,
+     "fg3m": 1.39,
+     "pra": 9.94,
+     "pts": 6.52,
+     "reb": 2.39,
+     "stl": 2.32,
+     "tov": 1.0
+    },
+    "team": "LAL"
+   },
+   {
     "minutes": 17.9,
     "opp": "HOU",
     "pid": 4433137,
     "player": "Ziaire Williams",
     "proj": {
-     "ast": 1.04,
+     "ast": 1.03,
      "blk": 0.16,
      "fg3m": 1.25,
-     "pra": 10.4,
-     "pts": 7.25,
-     "reb": 2.12,
-     "stl": 0.78,
+     "pra": 10.37,
+     "pts": 7.23,
+     "reb": 2.11,
+     "stl": 0.77,
      "tov": 0.64
     },
     "questionable": false,
@@ -27490,19 +27394,44 @@
     "team": "LAL"
    },
    {
-    "minutes": 15.9,
+    "market": {
+     "ast": {
+      "line": 1.5,
+      "market_p_over": 0.595,
+      "teleios_p_over": 0.5895,
+      "teleios_p_over_raw": 0.5221
+     },
+     "fg3m": {
+      "line": 1.5,
+      "market_p_over": 0.535,
+      "teleios_p_over": 0.5406,
+      "teleios_p_over_raw": 0.4091
+     },
+     "pts": {
+      "line": 9.5,
+      "market_p_over": 0.395,
+      "teleios_p_over": 0.4087,
+      "teleios_p_over_raw": 0.3803
+     }
+    },
+    "minutes": 16.9,
     "opp": "LAL",
     "pid": 4711272,
     "player": "Reed Sheppard",
     "proj": {
-     "ast": 1.99,
-     "blk": 0.26,
-     "fg3m": 1.58,
-     "pra": 10.73,
-     "pts": 7.29,
-     "reb": 1.44,
-     "stl": 0.85,
-     "tov": 0.87
+     "ast": 1.9,
+     "blk": 0.28,
+     "fg3m": 1.67,
+     "pra": 11.37,
+     "pts": 8.0,
+     "reb": 1.53,
+     "stl": 0.9,
+     "tov": 0.92
+    },
+    "proj_raw": {
+     "ast": 2.11,
+     "fg3m": 1.68,
+     "pts": 7.73
     },
     "questionable": false,
     "range50": {
@@ -27519,12 +27448,12 @@
       2.0
      ],
      "pra": [
-      6.9,
-      14.6
+      7.4,
+      15.3
      ],
      "pts": [
-      4.1,
-      10.5
+      4.7,
+      11.3
      ],
      "reb": [
       0.0,
@@ -27553,12 +27482,12 @@
       4.0
      ],
      "pra": [
-      3.4,
-      18.1
+      3.8,
+      18.9
      ],
      "pts": [
-      1.3,
-      13.3
+      1.7,
+      14.3
      ],
      "reb": [
       0.0,
@@ -27566,11 +27495,11 @@
      ],
      "stl": [
       0.0,
-      2.0
+      3.0
      ],
      "tov": [
       0.0,
-      2.0
+      3.0
      ]
     },
     "season_avg": {
@@ -27594,8 +27523,8 @@
      "ast": 1.85,
      "blk": 0.16,
      "fg3m": 0.93,
-     "pra": 12.5,
-     "pts": 9.1,
+     "pra": 12.47,
+     "pts": 9.08,
      "reb": 1.55,
      "stl": 0.58,
      "tov": 1.26
@@ -27616,10 +27545,10 @@
      ],
      "pra": [
       8.3,
-      16.7
+      16.6
      ],
      "pts": [
-      5.6,
+      5.5,
       12.6
      ],
      "reb": [
@@ -27690,8 +27619,8 @@
      "ast": 0.97,
      "blk": 0.3,
      "fg3m": 0.78,
-     "pra": 9.24,
-     "pts": 5.61,
+     "pra": 9.22,
+     "pts": 5.6,
      "reb": 2.66,
      "stl": 0.49,
      "tov": 0.51
@@ -27711,7 +27640,7 @@
       1.0
      ],
      "pra": [
-      5.7,
+      5.6,
       12.8
      ],
      "pts": [
@@ -27778,19 +27707,19 @@
     "team": "LAL"
    },
    {
-    "minutes": 10.4,
+    "minutes": 11.0,
     "opp": "LAL",
     "pid": 2991235,
     "player": "Steven Adams",
     "proj": {
-     "ast": 0.7,
-     "blk": 0.27,
+     "ast": 0.74,
+     "blk": 0.29,
      "fg3m": 0.01,
-     "pra": 7.37,
-     "pts": 2.83,
-     "reb": 3.85,
-     "stl": 0.36,
-     "tov": 0.59
+     "pra": 7.81,
+     "pts": 2.99,
+     "reb": 4.08,
+     "stl": 0.39,
+     "tov": 0.63
     },
     "questionable": false,
     "range50": {
@@ -27807,12 +27736,12 @@
       0.0
      ],
      "pra": [
-      4.2,
-      10.6
+      4.5,
+      11.1
      ],
      "pts": [
-      0.9,
-      4.8
+      1.0,
+      5.0
      ],
      "reb": [
       2.0,
@@ -27841,12 +27770,12 @@
       0.0
      ],
      "pra": [
-      1.3,
-      13.4
+      1.6,
+      14.1
      ],
      "pts": [
       0.0,
-      6.6
+      6.9
      ],
      "reb": [
       1.0,
@@ -27874,19 +27803,19 @@
     "team": "HOU"
    },
    {
-    "minutes": 10.2,
+    "minutes": 10.8,
     "opp": "LAL",
     "pid": 5105553,
     "player": "Julian Phillips",
     "proj": {
-     "ast": 0.37,
-     "blk": 0.13,
-     "fg3m": 0.54,
-     "pra": 5.21,
-     "pts": 3.73,
-     "reb": 1.1,
-     "stl": 0.41,
-     "tov": 0.33
+     "ast": 0.4,
+     "blk": 0.14,
+     "fg3m": 0.58,
+     "pra": 5.52,
+     "pts": 3.95,
+     "reb": 1.17,
+     "stl": 0.43,
+     "tov": 0.35
     },
     "questionable": false,
     "range50": {
@@ -27903,12 +27832,12 @@
       1.0
      ],
      "pra": [
-      2.5,
-      7.9
+      2.8,
+      8.3
      ],
      "pts": [
-      1.5,
-      6.0
+      1.6,
+      6.3
      ],
      "reb": [
       0.0,
@@ -27930,19 +27859,19 @@
      ],
      "blk": [
       0.0,
-      0.0
+      1.0
      ],
      "fg3m": [
       0.0,
       2.0
      ],
      "pra": [
-      0.1,
-      10.3
+      0.3,
+      10.8
      ],
      "pts": [
       0.0,
-      8.0
+      8.4
      ],
      "reb": [
       0.0,
@@ -27970,19 +27899,19 @@
     "team": "HOU"
    },
    {
-    "minutes": 10.0,
+    "minutes": 10.6,
     "opp": "LAL",
     "pid": 4683860,
     "player": "Quadir Copeland",
     "proj": {
-     "ast": 1.29,
-     "blk": 0.14,
-     "fg3m": 0.31,
-     "pra": 7.03,
-     "pts": 4.52,
-     "reb": 1.23,
-     "stl": 0.38,
-     "tov": 0.66
+     "ast": 1.36,
+     "blk": 0.15,
+     "fg3m": 0.33,
+     "pra": 7.45,
+     "pts": 4.79,
+     "reb": 1.3,
+     "stl": 0.4,
+     "tov": 0.7
     },
     "questionable": false,
     "range50": {
@@ -27999,12 +27928,12 @@
       0.0
      ],
      "pra": [
-      3.9,
-      10.2
+      4.2,
+      10.7
      ],
      "pts": [
-      2.0,
-      7.0
+      2.2,
+      7.4
      ],
      "reb": [
       0.0,
@@ -28012,7 +27941,7 @@
      ],
      "stl": [
       0.0,
-      0.0
+      1.0
      ],
      "tov": [
       0.0,
@@ -28033,12 +27962,12 @@
       1.0
      ],
      "pra": [
-      1.1,
-      13.0
+      1.3,
+      13.6
      ],
      "pts": [
       0.0,
-      9.3
+      9.7
      ],
      "reb": [
       0.0,
@@ -28074,8 +28003,8 @@
      "ast": 0.59,
      "blk": 0.54,
      "fg3m": 0.09,
-     "pra": 5.12,
-     "pts": 2.69,
+     "pra": 5.1,
+     "pts": 2.68,
      "reb": 1.84,
      "stl": 0.41,
      "tov": 0.44
@@ -28095,7 +28024,7 @@
       0.0
      ],
      "pra": [
-      2.5,
+      2.4,
       7.8
      ],
      "pts": [
@@ -28162,18 +28091,114 @@
     "team": "LAL"
    },
    {
+    "minutes": 9.8,
+    "opp": "LAL",
+    "pid": 3102529,
+    "player": "Clint Capela",
+    "proj": {
+     "ast": 0.75,
+     "blk": 0.61,
+     "fg3m": 0.02,
+     "pra": 7.05,
+     "pts": 2.62,
+     "reb": 3.67,
+     "stl": 0.38,
+     "tov": 0.47
+    },
+    "questionable": false,
+    "range50": {
+     "ast": [
+      0.0,
+      1.0
+     ],
+     "blk": [
+      0.0,
+      1.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      3.9,
+      10.2
+     ],
+     "pts": [
+      0.7,
+      4.5
+     ],
+     "reb": [
+      2.0,
+      5.0
+     ],
+     "stl": [
+      0.0,
+      0.0
+     ],
+     "tov": [
+      0.0,
+      1.0
+     ]
+    },
+    "range80": {
+     "ast": [
+      0.0,
+      2.0
+     ],
+     "blk": [
+      0.0,
+      2.0
+     ],
+     "fg3m": [
+      0.0,
+      0.0
+     ],
+     "pra": [
+      1.1,
+      13.0
+     ],
+     "pts": [
+      0.0,
+      6.2
+     ],
+     "reb": [
+      1.0,
+      7.0
+     ],
+     "stl": [
+      0.0,
+      1.0
+     ],
+     "tov": [
+      0.0,
+      2.0
+     ]
+    },
+    "season_avg": {
+     "ast": 1.0,
+     "blk": 0.69,
+     "fg3m": 0.0,
+     "pra": 8.0,
+     "pts": 2.54,
+     "reb": 4.46,
+     "stl": 0.46,
+     "tov": 0.54
+    },
+    "team": "HOU"
+   },
+   {
     "minutes": 9.5,
     "opp": "HOU",
     "pid": 5105817,
     "player": "Carson Cooper",
     "proj": {
-     "ast": 1.2,
+     "ast": 1.19,
      "blk": 0.03,
      "fg3m": 0.07,
-     "pra": 6.05,
-     "pts": 2.16,
+     "pra": 6.03,
+     "pts": 2.15,
      "reb": 2.69,
-     "stl": 0.35,
+     "stl": 0.34,
      "tov": 0.41
     },
     "questionable": false,
@@ -28191,7 +28216,7 @@
       0.0
      ],
      "pra": [
-      3.2,
+      3.1,
       8.9
      ],
      "pts": [
@@ -28266,9 +28291,9 @@
      "ast": 0.69,
      "blk": 0.17,
      "fg3m": 0.11,
-     "pra": 5.13,
+     "pra": 5.12,
      "pts": 1.62,
-     "reb": 2.82,
+     "reb": 2.81,
      "stl": 0.43,
      "tov": 0.4
     },
@@ -28354,115 +28379,19 @@
     "team": "LAL"
    },
    {
-    "minutes": 9.3,
-    "opp": "LAL",
-    "pid": 3102529,
-    "player": "Clint Capela",
-    "proj": {
-     "ast": 0.71,
-     "blk": 0.58,
-     "fg3m": 0.02,
-     "pra": 6.65,
-     "pts": 2.47,
-     "reb": 3.47,
-     "stl": 0.36,
-     "tov": 0.44
-    },
-    "questionable": false,
-    "range50": {
-     "ast": [
-      0.0,
-      1.0
-     ],
-     "blk": [
-      0.0,
-      1.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      3.6,
-      9.7
-     ],
-     "pts": [
-      0.6,
-      4.3
-     ],
-     "reb": [
-      2.0,
-      5.0
-     ],
-     "stl": [
-      0.0,
-      0.0
-     ],
-     "tov": [
-      0.0,
-      1.0
-     ]
-    },
-    "range80": {
-     "ast": [
-      0.0,
-      2.0
-     ],
-     "blk": [
-      0.0,
-      2.0
-     ],
-     "fg3m": [
-      0.0,
-      0.0
-     ],
-     "pra": [
-      0.9,
-      12.4
-     ],
-     "pts": [
-      0.0,
-      6.0
-     ],
-     "reb": [
-      1.0,
-      6.0
-     ],
-     "stl": [
-      0.0,
-      1.0
-     ],
-     "tov": [
-      0.0,
-      1.0
-     ]
-    },
-    "season_avg": {
-     "ast": 1.0,
-     "blk": 0.69,
-     "fg3m": 0.0,
-     "pra": 8.0,
-     "pts": 2.54,
-     "reb": 4.46,
-     "stl": 0.46,
-     "tov": 0.54
-    },
-    "team": "HOU"
-   },
-   {
-    "minutes": 8.1,
+    "minutes": 8.7,
     "opp": "LAL",
     "pid": 3037789,
     "player": "Bogdan Bogdanovic",
     "proj": {
-     "ast": 0.85,
+     "ast": 0.9,
      "blk": 0.06,
-     "fg3m": 0.63,
-     "pra": 4.78,
-     "pts": 3.02,
-     "reb": 0.91,
-     "stl": 0.29,
-     "tov": 0.45
+     "fg3m": 0.67,
+     "pra": 5.07,
+     "pts": 3.2,
+     "reb": 0.97,
+     "stl": 0.31,
+     "tov": 0.48
     },
     "questionable": false,
     "range50": {
@@ -28479,16 +28408,16 @@
       1.0
      ],
      "pra": [
-      2.2,
-      7.4
+      2.4,
+      7.7
      ],
      "pts": [
-      1.0,
-      5.1
+      1.1,
+      5.3
      ],
      "reb": [
       0.0,
-      1.0
+      2.0
      ],
      "stl": [
       0.0,
@@ -28514,11 +28443,11 @@
      ],
      "pra": [
       0.0,
-      9.7
+      10.1
      ],
      "pts": [
       0.0,
-      6.9
+      7.2
      ],
      "reb": [
       0.0,
@@ -28552,11 +28481,11 @@
     "player": "Kevon Looney",
     "proj": {
      "ast": 0.54,
-     "blk": 0.15,
+     "blk": 0.14,
      "fg3m": 0.04,
-     "pra": 5.17,
+     "pra": 5.16,
      "pts": 1.84,
-     "reb": 2.79,
+     "reb": 2.78,
      "stl": 0.28,
      "tov": 0.22
     },
@@ -28576,7 +28505,7 @@
      ],
      "pra": [
       2.5,
-      7.9
+      7.8
      ],
      "pts": [
       0.2,
@@ -28610,7 +28539,7 @@
      ],
      "pra": [
       0.1,
-      10.3
+      10.2
      ],
      "pts": [
       0.0,
@@ -28642,19 +28571,19 @@
     "team": "LAL"
    },
    {
-    "minutes": 5.4,
+    "minutes": 5.7,
     "opp": "LAL",
     "pid": 4432827,
     "player": "Oscar Tshiebwe",
     "proj": {
-     "ast": 0.49,
-     "blk": 0.14,
+     "ast": 0.52,
+     "blk": 0.15,
      "fg3m": 0.01,
-     "pra": 4.99,
-     "pts": 2.31,
-     "reb": 2.19,
-     "stl": 0.21,
-     "tov": 0.29
+     "pra": 5.28,
+     "pts": 2.45,
+     "reb": 2.32,
+     "stl": 0.22,
+     "tov": 0.3
     },
     "questionable": false,
     "range50": {
@@ -28671,12 +28600,12 @@
       0.0
      ],
      "pra": [
-      2.4,
-      7.6
+      2.6,
+      8.0
      ],
      "pts": [
-      0.5,
-      4.1
+      0.6,
+      4.3
      ],
      "reb": [
       1.0,
@@ -28705,16 +28634,16 @@
       0.0
      ],
      "pra": [
-      0.0,
-      10.0
+      0.1,
+      10.4
      ],
      "pts": [
       0.0,
-      5.7
+      5.9
      ],
      "reb": [
       0.0,
-      4.0
+      5.0
      ],
      "stl": [
       0.0,
@@ -28738,19 +28667,19 @@
     "team": "HOU"
    },
    {
-    "minutes": 4.1,
+    "minutes": 4.4,
     "opp": "LAL",
     "pid": 5105837,
     "player": "Bruce Thornton",
     "proj": {
      "ast": 0.06,
-     "blk": 0.07,
-     "fg3m": 0.36,
-     "pra": 2.75,
-     "pts": 2.46,
-     "reb": 0.23,
-     "stl": 0.15,
-     "tov": 0.21
+     "blk": 0.08,
+     "fg3m": 0.38,
+     "pra": 2.91,
+     "pts": 2.61,
+     "reb": 0.24,
+     "stl": 0.16,
+     "tov": 0.22
     },
     "questionable": false,
     "range50": {
@@ -28767,12 +28696,12 @@
       0.0
      ],
      "pra": [
-      0.8,
-      4.7
+      0.9,
+      4.9
      ],
      "pts": [
-      0.6,
-      4.3
+      0.7,
+      4.5
      ],
      "reb": [
       0.0,
@@ -28802,11 +28731,11 @@
      ],
      "pra": [
       0.0,
-      6.5
+      6.7
      ],
      "pts": [
       0.0,
-      6.0
+      6.2
      ],
      "reb": [
       0.0,
@@ -28841,8 +28770,8 @@
     "proj": {
      "ast": 0.37,
      "blk": 0.02,
-     "fg3m": 0.43,
-     "pra": 2.91,
+     "fg3m": 0.42,
+     "pra": 2.9,
      "pts": 2.17,
      "reb": 0.37,
      "stl": 0.13,
@@ -28942,7 +28871,7 @@
      "pts": 1.52,
      "reb": 0.25,
      "stl": 0.15,
-     "tov": 0.25
+     "tov": 0.24
     },
     "questionable": false,
     "range50": {
@@ -29026,19 +28955,19 @@
     "team": "LAL"
    },
    {
-    "minutes": 3.7,
+    "minutes": 4.0,
     "opp": "LAL",
     "pid": 4592857,
     "player": "Isaiah Crawford",
     "proj": {
-     "ast": 0.19,
+     "ast": 0.2,
      "blk": 0.05,
-     "fg3m": 0.17,
-     "pra": 2.15,
-     "pts": 1.16,
-     "reb": 0.81,
-     "stl": 0.14,
-     "tov": 0.13
+     "fg3m": 0.18,
+     "pra": 2.28,
+     "pts": 1.23,
+     "reb": 0.86,
+     "stl": 0.15,
+     "tov": 0.14
     },
     "questionable": false,
     "range50": {
@@ -29055,12 +28984,12 @@
       0.0
      ],
      "pra": [
-      0.4,
-      3.9
+      0.5,
+      4.1
      ],
      "pts": [
       0.0,
-      2.4
+      2.5
      ],
      "reb": [
       0.0,
@@ -29090,11 +29019,11 @@
      ],
      "pra": [
       0.0,
-      5.4
+      5.7
      ],
      "pts": [
       0.0,
-      3.6
+      3.7
      ],
      "reb": [
       0.0,
@@ -29102,7 +29031,7 @@
      ],
      "stl": [
       0.0,
-      0.0
+      1.0
      ],
      "tov": [
       0.0,
@@ -29131,7 +29060,7 @@
      "blk": 0.08,
      "fg3m": 0.05,
      "pra": 1.74,
-     "pts": 0.92,
+     "pts": 0.91,
      "reb": 0.63,
      "stl": 0.13,
      "tov": 0.13
@@ -29190,7 +29119,7 @@
      ],
      "pts": [
       0.0,
-      3.1
+      3.0
      ],
      "reb": [
       0.0,
@@ -29218,19 +29147,19 @@
     "team": "LAL"
    },
    {
-    "minutes": 3.2,
+    "minutes": 3.4,
     "opp": "LAL",
     "pid": 3136777,
     "player": "Jae'Sean Tate",
     "proj": {
-     "ast": 0.25,
+     "ast": 0.27,
      "blk": 0.01,
-     "fg3m": 0.05,
-     "pra": 1.92,
-     "pts": 0.89,
-     "reb": 0.78,
-     "stl": 0.12,
-     "tov": 0.18
+     "fg3m": 0.06,
+     "pra": 2.04,
+     "pts": 0.95,
+     "reb": 0.82,
+     "stl": 0.13,
+     "tov": 0.19
     },
     "questionable": false,
     "range50": {
@@ -29247,12 +29176,12 @@
       0.0
      ],
      "pra": [
-      0.3,
-      3.6
+      0.4,
+      3.7
      ],
      "pts": [
       0.0,
-      2.0
+      2.1
      ],
      "reb": [
       0.0,
@@ -29282,11 +29211,11 @@
      ],
      "pra": [
       0.0,
-      5.0
+      5.2
      ],
      "pts": [
       0.0,
-      3.0
+      3.1
      ],
      "reb": [
       0.0,

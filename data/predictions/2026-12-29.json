@@ -1286,7 +1286,7 @@
   "frozen_at": "2026-12-30 01:50 UTC",
   "game_id": 401910217,
   "home": "POR",
-  "locked": false,
+  "locked": true,
   "margin": 5.05,
   "market_p_home": 0.765,
   "neutral": false,
@@ -1464,7 +1464,7 @@
   "frozen_at": "2026-12-30 01:50 UTC",
   "game_id": 401910218,
   "home": "SAC",
-  "locked": false,
+  "locked": true,
   "margin": -5.36,
   "market_p_home": 0.245,
   "neutral": false,
@@ -1653,31 +1653,31 @@
  },
  "401910219": {
   "away": "HOU",
-  "chance": 0.5422,
+  "chance": 0.5314,
   "date": "2026-12-29",
-  "edge_vs_market": -0.0018,
+  "edge_vs_market": 0.009,
   "first": {
    "at": "2026-12-28 07:22 UTC",
    "market_p_home": 0.49,
    "p_home": 0.4012,
    "spread": null
   },
-  "frozen_at": "2026-12-30 01:50 UTC",
+  "frozen_at": "2026-12-30 03:27 UTC",
   "game_id": 401910219,
   "home": "LAL",
   "locked": false,
-  "margin": -1.35,
+  "margin": -1.0,
   "market_p_home": 0.4596,
   "neutral": false,
-  "p_home": 0.4578,
+  "p_home": 0.4686,
   "pick": "HOU",
   "spread": {
-   "home_line": 2.5,
-   "market_p_home_cover": 0.515,
+   "home_line": 1.5,
+   "market_p_home_cover": 0.495,
    "pick": "LAL",
-   "pick_line": 2.5,
+   "pick_line": 1.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.5359
+   "teleios_p_home_cover": 0.5155
   },
   "tip_utc": "2026-12-30 03:30:00+00:00",
   "why": {
@@ -1686,7 +1686,14 @@
     "travel": 1.21
    },
    "out": {
-    "HOU": [],
+    "HOU": [
+     {
+      "minutes": 25.1,
+      "pid": 4433192,
+      "player": "Tari Eason",
+      "status": "Out"
+     }
+    ],
     "LAL": [
      {
       "minutes": 7.5,
@@ -1697,20 +1704,8 @@
     ]
    },
    "questionable": {
-    "HOU": [
-     {
-      "pid": 4433192,
-      "player": "Tari Eason",
-      "status": "Day-To-Day"
-     }
-    ],
-    "LAL": [
-     {
-      "pid": 3945274,
-      "player": "Luka Doncic",
-      "status": "Day-To-Day"
-     }
-    ]
+    "HOU": [],
+    "LAL": []
    },
    "rest_days": {
     "HOU": 2,
@@ -1718,7 +1713,7 @@
    },
    "strength": {
     "HOU": 8.55,
-    "LAL": 4.86
+    "LAL": 5.21
    },
    "team_term": {
     "HOU": 4.4,
@@ -1727,100 +1722,100 @@
    "top_players": {
     "HOU": [
      {
-      "impact": 1.18,
-      "minutes": 28.9,
+      "impact": 1.26,
+      "minutes": 30.7,
       "player": "Alperen Sengun",
       "rating": 1.97
      },
      {
-      "impact": 0.78,
-      "minutes": 24.8,
+      "impact": 0.83,
+      "minutes": 26.3,
       "player": "Fred VanVleet",
       "rating": 1.51
      },
      {
-      "impact": 0.56,
-      "minutes": 19.3,
+      "impact": 0.6,
+      "minutes": 20.5,
       "player": "Marcus Smart",
       "rating": 1.4
      },
      {
-      "impact": 0.55,
-      "minutes": 24.1,
+      "impact": 0.59,
+      "minutes": 25.6,
       "player": "Jabari Smith Jr.",
       "rating": 1.1
      },
      {
-      "impact": 0.33,
-      "minutes": 8.5,
+      "impact": 0.35,
+      "minutes": 9.0,
       "player": "Bogdan Bogdanovic",
       "rating": 1.89
      },
      {
-      "impact": 0.24,
-      "minutes": 13.9,
-      "player": "Tari Eason",
-      "rating": 0.82
-     },
-     {
-      "impact": 0.21,
-      "minutes": 11.8,
+      "impact": 0.22,
+      "minutes": 12.5,
       "player": "Steven Adams",
       "rating": 0.85
      },
      {
-      "impact": 0.2,
-      "minutes": 9.1,
+      "impact": 0.22,
+      "minutes": 9.6,
       "player": "Clint Capela",
       "rating": 1.08
+     },
+     {
+      "impact": 0.12,
+      "minutes": 16.8,
+      "player": "Reed Sheppard",
+      "rating": 0.34
      }
     ],
     "LAL": [
      {
-      "impact": 1.24,
-      "minutes": 30.3,
-      "player": "Austin Reaves",
-      "rating": 1.97
-     },
-     {
-      "impact": 1.01,
-      "minutes": 19.4,
+      "impact": 1.48,
+      "minutes": 28.6,
       "player": "Luka Doncic",
       "rating": 2.49
      },
      {
-      "impact": 0.78,
-      "minutes": 23.4,
+      "impact": 1.19,
+      "minutes": 29.0,
+      "player": "Austin Reaves",
+      "rating": 1.97
+     },
+     {
+      "impact": 0.75,
+      "minutes": 22.4,
       "player": "Jake LaRavia",
       "rating": 1.61
      },
      {
-      "impact": 0.75,
-      "minutes": 27.3,
+      "impact": 0.72,
+      "minutes": 26.2,
       "player": "Walker Kessler",
       "rating": 1.32
      },
      {
-      "impact": 0.57,
-      "minutes": 13.7,
+      "impact": 0.54,
+      "minutes": 13.1,
       "player": "Sandro Mamukelashvili",
       "rating": 1.99
      },
      {
-      "impact": 0.33,
-      "minutes": 26.3,
+      "impact": 0.32,
+      "minutes": 25.2,
       "player": "Quentin Grimes",
       "rating": 0.61
      },
      {
-      "impact": 0.17,
-      "minutes": 17.5,
+      "impact": 0.16,
+      "minutes": 16.8,
       "player": "Ziaire Williams",
       "rating": 0.46
      },
      {
       "impact": 0.15,
-      "minutes": 19.4,
+      "minutes": 18.6,
       "player": "Matisse Thybulle",
       "rating": 0.38
      }
