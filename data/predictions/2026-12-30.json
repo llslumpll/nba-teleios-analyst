@@ -13,7 +13,7 @@
   "frozen_at": "2026-12-30 21:59 UTC",
   "game_id": 401910220,
   "home": "DET",
-  "locked": false,
+  "locked": true,
   "margin": 13.97,
   "market_p_home": 0.765,
   "neutral": false,
@@ -216,7 +216,7 @@
   "frozen_at": "2026-12-30 21:59 UTC",
   "game_id": 401910221,
   "home": "TOR",
-  "locked": false,
+  "locked": true,
   "margin": 6.7,
   "market_p_home": 0.73,
   "neutral": false,
@@ -460,7 +460,7 @@
   "frozen_at": "2026-12-30 21:59 UTC",
   "game_id": 401910222,
   "home": "CHI",
-  "locked": false,
+  "locked": true,
   "margin": -13.07,
   "market_p_home": 0.155,
   "neutral": false,
@@ -634,29 +634,29 @@
   "away": "PHI",
   "chance": 0.72,
   "date": "2026-12-30",
-  "edge_vs_market": 0.1089,
+  "edge_vs_market": 0.125,
   "first": {
    "at": "2026-12-29 07:39 UTC",
    "market_p_home": 0.5792,
    "p_home": 0.7147,
    "spread": null
   },
-  "frozen_at": "2026-12-30 21:59 UTC",
+  "frozen_at": "2026-12-31 01:38 UTC",
   "game_id": 401910223,
   "home": "PHX",
   "locked": false,
   "margin": 7.43,
-  "market_p_home": 0.6111,
+  "market_p_home": 0.595,
   "neutral": false,
   "p_home": 0.72,
   "pick": "PHX",
   "spread": {
-   "home_line": -4.5,
-   "market_p_home_cover": 0.485,
+   "home_line": -3.5,
+   "market_p_home_cover": 0.515,
    "pick": "PHX",
-   "pick_line": -4.5,
+   "pick_line": -3.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.5909
+   "teleios_p_home_cover": 0.621
   },
   "tip_utc": "2026-12-31 02:00:00+00:00",
   "why": {
@@ -829,31 +829,31 @@
  },
  "401910224": {
   "away": "NYK",
-  "chance": 0.6842,
+  "chance": 0.6875,
   "date": "2026-12-30",
-  "edge_vs_market": -0.0225,
+  "edge_vs_market": -0.0125,
   "first": {
    "at": "2026-12-29 07:39 UTC",
    "market_p_home": 0.3333,
    "p_home": 0.3307,
    "spread": null
   },
-  "frozen_at": "2026-12-30 21:59 UTC",
+  "frozen_at": "2026-12-31 01:38 UTC",
   "game_id": 401910224,
   "home": "UTA",
   "locked": false,
-  "margin": -6.11,
-  "market_p_home": 0.3383,
+  "margin": -6.23,
+  "market_p_home": 0.325,
   "neutral": false,
-  "p_home": 0.3158,
+  "p_home": 0.3125,
   "pick": "NYK",
   "spread": {
    "home_line": 5.5,
-   "market_p_home_cover": 0.515,
+   "market_p_home_cover": 0.495,
    "pick": "NYK",
    "pick_line": -5.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.4808
+   "teleios_p_home_cover": 0.4771
   },
   "tip_utc": "2026-12-31 02:00:00+00:00",
   "why": {
@@ -885,6 +885,12 @@
       "status": "Out"
      },
      {
+      "minutes": 23.0,
+      "pid": 4397077,
+      "player": "Jaxson Hayes",
+      "status": "Out"
+     },
+     {
       "minutes": 22.0,
       "pid": 3102530,
       "player": "Jusuf Nurkic",
@@ -906,13 +912,7 @@
       "status": "Day-To-Day"
      }
     ],
-    "UTA": [
-     {
-      "pid": 4397077,
-      "player": "Jaxson Hayes",
-      "status": "Day-To-Day"
-     }
-    ]
+    "UTA": []
    },
    "rest_days": {
     "NYK": 3,
@@ -920,7 +920,7 @@
    },
    "strength": {
     "NYK": 6.51,
-    "UTA": -1.24
+    "UTA": -1.36
    },
    "team_term": {
     "NYK": 2.7,
@@ -979,44 +979,38 @@
     ],
     "UTA": [
      {
-      "impact": 1.27,
-      "minutes": 31.6,
+      "impact": 1.35,
+      "minutes": 33.6,
       "player": "Lauri Markkanen",
       "rating": 1.93
      },
      {
-      "impact": 1.03,
-      "minutes": 33.6,
+      "impact": 1.1,
+      "minutes": 35.7,
       "player": "Keyonte George",
       "rating": 1.48
      },
      {
-      "impact": 0.22,
-      "minutes": 14.3,
-      "player": "Jaxson Hayes",
-      "rating": 0.73
-     },
-     {
-      "impact": 0.18,
-      "minutes": 7.1,
+      "impact": 0.2,
+      "minutes": 7.5,
       "player": "Mo Bamba",
       "rating": 1.25
      },
      {
-      "impact": 0.15,
-      "minutes": 12.6,
+      "impact": 0.16,
+      "minutes": 13.4,
       "player": "Josh Okogie",
       "rating": 0.58
      },
      {
-      "impact": 0.13,
-      "minutes": 21.0,
+      "impact": 0.14,
+      "minutes": 22.3,
       "player": "Jaren Jackson Jr.",
       "rating": 0.29
      },
      {
       "impact": 0.04,
-      "minutes": 22.2,
+      "minutes": 23.6,
       "player": "Svi Mykhailiuk",
       "rating": 0.09
      },
@@ -1025,6 +1019,12 @@
       "minutes": 0.5,
       "player": "Jonas Aidoo",
       "rating": -0.13
+     },
+     {
+      "impact": -0.01,
+      "minutes": 1.6,
+      "player": "Harrison Ingram",
+      "rating": -0.26
      }
     ]
    }
@@ -1032,31 +1032,31 @@
  },
  "401910225": {
   "away": "HOU",
-  "chance": 0.6518,
+  "chance": 0.6501,
   "date": "2026-12-30",
-  "edge_vs_market": -0.0337,
+  "edge_vs_market": -0.0201,
   "first": {
    "at": "2026-12-29 07:39 UTC",
    "market_p_home": 0.3383,
    "p_home": 0.3071,
    "spread": null
   },
-  "frozen_at": "2026-12-30 21:59 UTC",
+  "frozen_at": "2026-12-31 01:38 UTC",
   "game_id": 401910225,
   "home": "GSW",
   "locked": false,
-  "margin": -4.97,
-  "market_p_home": 0.3819,
+  "margin": -4.92,
+  "market_p_home": 0.37,
   "neutral": false,
-  "p_home": 0.3482,
+  "p_home": 0.3499,
   "pick": "HOU",
   "spread": {
    "home_line": 4.5,
-   "market_p_home_cover": 0.495,
+   "market_p_home_cover": 0.49,
    "pick": "HOU",
    "pick_line": -4.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.4851
+   "teleios_p_home_cover": 0.487
   },
   "tip_utc": "2026-12-31 03:00:00+00:00",
   "why": {
@@ -1090,6 +1090,12 @@
       "pid": 4066436,
       "player": "De'Anthony Melton",
       "status": "Out"
+     },
+     {
+      "minutes": 16.0,
+      "pid": 3134903,
+      "player": "Gary Payton II",
+      "status": "Out"
      }
     ],
     "HOU": [
@@ -1108,18 +1114,7 @@
     ]
    },
    "questionable": {
-    "GSW": [
-     {
-      "pid": 3134903,
-      "player": "Gary Payton II",
-      "status": "Day-To-Day"
-     },
-     {
-      "pid": 4897262,
-      "player": "Will Richard",
-      "status": "Day-To-Day"
-     }
-    ],
+    "GSW": [],
     "HOU": [
      {
       "pid": 4433192,
@@ -1143,7 +1138,7 @@
     "HOU": 1
    },
    "strength": {
-    "GSW": 0.5,
+    "GSW": 0.56,
     "HOU": 8.31
    },
    "team_term": {
@@ -1153,52 +1148,52 @@
    "top_players": {
     "GSW": [
      {
-      "impact": 1.43,
-      "minutes": 38.2,
+      "impact": 1.47,
+      "minutes": 39.1,
       "player": "Brandin Podziemski",
       "rating": 1.8
      },
      {
-      "impact": 1.05,
-      "minutes": 19.0,
+      "impact": 1.07,
+      "minutes": 19.4,
       "player": "Al Horford",
       "rating": 2.64
      },
      {
-      "impact": 0.15,
-      "minutes": 18.3,
+      "impact": 0.16,
+      "minutes": 18.8,
       "player": "Georges Niang",
       "rating": 0.4
      },
      {
       "impact": 0.12,
-      "minutes": 37.0,
+      "minutes": 37.8,
       "player": "Yaxel Lendeborg",
       "rating": 0.16
      },
      {
       "impact": 0.06,
-      "minutes": 19.5,
+      "minutes": 19.9,
       "player": "Brandon Williams",
       "rating": 0.15
      },
      {
-      "impact": -0.12,
-      "minutes": 10.7,
+      "impact": -0.13,
+      "minutes": 10.9,
       "player": "Graham Ike",
       "rating": -0.56
      },
      {
       "impact": -0.21,
-      "minutes": 10.8,
+      "minutes": 11.1,
       "player": "Malevy Leons",
       "rating": -0.92
      },
      {
-      "impact": -0.22,
-      "minutes": 11.7,
-      "player": "Gary Payton II",
-      "rating": -0.91
+      "impact": -0.31,
+      "minutes": 22.5,
+      "player": "Charles Bassey",
+      "rating": -0.65
      }
     ],
     "HOU": [
