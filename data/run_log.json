@@ -1,78 +1,5 @@
 [
  {
-  "run_at": "2026-11-28 08:25 UTC",
-  "box_scores": [
-   "nba_schedule_2027.parquet: ok",
-   "player_box_2027.parquet: ok"
-  ],
-  "play_by_play": [
-   "2027: ok"
-  ],
-  "spreads": {
-   "error": null,
-   "games": 5,
-   "diagnostics": {
-    "kalshi": "5 events, 5 main lines",
-    "espn": "5 lines"
-   }
-  },
-  "kalshi_props": {
-   "error": null,
-   "ladders": 197,
-   "with_main_line": 151,
-   "diagnostics": {
-    "KXNBAPTS": "5 events, 194 rungs",
-    "KXNBAREB": "4 events, 151 rungs",
-    "KXNBAAST": "4 events, 120 rungs",
-    "KXNBA3PT": "5 events, 211 rungs",
-    "KXNBAPRA": "4 events, 100 rungs"
-   }
-  },
-  "sources": {
-   "rosters": {
-    "fetched_at": "2026-11-28 08:25 UTC",
-    "error": null,
-    "players": 531
-   },
-   "injuries": {
-    "fetched_at": "2026-11-28 08:25 UTC",
-    "error": null,
-    "players": 100
-   },
-   "kalshi": {
-    "fetched_at": "2026-11-28 08:25 UTC",
-    "error": null,
-    "games": 31
-   }
-  },
-  "graded": 0,
-  "predicted": 15,
-  "players_graded": 0,
-  "line_blend": "adopted: average miss 3.6% lower on held-out nights",
-  "ou_calibration": "adopted B_per_stat: held-out Brier 0.2605 -> 0.2551",
-  "player_projections": 427,
-  "scorecard": {
-   "games": 22,
-   "accuracy": 0.6364,
-   "brier": 0.207
-  },
-  "notebook_entries": 34,
-  "unmatched_team_names": {
-   "espn": [
-    "CAN",
-    "CHK",
-    "EAST",
-    "KEN",
-    "SHQ",
-    "STARS",
-    "STRIPES",
-    "TBD",
-    "WEST",
-    "WORLD"
-   ]
-  }
- },
- {
   "run_at": "2026-11-28 18:30 UTC",
   "box_scores": [
    "nba_schedule_2027.parquet: ok",
@@ -14442,6 +14369,78 @@
   "line_blend": "adopted: average miss 2.5% lower on held-out nights",
   "ou_calibration": "adopted B_per_stat: held-out Brier 0.2482 -> 0.2434",
   "player_projections": 172,
+  "scorecard": {
+   "games": 249,
+   "accuracy": 0.6345,
+   "brier": 0.2285
+  },
+  "notebook_entries": 34,
+  "unmatched_team_names": {
+   "espn": [
+    "CAN",
+    "CHK",
+    "EAST",
+    "KEN",
+    "SHQ",
+    "STARS",
+    "STRIPES",
+    "WEST",
+    "WORLD"
+   ]
+  }
+ },
+ {
+  "run_at": "2027-01-01 07:37 UTC",
+  "box_scores": [
+   "nba_schedule_2027.parquet: ok",
+   "player_box_2027.parquet: ok"
+  ],
+  "play_by_play": [
+   "2027: ok"
+  ],
+  "spreads": {
+   "error": null,
+   "games": 6,
+   "diagnostics": {
+    "kalshi": "6 events, 6 main lines",
+    "espn": "6 lines"
+   }
+  },
+  "kalshi_props": {
+   "error": null,
+   "ladders": 163,
+   "with_main_line": 160,
+   "diagnostics": {
+    "KXNBAPTS": "5 events, 169 rungs",
+    "KXNBAREB": "2 events, 94 rungs",
+    "KXNBAAST": "2 events, 82 rungs",
+    "KXNBA3PT": "5 events, 244 rungs",
+    "KXNBAPRA": "2 events, 60 rungs"
+   }
+  },
+  "sources": {
+   "rosters": {
+    "fetched_at": "2027-01-01 07:37 UTC",
+    "error": null,
+    "players": 528
+   },
+   "injuries": {
+    "fetched_at": "2027-01-01 07:37 UTC",
+    "error": null,
+    "players": 126
+   },
+   "kalshi": {
+    "fetched_at": "2027-01-01 07:37 UTC",
+    "error": null,
+    "games": 32
+   }
+  },
+  "graded": 0,
+  "predicted": 16,
+  "players_graded": 0,
+  "line_blend": "adopted: average miss 2.5% lower on held-out nights",
+  "ou_calibration": "adopted B_per_stat: held-out Brier 0.2482 -> 0.2434",
+  "player_projections": 465,
   "scorecard": {
    "games": 249,
    "accuracy": 0.6345,
