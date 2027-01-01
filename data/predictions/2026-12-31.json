@@ -1046,7 +1046,7 @@
   "frozen_at": "2026-12-31 21:50 UTC",
   "game_id": 401910231,
   "home": "SAC",
-  "locked": false,
+  "locked": true,
   "margin": -5.54,
   "market_p_home": 0.355,
   "neutral": false,
@@ -1236,7 +1236,7 @@
   "frozen_at": "2026-12-31 21:50 UTC",
   "game_id": 401910232,
   "home": "NOP",
-  "locked": false,
+  "locked": true,
   "margin": -11.15,
   "market_p_home": 0.1733,
   "neutral": false,
@@ -1429,7 +1429,7 @@
   "frozen_at": "2026-12-31 21:50 UTC",
   "game_id": 401910233,
   "home": "OKC",
-  "locked": false,
+  "locked": true,
   "margin": 3.44,
   "market_p_home": 0.5495,
   "neutral": false,
@@ -1606,31 +1606,31 @@
  },
  "401910234": {
   "away": "NYK",
-  "chance": 0.552,
+  "chance": 0.534,
   "date": "2026-12-31",
-  "edge_vs_market": -0.097,
+  "edge_vs_market": -0.009,
   "first": {
    "at": "2026-12-30 07:13 UTC",
    "market_p_home": 0.44,
    "p_home": 0.4476,
    "spread": null
   },
-  "frozen_at": "2026-12-31 21:50 UTC",
+  "frozen_at": "2027-01-01 01:52 UTC",
   "game_id": 401910234,
   "home": "PHX",
   "locked": false,
-  "margin": -1.67,
-  "market_p_home": 0.545,
+  "margin": -1.09,
+  "market_p_home": 0.475,
   "neutral": false,
-  "p_home": 0.448,
+  "p_home": 0.466,
   "pick": "NYK",
   "spread": {
-   "home_line": -1.5,
-   "market_p_home_cover": 0.515,
-   "pick": "NYK",
+   "home_line": 1.5,
+   "market_p_home_cover": 0.495,
+   "pick": "PHX",
    "pick_line": 1.5,
    "source": "Kalshi",
-   "teleios_p_home_cover": 0.4019
+   "teleios_p_home_cover": 0.5129
   },
   "tip_utc": "2027-01-01 02:00:00+00:00",
   "why": {
@@ -1673,6 +1673,12 @@
       "status": "Out"
      },
      {
+      "minutes": 25.2,
+      "pid": 3907497,
+      "player": "Dejounte Murray",
+      "status": "Out"
+     },
+     {
       "minutes": 4.8,
       "pid": 5041953,
       "player": "Koa Peat",
@@ -1689,11 +1695,6 @@
    "questionable": {
     "NYK": [
      {
-      "pid": 3934672,
-      "player": "Jalen Brunson",
-      "status": "Day-To-Day"
-     },
-     {
       "pid": 4838721,
       "player": "Tyler Nickel",
       "status": "Day-To-Day"
@@ -1706,8 +1707,8 @@
     "PHX": 1
    },
    "strength": {
-    "NYK": 6.3,
-    "PHX": 3.01
+    "NYK": 6.63,
+    "PHX": 3.92
    },
    "team_term": {
     "NYK": 2.68,
@@ -1716,100 +1717,100 @@
    "top_players": {
     "NYK": [
      {
-      "impact": 1.6,
-      "minutes": 39.8,
-      "player": "Karl-Anthony Towns",
-      "rating": 1.93
-     },
-     {
-      "impact": 1.47,
-      "minutes": 38.7,
-      "player": "Josh Hart",
-      "rating": 1.82
-     },
-     {
-      "impact": 1.07,
-      "minutes": 27.7,
+      "impact": 1.56,
+      "minutes": 40.1,
       "player": "Jalen Brunson",
       "rating": 1.86
      },
      {
-      "impact": 0.25,
-      "minutes": 11.4,
+      "impact": 1.51,
+      "minutes": 37.5,
+      "player": "Karl-Anthony Towns",
+      "rating": 1.93
+     },
+     {
+      "impact": 1.38,
+      "minutes": 36.5,
+      "player": "Josh Hart",
+      "rating": 1.82
+     },
+     {
+      "impact": 0.24,
+      "minutes": 10.7,
       "player": "Tyler Kolek",
       "rating": 1.07
      },
      {
-      "impact": 0.22,
-      "minutes": 12.1,
+      "impact": 0.2,
+      "minutes": 11.4,
       "player": "Jordan Clarkson",
       "rating": 0.86
      },
      {
-      "impact": 0.12,
-      "minutes": 13.3,
+      "impact": 0.11,
+      "minutes": 12.5,
       "player": "Andre Drummond",
       "rating": 0.43
      },
      {
       "impact": -0.0,
-      "minutes": 17.3,
+      "minutes": 16.2,
       "player": "Jose Alvarado",
       "rating": -0.01
      },
      {
       "impact": -0.01,
-      "minutes": 2.9,
+      "minutes": 2.8,
       "player": "Tyler Nickel",
       "rating": -0.22
      }
     ],
     "PHX": [
      {
-      "impact": 1.31,
-      "minutes": 32.7,
+      "impact": 1.45,
+      "minutes": 36.1,
       "player": "Devin Booker",
       "rating": 1.93
      },
      {
-      "impact": 1.04,
-      "minutes": 21.2,
+      "impact": 1.15,
+      "minutes": 23.4,
       "player": "Jordan Goodwin",
       "rating": 2.35
      },
      {
-      "impact": 0.42,
-      "minutes": 19.3,
+      "impact": 0.46,
+      "minutes": 21.3,
       "player": "Oso Ighodaro",
       "rating": 1.04
      },
      {
-      "impact": 0.3,
-      "minutes": 30.1,
+      "impact": 0.33,
+      "minutes": 33.2,
       "player": "Miles Bridges",
       "rating": 0.47
      },
      {
-      "impact": 0.26,
-      "minutes": 18.2,
+      "impact": 0.28,
+      "minutes": 20.1,
       "player": "Ryan Dunn",
       "rating": 0.67
      },
      {
-      "impact": 0.23,
-      "minutes": 15.1,
+      "impact": 0.25,
+      "minutes": 16.7,
       "player": "Luke Kennard",
       "rating": 0.73
      },
      {
-      "impact": 0.2,
-      "minutes": 23.4,
+      "impact": 0.22,
+      "minutes": 25.8,
       "player": "Collin Gillespie",
       "rating": 0.4
      },
      {
-      "impact": 0.08,
-      "minutes": 10.8,
+      "impact": 0.09,
+      "minutes": 11.9,
       "player": "Jamaree Bouyea",
       "rating": 0.36
      }
